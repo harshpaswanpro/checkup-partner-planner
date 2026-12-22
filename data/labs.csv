@@ -1,0 +1,184 @@
+type,id,name,lat,lon
+node,7572526758,AR Diagnostic Healthcare and Polyclinic,12.95663,77.65374
+node,6859410961,Aarthi Diagnostics,12.93497,77.58387
+node,7087593324,Aarthi Diagnostics,13.00036,77.54944
+node,13531518187,Aarthi Scans & Labs,13.00027,77.61773
+node,10047410419,Aarthi Scans and Labs,12.94036,77.62519
+node,11949500383,Aarthi scans & labs,13.0292,77.63181
+node,11294646348,Agilus Diagnostics,12.92205,77.5954
+node,11734847578,Agilus Diagnostics,12.95465,77.72098
+node,12956020019,Aitone Diagnostics & Clinics,12.94226,77.74732
+way,345926300,Amrutha Diagnostic Centre,13.09343,77.58338
+way,1066915258,Anand Diagnostic Lab,12.91404,77.64129
+node,3022113001,Anand Diagnostic Laboratory,12.89619,77.58602
+node,4446399880,Anand Diagnostic Laboratory,12.98184,77.60629
+node,4447012972,Anand Diagnostic Laboratory,13.00344,77.66294
+node,4447025891,Anand Diagnostic Laboratory,12.93014,77.62317
+node,9161008240,Anand Diagnostic Laboratory,12.98259,77.53746
+node,10009305818,Anand Diagnostic Laboratory,12.98145,77.60614
+node,11949298015,Anand Diagnostic Laboratory,13.06057,77.58841
+node,9144899120,Anand Diagnostics,13.08143,77.56042
+node,8442228924,Anand Lab,12.99951,77.55212
+node,11942324326,Anand Laboratory,12.94977,77.52677
+node,6944586994,Anand Nursing Home and Lab,12.99164,77.50448
+node,3389064655,Anjana Diagnostics,12.9803,77.63549
+node,13967838016,Aparna Diagnostic Centre,12.98842,77.53782
+node,12921832270,Apollo Diagnosis,13.00317,77.66095
+node,4447017356,Apollo Diagnostics,12.93733,77.62402
+node,9948671552,Apollo Diagnostics,12.97003,77.71242
+node,10051271592,Apollo Diagnostics,12.95578,77.72621
+node,10064404017,Apollo Diagnostics,12.94081,77.62765
+node,11949255340,Apollo Diagnostics,13.06059,77.58733
+node,12912121272,Apollo Diagnostics,12.93908,77.7407
+node,14343505166,Apollo Diagnostics,12.92069,77.5926
+node,6449231700,Apoorva Diagnostic Centre,12.97855,77.63785
+node,11957600380,Aposs Diagnostics Health Care Pvt Ltd,12.89089,77.60606
+node,8188038706,Appllo Diagnostic,12.99811,77.60081
+node,661056777,Arvind Diagnostics,13.0073,77.57848
+node,11853336090,Asian Diagnostics,12.99751,77.61482
+node,11303758351,Aster Labs,12.91065,77.58419
+node,11472852229,Aster Labs,12.9999,77.61937
+node,12695892246,Aster Labs,12.98688,77.59846
+node,11949303462,Astha Diagnostic Centre,13.05894,77.59264
+node,11303702487,BSK Diagnostics,12.90624,77.57619
+node,11697176343,Balaji Diagnostic Laboratory,12.99274,77.59351
+node,5004217071,Baliga Diagnostics,12.92159,77.5886
+way,1097519307,Bhoomi Diagnostics,12.91172,77.64953
+node,11303767324,Bloom Diagnostic Centre,12.91034,77.58709
+node,7255294909,Cauvery Clinic and Laboratory,12.99982,77.5519
+node,12686350437,Celera Diagnostics,12.98121,77.60205
+node,4446962739,Central Lab,12.96442,77.59688
+node,11255385152,ChanRe Diagnostic Laboratory,13.00157,77.56943
+node,12229758566,City Laboratory,12.86023,77.79262
+node,11014674474,Clarity Diagnostics,12.97555,77.69751
+node,4445201629,Clumax Diagnostic Center,12.92389,77.6196
+node,4447001526,Clumax Diagnostics,12.93417,77.58376
+node,4457282876,Clumax diagnostics,12.97298,77.6475
+node,11734847572,Cosmo Clinic and Diagnostic Centre,12.95491,77.72106
+node,11662082265,Cosmo Imaging and Diagnostic Center,13.00329,77.54993
+node,5624262715,Deepashri Clinical Laboratory,12.98984,77.55572
+way,347480133,Delta Diagnostic Lab,12.94766,77.56877
+node,6947106756,Dhruva Nursing Home And Diagnostic Centre,13.07292,77.78659
+node,4315512757,Diacure Diagnostics,12.9697,77.63625
+node,4844865057,Doctor's diagnostics Centre,13.01475,77.63579
+node,11949336925,Dr Lal Path Labs,13.05939,77.59263
+node,4448118314,Dr Lal PathLabs,12.92427,77.56809
+node,12180385436,Dr Lal Pathlabs,12.86138,77.54288
+node,12860980664,Dr Lal Pathlabs,12.95931,77.74631
+node,14221909389,Dr. Lal Path Labs,12.96379,77.73142
+node,11818132232,Dr. Lal Path labs,12.95122,77.71742
+node,3807017019,Dr. Pal's Path Lab,12.93738,77.69263
+node,3477797059,Dr. Ravi Lab And Research Center,12.92478,77.67477
+node,7235403985,Focus Diagnostic Center,12.98706,77.54995
+node,14366148658,Happiest Diagnostics,12.92312,77.58905
+node,13401545203,Health Diagnostic Centre and Day Care,12.95785,77.6595
+node,6657899664,Health Gate Diagnostics & Multi-speciality clinic,12.87912,77.63827
+node,11878470079,Image Diagnostics,13.04007,77.62484
+node,6779089035,Imperial Diagnostic Center,13.06659,77.5964
+node,9165209209,Indus Diagnostics,12.91378,77.60653
+node,4446967197,Isha Diagnostics,13.00589,77.57134
+node,12224096370,JJ Poly Clinic & Diagnostic Center,12.93765,77.74791
+node,3393528606,JP Nagar Diagnostic Centre,12.911,77.57869
+node,9274264129,K Health Diagnostics Lab,12.97043,77.69511
+way,1050578228,Kanva Diagnostics,12.97359,77.50917
+node,1108040901,Kanva Diagnostics Collection Centre,12.96729,77.54292
+node,9623069636,Kaveri Diagnostic Centre,13.09686,77.5778
+node,13465423651,Lal Path Labs,12.95918,77.71827
+node,3400223539,Leela Hospital and Diagnostic Center,13.00027,77.56949
+node,4446883154,Lotus Diagnostic Centre,12.9786,77.642
+node,1474220555,Lotus Diagnostic centre,12.97866,77.64241
+node,4578753189,Lucid Medical Diagnostics,12.93069,77.57945
+node,11659905690,Lupin Diagnostics,12.92944,77.63264
+node,12979256447,Lupin Diagnostics,12.92739,77.66941
+node,13089232585,Lupin Diagnostics,13.00448,77.66036
+node,13735348317,Lupin Diagnostics,12.99145,77.68455
+node,4578768492,MEDALL CLUMAX DIAGNOSTICS,13.00601,77.57853
+node,12987428709,"MS Clinic, Diagnostic & Scan Center",12.97014,77.75025
+node,2285453337,Magnus Diagnostic Lab,12.93492,77.6305
+node,7213514092,Maithri Nursing Home and Diagnostic centre,13.00494,77.70357
+node,1005544881,Mallya Audikesh Diagnostics Center,12.98151,77.60119
+node,4447013196,Medall Clumax Diagnostics,13.00588,77.57616
+node,11303726653,Medall Clumax Diagnostics,12.9071,77.58257
+node,13401545202,Medall Clumax Diagnostics,12.95791,77.65942
+way,347071790,Medicare Diagnostics,13.02852,77.55871
+node,12870727591,Mediline Clinical Lab,12.93781,77.74626
+node,2985825947,Medplus Path Labs,12.90948,77.56426
+node,10139984054,Medray Diagnostic Centre,12.96998,77.64008
+node,11665637088,Metropolis,12.96447,77.59691
+node,12050444580,Metropolis,12.96424,77.71263
+node,7579924746,Metropolis Healthcare,12.92506,77.54534
+node,14273470604,Metropolis Lab,12.87436,77.54173
+node,11949329811,Metropolis The Pathology Specialist,13.05866,77.59111
+node,9290912311,Micro Diagnostic Center,12.97213,77.69577
+node,8187986346,Mona Clinic and Lab,13.0024,77.55406
+node,4178906395,NURA,12.97176,77.64141
+node,14318364017,Neuberg Anand Refernce Labratory,12.91599,77.60591
+node,6938777940,North City CT Scan,13.09459,77.5941
+node,11178139575,Oncore Diagnostics,12.95338,77.56964
+node,14377290407,Oncquest Laboratories,12.92194,77.59332
+node,12704428628,Orange Health Labs,12.95626,77.72954
+node,13430304762,Orange Health Labs,12.9126,77.63294
+node,14318372519,Orange Labs,12.91379,77.60923
+node,7139631443,Padmashree Diagnostics,12.9746,77.54368
+node,13009224761,Pavan Diagnosis,13.00219,77.63402
+node,13913789691,Pavis Lab,12.96003,77.63757
+node,11303763741,PharmEasy Labs collection centre,12.90624,77.57623
+node,12715087992,Pred Labs,12.95681,77.73993
+node,10284845771,Prima Diagnostics,12.95559,77.72534
+node,14318340240,Prima Diagnostics,12.91402,77.60927
+node,11494558384,Ragavendra Diagnostic Center,12.95752,77.52763
+node,6938986583,Ragavs Diagnostic and Research Centre Pvt Ltd,12.93364,77.58293
+node,4446993672,Ragavs Diagnostics And Research Centre Private Limited,12.93067,77.58128
+node,2012122119,Rainbow Clinic and Diagnostic Laboratory,12.89148,77.5817
+node,7572131857,Rapha Polyclinic & Lab,12.97562,77.66608
+way,346170345,SRL Diagnostics,12.98855,77.68451
+node,4325331196,SRL Diagnostics,12.95993,77.71604
+node,8571439080,SRL Diagnostics,12.92613,77.58474
+way,1347516513,SS Laboratory,12.90991,77.70141
+node,9795107215,Safe Hands,12.93447,77.69705
+node,10066903114,Safe Hands Diagnostics,12.90903,77.64362
+node,11341600709,Sai Ultrasound Scan Centre,12.89139,77.57872
+node,4582787590,Saldana Diagnostic Center,12.99789,77.6203
+node,11219782029,Salovs Labbix,13.06297,77.59188
+node,1902387822,Samarth Clinical Laboratory,12.94532,77.5727
+node,1469196557,Santosh Diagnostic & Scan Center,12.99336,77.60803
+node,11853327823,Scanline Ultrasound Scanning,12.99752,77.61482
+node,6938868536,Shankar Nursing Home and Diagnostic Labratory,13.01038,77.70641
+node,11178123930,Shankarapuram Diagnostic Centre,12.9568,77.56976
+node,4447013606,Shreyaas Diagnostics,12.93226,77.5891
+node,4445141696,Siddaiah Multi Speciality Clinic And Lab,13.00239,77.6295
+node,12642184429,Sigma Diagnostics,13.10419,77.57187
+node,4445163720,Sky Diagnostic Centre kumbena agrahara,12.99777,77.75481
+node,11965775665,Spectrum Diagnostics,13.0075,77.55463
+node,4716286889,Sree Clinic and Laboratory,12.99895,77.54979
+node,10098185519,Sree Maruthi Diagnostics Centre,12.95117,77.62253
+node,6947662475,Sri Balaji Polyclinic and Diagnostic Centr,13.01807,77.68318
+node,6073529014,Sri Balaji Speciality Clinic & Diagnostic Center,12.90067,77.58664
+node,7579683196,Sri Krishna Scanning and Diagnostic Centre,13.09724,77.59725
+node,4446298261,Sri Lakshmi Diagnostic Center,13.04109,77.59053
+node,12231740212,Sri Ranganatha Clinical Laboratory,12.86122,77.78644
+node,12917084066,Sri Sangama Diagnostic and Health Centre,12.929,77.57694
+node,5520252723,Sri Vinayaka Diagnostic Laboratory,13.0554,77.6032
+node,4342399492,Srinivasa Ultrasound Scan Centre,12.95111,77.56978
+node,4447007998,Sunrise Diagnostics,12.92677,77.5965
+node,8188038712,Supra Diagnostics Spine Care And Ortho Care Hospital,12.997,77.573
+node,1474820322,Supra's Diagnostic Centre,12.99708,77.57215
+node,3451665997,Supriya Diagnostic Center,12.98956,77.66361
+node,12651764012,Suraksha Diagnostic Centre,12.95195,77.49903
+node,4446924573,Surya Diagnostics and Health Services,12.92428,77.61709
+node,11513175533,Tenet Diagnostics,13.00932,77.57986
+node,1428600902,Tenet diagnostics,12.95731,77.7087
+node,4445183934,Thyrocare,13.01585,77.70332
+node,12839689225,Thyrocare,12.87914,77.7626
+node,4447353516,Trinity Diagnostic And Imaging Research Centre,12.91032,77.59356
+node,7577248234,Trinity Gastroenterology & Diagnostics,13.0226,77.63987
+node,2533566686,United Medical lab,13.00077,77.61329
+node,5277512112,Usha Vikranth Diagnostic Center and Hospital,12.91381,77.52736
+node,4386507095,Vignesh Lab and Diagnostics,13.02672,77.60411
+node,4448075597,Vijay Diagnostic Centre,12.94587,77.58778
+node,1472248473,Vijaya Shree Diagnostics,12.92711,77.62261
+node,11897819744,Xpressclinic,12.99697,77.56754
+node,9689131149,Yelahanka new standard diagnostic centre,13.10395,77.57394
+node,11005461596,Zanjani's Medscope Diagnostic Lab,13.00446,77.62313
+node,4446926802,add-on Scans & Labs,12.9117,77.68172
+node,949313559,prima diagnostics,12.91402,77.60928

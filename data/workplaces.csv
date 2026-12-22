@@ -1,0 +1,2431 @@
+type,id,name,kind,lat,lon
+way,332396298,1 OAR,office building,12.95876,77.65244
+way,171068798,100Whitefield,office building,12.97539,77.72571
+way,1494627844,100Whitefield,office building,12.97545,77.72504
+way,1233518887,1A,office building,12.97835,77.71287
+way,122668458,1B,office building,12.97832,77.71327
+way,346807169,1Pharmacy Network,company,13.01294,77.54306
+node,11217110068,2586Labs,it,12.98128,77.64043
+way,1233518889,2A,office building,12.97857,77.71403
+way,122668444,2B,office building,12.97916,77.71418
+way,1233518892,2C,office building,12.97958,77.71427
+way,1182171971,315 Work Avenue,coworking,12.91291,77.63261
+node,7293804877,315 Work Avenue,coworking,12.93338,77.61253
+node,12101753703,315 Work Avenue,coworking,12.95954,77.60275
+node,14482835700,315 Work Avenue,coworking,13.03623,77.62825
+way,347447496,315Work Avenue,coworking,12.93382,77.62163
+node,10123938474,315Work Avenue,coworking,12.98402,77.63884
+way,1238358780,37 Cunningham,office building,12.98751,77.5935
+way,100071024,3B,office building,12.92504,77.68188
+node,12845378963,3M India,company,12.97375,77.60196
+node,5344776849,3ST,company,12.97724,77.63375
+node,11459192511,3one4 Capital,company,12.97533,77.60204
+node,12549210857,56 Secure,company,12.96973,77.63612
+way,779344683,601,office building,12.94622,77.60564
+way,779344682,602,office building,12.94549,77.60634
+node,13355835363,7 Eleven,company,13.08388,77.64092
+node,9782061735,7-Eleven,company,13.08339,77.64074
+node,3239821756,9 Stars Pvt Ltd,it,12.90999,77.59971
+node,7304811860,91 Springboard,coworking,12.98149,77.64573
+node,9282093117,91Springboard,company,12.94324,77.62114
+node,5374238410,91springboard,coworking,12.90358,77.60117
+node,7304811871,91springboard,coworking,12.97364,77.60916
+way,122701314,A Block,office building,12.97394,77.72763
+node,11178067804,AADINEX Electro Solutions LLP,company,12.95115,77.56773
+node,11477159657,ABB,company,13.0574,77.59445
+node,13245235393,ABB,company,12.98756,77.70822
+node,1554187112,ABB Corporate Research Center,company,12.98317,77.58562
+node,4489715363,ABB India Limited,company,12.978,77.55086
+node,4447003822,ABCV,research,12.94517,77.66524
+node,4308224070,ABK Software Services Ltd,company,12.98185,77.60221
+node,3844336214,ACC Ltd,company,12.9744,77.61487
+node,11897981341,ACCPL Training And infra Private Limited,company,13.00661,77.56932
+node,12638219052,ACL Digital,it,12.93293,77.6037
+node,3851551570,ACT FiberNet,company,12.96998,77.64774
+node,8442182851,ACT Fibernet,company,12.99756,77.54046
+node,1047203497,AGIS,company,12.98293,77.61348
+node,11476455949,AIS Windows Experience Centre,company,12.96559,77.59794
+node,12118752231,ALMT Legal,company,12.96788,77.59621
+node,4488732118,AM Fabrications,company,13.01373,77.49846
+node,1821738998,AMD,company,12.97534,77.72579
+node,9766891440,AMD,company,12.98578,77.58763
+node,9811266170,AMD,company,12.97328,77.70999
+node,10295524768,AMD,company,12.92778,77.63299
+way,236730225,AMR 1,office building,12.89998,77.63088
+way,236730224,AMR 1A,office building,12.90044,77.63095
+way,128220277,AMR 2,office building,12.89899,77.63052
+way,349650747,AMR 2A,office building,12.89947,77.63091
+way,349650746,AMR 2B,office building,12.89937,77.63016
+way,1002660493,AMR 3A,office building,12.89861,77.6308
+way,1002660492,AMR 3B,office building,12.89853,77.6304
+way,349650762,AMR 4,office building,12.89765,77.63073
+way,631813891,AMR 4A,office building,12.89807,77.63068
+way,347416561,ANI Technologies Pvt Ltd.,company,12.93371,77.62378
+node,9851219621,ANZ,company,13.05029,77.61724
+node,12630615227,ANZ Support Services India,company,13.05049,77.6188
+node,9689539836,APTSYS Consultancy Services,company,12.96846,77.64092
+node,9781379833,ARM Embedded Technologies Private Ltd.,company,12.9844,77.69309
+node,2810574232,ASM Technologies,company,12.96292,77.60507
+node,3477883871,AT&T,company,12.92469,77.67027
+node,9766891439,AWS,company,12.9858,77.58742
+way,1073961646,Acacia,office building,13.05023,77.617
+way,1136507017,Acacia,office building,13.05054,77.61878
+way,181461604,Accenture,company,12.96914,77.72446
+way,688452579,Accenture,company,12.96792,77.72378
+node,3504307899,Accenture,company,12.92384,77.67995
+node,6789763188,Accenture,company,12.92067,77.68124
+node,9781359214,Accenture,company,12.9863,77.69607
+node,9781379720,Accenture,company,12.98569,77.69528
+node,9822939125,Accenture,company,12.90262,77.70459
+node,9851011195,Accenture,company,12.92258,77.68059
+node,9851011196,Accenture,company,12.92457,77.68243
+node,10697707097,Accenture,company,12.89155,77.60018
+node,13428525778,Accenture,company,13.06055,77.59198
+node,11542817245,Accenture BDC-14,company,12.93172,77.61471
+node,11542817288,Accenture BDC-9,company,12.93685,77.60756
+node,4443385198,Accenture BDC7,company,12.92111,77.68194
+way,181461601,Accenture Solutions Pvt Ltd,company,12.96892,77.72258
+way,313854313,"Accenture, IBC Knowledge Park",office building,12.933,77.60189
+node,11931152157,Access to Tokyo,company,12.98587,77.58762
+node,3851862910,Accord Software & Systems Pvt Ltd,it,12.97055,77.64572
+node,4487910117,Ace Designers,company,13.03464,77.51354
+node,11830328853,Acko,it,12.91364,77.6243
+node,3370055416,Acumen,insurance,12.98226,77.63927
+node,3761239277,AdIQuity,it,12.95961,77.64701
+node,3245629901,Adaptive Processes,company,12.92316,77.6712
+way,347045356,Adarsh Regent,office building,12.95929,77.6412
+way,1343685288,Addrush Sports Private Limited,company,13.00326,77.62615
+node,13345699821,Aditi,company,13.08337,77.64076
+node,4294902743,Aditya Birla,company,12.98164,77.60102
+node,12686350443,Aditya Birla,company,12.98472,77.58686
+node,11393299747,Aditya Birla Capital,financial,12.9166,77.61501
+node,11608263622,Adobe,company,12.94483,77.69561
+node,11608263635,Adobe,company,12.94375,77.69678
+way,131610643,Adobe India,office building,12.9319,77.60152
+node,12995177297,Adri Farms,company,12.96799,77.75008
+node,5304601851,Advantech,it,12.93643,77.54828
+node,4445105226,Aerocomp Precision Engineering Pvt. Ltd,company,12.94628,77.64637
+way,1553764161,Aeronautical Society of India,research,12.98641,77.64772
+way,352932264,AffinityAnswers India,it,12.92377,77.57425
+way,346843014,Aforserve,company,12.98456,77.70778
+node,9404527691,Agami,company,12.96446,77.59738
+node,13089132244,AgileOne,company,12.92759,77.6927
+way,159766764,Agni,office building,12.98606,77.7436
+node,3864698199,Agriculture Insurance Company of India Ltd,insurance,12.9684,77.58757
+node,11575746544,Agropak Private Limited,research,13.0988,77.56637
+node,14170098130,Ahead DB India,company,12.98495,77.75084
+node,5347720321,Aindra Systems,company,12.89743,77.58724
+node,3844286517,Air Pegasus Pvt Ltd,company,12.97281,77.61658
+node,13013588732,Airbus India Private Limited,company,12.9863,77.74795
+node,4849575712,Aircell,telecommunication,12.9447,77.59458
+way,347058402,Aircraft Research and Design Centre,research,12.96321,77.68656
+node,2696072358,Airtel,telecommunication,12.96344,77.74837
+node,3392788498,Airtel,telecommunication,12.89275,77.58168
+node,4545809191,Airtel,telecommunication,12.93513,77.60891
+node,5685582453,Airtel,telecommunication,13.06386,77.58826
+node,10076902651,Airtel,telecommunication,12.93391,77.63038
+node,10703325708,Airtel,company,12.9189,77.60052
+node,11276562733,Airtel Mini Store,telecommunication,13.01392,77.49006
+node,4545856995,Airtel Store,telecommunication,12.90979,77.55038
+node,8327477807,Airtel Store,telecommunication,13.08162,77.55984
+node,12698766190,Airtel Store,telecommunication,12.90632,77.5737
+node,12811821646,Airtel Store,telecommunication,12.95255,77.57994
+node,14128930965,Airtel Store - Vajarahalli,telecommunication,12.87537,77.54364
+node,13994610601,Airtory interactive private limited,company,12.90509,77.65097
+node,3477883869,Airvana,company,12.92415,77.67018
+node,10840484405,Aishan Technologies India Pvt Ltd,company,12.88259,77.58324
+node,4101994931,Aishwarya Group,company,12.97865,77.64263
+node,12345816301,Akasha Enterprises,company,13.00053,77.58188
+node,5765879555,Akasmika,company,13.03445,77.578
+node,11375081007,Akridata,company,12.92221,77.66958
+node,4834590319,Alcatel Lucent India,company,13.05126,77.6202
+node,11205796365,Alcon,company,13.05548,77.59421
+node,1560210133,Alcon India,company,12.99477,77.66131
+node,12117975291,Algonomy,company,12.97527,77.59954
+node,3808166496,Alldigi Tech Limited,company,12.97382,77.60924
+node,7924782921,Allegion India,company,12.93287,77.603
+node,14430895036,Allegion India Pvt Ltd,company,12.89991,77.59708
+node,4308192473,Allergen,company,12.97568,77.59739
+node,4101994932,Allgo Associates,company,12.97876,77.64275
+node,4445326789,Allstate India,company,12.92572,77.68649
+node,13385748604,Allstate India Private Limited,company,12.9258,77.6873
+node,13355835369,Alorica,company,13.08381,77.64097
+way,130633730,Alpha,office building,12.95734,77.74437
+node,4445083917,Altimetrik India Pvt Ltd,company,12.93058,77.69206
+node,4446463782,Altisource Business Solutions Pvt Ltd,company,12.92302,77.6799
+way,122483867,Altius,office building,12.98349,77.73095
+node,3797617070,Altiux Innovations Pvt Ltd,it,12.93667,77.69061
+node,4672131190,Amadeus,company,12.94162,77.6908
+node,10236068115,Amar Radio Corporation,company,13.01532,77.54836
+node,6418987487,Amar electricals,company,12.97008,77.57639
+node,4270198395,Amazon,company,12.9799,77.69542
+node,5795633954,Amazon,company,12.98726,77.59132
+node,9783611905,Amazon,company,12.981,77.69803
+node,9783611906,Amazon,company,12.97914,77.69839
+node,9783611907,Amazon,company,12.97936,77.69729
+node,9828082756,Amazon,company,12.98524,77.7039
+node,10159788155,Amazon,company,13.01245,77.556
+node,10738611869,Amazon,company,12.98166,77.69587
+node,11979587209,Amazon,company,13.12065,77.61147
+node,3797621999,Amber Road Software Pvt Ltd,it,12.95896,77.64812
+node,10738611867,American Express,company,12.98592,77.70397
+node,11296273090,American Express,it,12.93767,77.6283
+node,13207035939,American Express,company,12.98678,77.70247
+node,13945642504,American Express,company,12.98373,77.70413
+node,3797621211,AmiCorp Management India Pvt Ltd,it,12.95923,77.64821
+node,2963780092,Amiti Software Technologies Ltd.,company,12.89231,77.59762
+way,164570814,Ammashree Chambers,office building,12.93507,77.63029
+node,4488961899,Amphenol Interconnect Pvt. Ltd.,company,12.84133,77.66232
+node,12078135161,Amuzic Studio,company,13.00366,77.5615
+node,13390042504,Analab Associates - Genuine Testing needs,research,12.99633,77.54302
+node,11282629703,Analog Devices,company,12.99126,77.65816
+node,11282629741,Analog Devices,company,12.98565,77.64586
+node,1555896787,Analog Devices Inc.,company,12.99475,77.66114
+node,11178123515,Analytical Technologies,company,12.95775,77.56856
+way,1072344840,Anchor,office building,12.98466,77.73841
+way,1084458395,Anchor Annex,office building,12.98201,77.73674
+node,4307529133,Andal Foods Pvt Ltd,company,12.97128,77.64714
+node,13967838010,Andromeda Sales and Distribution Pvt Ltd,company,12.98712,77.53868
+node,9779677626,Angas Aeronautics India,company,12.99498,77.58913
+way,52244627,Annexe 2,office building,12.96537,77.58789
+node,11228965338,Ansrsource India Pvt. Ltd,company,12.96025,77.6494
+way,1569181399,Antares Systems Limited,company,12.90716,77.47385
+node,12139261506,AnthillIQ,coworking,12.985,77.59691
+node,4446180912,Anvaya Analytics Lab Pvt. Ltd,company,12.92952,77.68553
+node,9929991514,Anyuta,insurance,12.96564,77.61295
+node,7276500324,Aparna Enterprises Ltd.,company,12.98413,77.58136
+node,2838966438,Aplopio,company,12.90462,77.59511
+node,13563559849,Apna,company,12.96002,77.64357
+node,9851365040,Apple,company,12.98229,77.59628
+node,10291118242,Apple,company,12.97186,77.59567
+node,12018279660,Apple,company,12.99028,77.58639
+node,12999125375,Applied Materials,company,12.98611,77.73424
+node,4447115629,Applied Micro circuit India Pvt. Ltd.,company,12.93649,77.69054
+node,4445359078,Applogic Networks,company,12.92569,77.68729
+node,12691427301,Applogic Networks,company,12.92564,77.68632
+node,11248247739,AppsForBharat,company,12.91237,77.64391
+node,9783611913,Apptio India,company,12.98375,77.704
+node,5904737645,Aptean India,company,12.98273,77.55909
+node,9828082755,Aptiv,company,12.96375,77.72076
+node,9891898736,Aptos,company,12.93751,77.68884
+way,170199732,Aranya Bhavan,office building,13.01059,77.57082
+node,12366563176,Ararat Technologies,company,12.96939,77.65173
+node,9781831166,Archwell Operations India,company,12.98214,77.6969
+way,1252220769,Ariel,office building,12.97988,77.66695
+node,9783642017,Arista Networks,company,12.9269,77.68281
+way,264103037,Arowana Consulting Limited,company,12.84167,77.66613
+node,3788574607,Arrow Electronics Pvt Ltd,company,12.9708,77.61763
+way,1284190689,Aruvu Collaboratory,office building,13.10023,77.57032
+node,6616983911,Arzoo,company,12.90964,77.65172
+node,5915230904,Ascent HR Technologies,company,12.91417,77.62359
+way,164210879,Ashford Park View,office building,12.9287,77.63273
+way,1138940974,Ashoka Trust for Research in Ecology and Environment,research,13.0643,77.62033
+node,3804514664,Asian Institute of Gaming and Animation,it,12.95954,77.65709
+node,1387147104,Aspect Technology Center,company,12.9933,77.58931
+way,456555150,Aspen,office building,13.04888,77.62226
+node,14184176976,Aster DM Quality Care Limited,company,13.02706,77.54495
+node,11533127310,Aster Regional Office,company,12.91442,77.64489
+node,6924256318,Asti Infotech pvt. Ltd.,company,12.84173,77.66703
+node,12101709441,Atharva Legal,company,12.96466,77.60319
+node,11989557934,Athena Infrastructure & Construction,company,13.0072,77.54847
+node,10236050011,Athenahealth,company,12.96563,77.59638
+node,5764956349,Ather Energy,company,12.93271,77.6036
+node,11250759681,Athma,company,12.91378,77.63252
+node,9538937759,Ati Motors,company,13.02974,77.53639
+node,11303737305,Atlas Systems,company,12.90667,77.58792
+node,3761239275,Atlas logistics (P) Ltd,it,12.95968,77.64705
+node,11821504019,Atlassian,company,12.95274,77.64143
+node,13013034414,Atlassian,company,12.95106,77.64116
+way,1054489005,Atomic Energy Division,research,12.95394,77.5176
+node,4167059887,"Atotech, India",company,12.81114,77.6634
+node,10293635627,Attic Space,coworking,12.91624,77.63789
+node,10036568018,Attic Space Coworking & Managed Office,company,12.94436,77.61984
+node,10295524798,Attic Space Trishul,coworking,12.92942,77.63238
+node,945711488,AudioVision,company,12.97126,77.64744
+way,105322105,Augusta,office building,12.9497,77.64273
+node,6646295301,Aum Infotech Pvt Ltd,company,12.98598,77.55234
+way,1151907047,Aurbis Connective,coworking,12.97784,77.72283
+way,264294644,Aurigene Oncology Limited,office building,12.8443,77.67692
+node,12630615228,Availity India,company,13.04964,77.61876
+node,11829667644,Avalon,company,12.97197,77.71765
+way,631448577,Avana,office building,12.92171,77.66418
+node,3785899857,Avaya,it,12.97359,77.61709
+node,9253551417,Avaya,company,12.89917,77.63107
+way,462494800,Aviator,office building,12.98305,77.73838
+node,3844308324,Aviva Life Insurance,insurance,12.97286,77.61558
+node,3785996106,Avtec Ltd Power products Division,company,12.97346,77.61631
+node,9870882726,Awfis,coworking,12.97162,77.60596
+node,10236025508,Awfis,coworking,12.96559,77.59625
+node,13428525781,Awfis,company,13.06036,77.59237
+node,11477159656,Axis Bank,company,13.05748,77.59429
+node,4447010310,Azul system india pvt.,company,12.932,77.68613
+way,122701307,B Block,office building,12.97378,77.72843
+node,7257189845,B G Shirke Construction Pvt. Ltd.,company,13.0208,77.58449
+way,188316106,B19/20,office building,12.84845,77.66795
+way,188315536,B23/24,office building,12.84853,77.66877
+way,188315531,B25/26,office building,12.84765,77.66865
+way,188315529,B30/31,office building,12.84962,77.66588
+way,188315538,B32/33,office building,12.84944,77.66657
+way,188315139,B34/35/36/37,office building,12.85064,77.66595
+way,188315141,B38/39/40/41,office building,12.85056,77.6668
+way,231601951,B9/10,office building,12.84786,77.66409
+node,2129295185,BBMP Kavalbyrasandra,office building,13.03137,77.61319
+way,785271577,BBMP Office,office building,13.05815,77.5063
+node,12118015807,BCM Group,company,12.97424,77.59932
+way,767631165,BEL Product Development & Innovation Centre,research,13.05689,77.55576
+node,12492736821,BEML Transit House,company,12.97564,77.61626
+node,1467794901,BESCOM,office building,12.91417,77.5907
+node,11853708711,BESCOM,company,12.99582,77.61575
+way,820135308,BESCOM Integrated Control Center,office building,12.99056,77.55186
+node,5804054862,BETA CAE Systems India Pvt. Ltd.,company,13.00766,77.55465
+way,354050918,BGL 15,office building,12.93386,77.69583
+way,1070509117,BGL 16,office building,12.93367,77.6962
+way,302544856,BGL17,office building,12.93277,77.69591
+way,487373134,BGL18,office building,12.93267,77.69518
+node,9828625308,BHIVE,coworking,12.89247,77.64231
+node,14430245255,BHIVE,coworking,12.91817,77.62557
+node,7294283058,BHIVE Workspace,coworking,12.91803,77.62458
+node,11215576576,BHIVE Workspace,coworking,12.97571,77.60323
+node,13375295967,BHIVE Workspace,coworking,12.97347,77.6165
+node,13787009001,BHIVE Workspace,coworking,12.97231,77.61503
+node,11144493705,BHive Indiranagar,company,12.97901,77.6431
+way,150214754,BMRCL Operations Office,office building,12.9879,77.64892
+node,13646673421,BMW TechWorks India,company,12.98532,77.74979
+node,3019860766,BPL,company,12.88647,77.5958
+node,9981998120,BPL Limited,company,12.97421,77.6058
+node,5776456453,BRPL Baketech Pvt LTD - Just bake,company,13.08671,77.63549
+node,11178108196,BSNL,telecommunication,12.95045,77.56738
+node,3170061243,BSNL Customer Service,telecommunication,12.97298,77.62082
+way,353374565,"BSNL Exchange, RT Nagar",telecommunication,13.0203,77.59553
+way,1270407975,BSNL Office,telecommunication,12.90706,77.56498
+node,4445373809,BT e-Serv (India) Private Limited,company,12.92491,77.68846
+node,11178140426,BTCCS,financial,12.96018,77.56934
+way,342869219,Bagmane Amber,office building,12.98761,77.69399
+way,1130678792,Bagmane Angkor East,office building,12.98734,77.70413
+way,1130678793,Bagmane Angkor West,office building,12.98736,77.70347
+way,1235735227,Bagmane Apollo,office building,12.9865,77.70391
+way,218283836,Bagmane Aquamarine Block A,office building,12.98354,77.69312
+way,1065104459,Bagmane Aquamarine Block B,office building,12.98388,77.69372
+way,1065147882,Bagmane Aquila,office building,12.98141,77.69582
+way,1065105695,Bagmane Carina East Tower,office building,12.98209,77.69903
+way,631823666,Bagmane Carina West Tower,office building,12.98225,77.69856
+way,218283838,Bagmane Citrine,office building,12.98443,77.69299
+way,323047917,Bagmane Commerz,office building,12.97861,77.65812
+way,342869176,Bagmane Coral,office building,12.98503,77.69509
+node,6201924574,Bagmane Developers Private Limited,company,12.98097,77.69623
+way,345868257,Bagmane Garnet,office building,12.98639,77.696
+way,1065147888,Bagmane Kyoto East Tower,office building,12.98519,77.70252
+way,1065147889,Bagmane Kyoto West Tower,office building,12.98534,77.70182
+way,323047935,Bagmane Lakeview,office building,12.97869,77.66052
+way,201986089,Bagmane Laurel,office building,12.97852,77.66481
+way,1110572453,Bagmane Luxor North Tower,office building,12.98447,77.70418
+way,1065147893,Bagmane Luxor South Tower,office building,12.98376,77.70415
+way,323047932,Bagmane Olympia,office building,12.97894,77.65869
+way,1235735112,Bagmane Opal,office building,12.9867,77.69672
+way,354222915,Bagmane Orion,office building,12.98001,77.69579
+way,207900363,Bagmane Parin,office building,12.97865,77.6659
+way,1065147884,Bagmane Phoenix,office building,12.98011,77.69765
+way,1065296607,Bagmane Quay,office building,12.97984,77.66468
+way,1065147866,Bagmane Rome North Tower,office building,12.98579,77.70394
+way,1065147865,Bagmane Rome South Tower,office building,12.9852,77.70389
+way,1065147887,Bagmane Taurus 1,office building,12.97935,77.69722
+way,1065147886,Bagmane Taurus 2,office building,12.97918,77.69846
+way,1065105694,Bagmane Taurus 3,office building,12.98089,77.69798
+way,1235735228,Bagmane Taurus 4,office building,12.98038,77.69897
+way,201986088,Bagmane Tridib,office building,12.97867,77.66334
+way,1197121100,Bagmane Troy,office building,12.98746,77.70253
+way,342869223,Bagmane Virgo,office building,12.9857,77.69501
+way,1065147881,Bagmane Virgo,office building,12.982,77.69689
+node,6201924573,Bagmane admin building,company,12.98065,77.69718
+node,10236050009,Bain & Company,company,12.96545,77.59628
+node,663592957,Bajaj,company,12.9756,77.59829
+node,3370115615,Bajaj / Allianz,insurance,12.98203,77.63956
+node,11897968149,Bajaj Capital Investment Centre,financial,13.00538,77.56918
+node,11949307489,Bajaj Finance Limited,financial,13.05888,77.59188
+node,10114207613,Bajaj Finserv,financial,12.93913,77.62597
+node,11219784441,Bajaj Housing Finance Limited,financial,13.06331,77.59084
+node,9783586257,Baker Hughes,company,12.97217,77.70831
+node,11178595174,Balaji Logistics,logistics,12.95904,77.56964
+way,491335672,Balsa,office building,13.05304,77.61914
+node,14432595032,Bandeja Padel,company,12.9736,77.61646
+node,10786595647,Bangalore Broadband network pvt ltd,telecommunication,13.02664,77.59115
+node,13967838017,Bangalore Trade Expo Pvt Ltd,company,12.98705,77.53865
+way,491335673,Banyan,office building,13.04395,77.61823
+node,7301798859,Banyan Data Services,company,12.97007,77.73073
+node,11935209969,Barracuda,company,12.93785,77.6056
+node,12022711150,Bathla Aluminium,company,12.99494,77.5894
+node,13649203601,Bazaarvoice Technology India,company,12.93722,77.69697
+node,3761239276,BeKcel,it,12.95976,77.64709
+node,5328436922,Beacon,company,12.92374,77.5882
+node,11359597641,Beginest,coworking,12.96771,77.64461
+node,9981919775,Beginest Harbor 1,coworking,12.96937,77.64082
+node,9779286647,Beijing Hotels Private Limited,company,12.99058,77.59433
+node,11626785028,Belden,company,13.01941,77.58468
+node,12628597301,Bellatrix Aerospace,company,12.99672,77.58501
+way,496965059,Bengaluru University Police Station,office building,12.95059,77.50026
+node,13428525780,Berkadia,company,13.0604,77.59213
+node,11309805443,Besant Technologies,company,12.9161,77.61551
+way,351082430,Beta,office building,12.95758,77.74399
+node,9981998144,BetterPlace,company,12.97291,77.61548
+node,11250792466,Betterhalf New Age Matrimony,company,12.91469,77.63249
+node,11250765213,Bewakoof.com,company,12.91408,77.63215
+way,1279060660,Bhagyalakshmi Square,company,12.91176,77.64311
+node,3642601243,Bharat Sanachar Nigam Ltd. (BSNL),telecommunication,13.10126,77.5845
+node,7043991785,Bharat Tent Works,company,12.96591,77.58971
+node,4294902742,Bharati AXA,insurance,12.98171,77.60104
+node,10715811654,Bharati Airtel,company,12.97981,77.72513
+way,676610610,Bhartiya City Block-1,office building,13.08379,77.64007
+way,676611565,Bhartiya City Block-2,office building,13.08351,77.64071
+way,1065289740,Bhartiya City Block-3 (Wing A),office building,13.08488,77.64067
+way,1065159786,Bhartiya City Block-3 (Wing B),office building,13.08469,77.64108
+node,12118802552,Bhoruka Park Pvt. Ltd.,company,12.97323,77.59901
+node,12118802549,Bhoruka Power Corporation Ltd.,company,12.97311,77.599
+node,3844299757,Bible Society of India,company,12.97258,77.61755
+node,3844299759,Bible World and Archives,company,12.97256,77.6177
+node,4307663668,Big Data Analytics,company,12.96598,77.60428
+node,4489143209,BioPlus Life Sciences Pvt. Ltd.,company,12.98862,77.73205
+way,1082360491,Biocon,company,12.83097,77.67843
+node,6863194485,Biocon,company,12.84662,77.67563
+node,1541339830,Bionivid Technology Private Limited,office building,13.00484,77.65582
+node,3785888702,Birla Sun Life Mutual Fund,financial,12.97326,77.61702
+node,13057916466,Bisleri,company,13.01345,77.58368
+node,12285677996,Bitgo,it,12.93377,77.62101
+node,4446173862,Bizframe Technologies Pvt Ltd,company,12.92959,77.68545
+node,13147635043,Blackrock,company,12.97326,77.61462
+node,13207072478,Blackstone,company,12.93743,77.67871
+way,381171222,Block 1,office building,12.94384,77.69684
+way,1070105451,Block 1,office building,12.93782,77.69633
+way,1188323426,Block 1,office building,12.94431,77.69376
+way,1212112582,Block 1,office building,12.93336,77.6903
+way,1245144211,Block 1,office building,12.98621,77.74801
+way,381171221,Block 2,office building,12.94393,77.69575
+way,1070105449,Block 2,office building,12.93711,77.6959
+way,1188323425,Block 2,office building,12.94487,77.69551
+way,1321907255,Block 2,office building,12.98725,77.74804
+way,716594118,Block 2A,office building,12.9317,77.69111
+way,716594120,Block 2B,office building,12.9307,77.69204
+way,716594119,Block 2C,office building,12.93136,77.69223
+way,716594121,Block 2D,office building,12.93047,77.69298
+way,493372456,Block 3,office building,12.94337,77.69462
+way,1070105450,Block 3,office building,12.93724,77.69695
+way,1061041083,Block 3A,office building,12.93057,77.69413
+way,1267672109,Block 3A,office building,13.12785,77.61652
+way,1064573618,Block 3B,office building,12.92967,77.69405
+way,1267672108,Block 3B,office building,13.12755,77.61766
+way,630702003,Block 5A,office building,12.9269,77.69267
+way,630702011,Block 5B,office building,12.92695,77.69208
+way,630701995,Block 5C,office building,12.92713,77.69143
+way,630702009,Block 5E,office building,12.92784,77.6918
+way,1212362589,Block 5F,office building,12.92828,77.69155
+way,1212362590,Block 5G & 5H,office building,12.92873,77.69188
+way,1060953990,Block 5I & 5J,office building,12.92857,77.69259
+way,1212362585,Block 5L,office building,12.92757,77.69265
+way,716409279,Block 7,office building,12.92961,77.69053
+way,1212362600,Block 8A,office building,12.93012,77.68833
+way,1212362598,Block 8B,office building,12.92936,77.68851
+way,1212362597,Block 8C,office building,12.92912,77.68922
+way,1212362594,Block 8D,office building,12.92984,77.68937
+way,1061038555,Block 9A,office building,12.9322,77.6895
+way,191346566,Block 9A and 9B,office building,12.92369,77.68062
+way,1061038554,Block 9B,office building,12.93278,77.68899
+way,630702007,Block 9C,office building,12.93218,77.68872
+way,688600560,Block A,office building,12.94177,77.69562
+way,1352492190,Block A,office building,13.03076,77.54167
+way,1066506670,Block B,office building,12.94104,77.69439
+way,1352492191,Block B,office building,13.03016,77.54261
+way,1066506669,Block C,office building,12.94128,77.69334
+way,491335689,Block M2,office building,13.0496,77.6188
+way,83070744,Block-1 (ABB),office building,12.99372,77.70548
+way,83070745,Block-2A,office building,12.99463,77.70524
+way,439877805,Blue Chip Computer Consultants Pvt Ltd,company,12.8766,77.64648
+node,13805636820,Blue Dart Express Limited,company,12.95712,77.66276
+node,14002423639,Bluebird India R&D Centre Pvt Ltd,company,12.99743,77.68749
+node,1462989622,Bluestar Infotech Pvt Ltd,company,12.93541,77.61487
+way,146499015,Bluetronics,company,12.83946,77.66151
+node,8336595683,Bluetronics,company,12.83944,77.66286
+node,6853514009,Boeing,company,12.98746,77.69404
+node,11205796366,Boeing,company,13.05549,77.59438
+node,11533134011,Bonatra,it,12.91532,77.64571
+node,12244739262,Bonito Designs,consulting,12.91079,77.63224
+node,13816579183,Borg Warner,company,12.98932,77.73204
+node,11949923277,Bosch,company,12.84216,77.65417
+way,111833872,Bosch RBEI 905,office building,12.93552,77.61237
+node,9946270757,Bounce Corporate Office,company,12.9159,77.59889
+node,4446499253,Bravoventure India Private Limited,company,12.94678,77.68782
+node,12987330403,Bricks and Milestones,company,12.91226,77.63314
+way,343632996,Bricks and Milestones- Corporate Office,office building,12.91225,77.63311
+node,11303737306,Bridge Health,company,12.90676,77.58791
+node,13192032438,Bridge+,coworking,12.98687,77.7363
+way,627710068,Brigade Nalapad Centre,office building,12.99297,77.70216
+node,7165561635,BrillMindz,it,12.93728,77.62662
+node,4446556941,Brillio,company,12.92501,77.68036
+node,12082405660,Brillio Technologies Pvt Ltd,company,12.93682,77.60683
+node,14318340230,Brimbus Productions Pvt Ltd,advertising_agency,12.91404,77.60927
+way,146202213,Britannia Gardens,office building,12.95882,77.65097
+node,12995318306,British Biologicals,company,12.93949,77.58488
+node,4446435129,British Telecom,company,12.92279,77.67984
+node,4445380785,"British Telecom Eco World 4A, 4B",company,12.92461,77.68846
+way,85691873,Broadcom,office building,12.92696,77.68041
+node,12060903980,Broadridge,company,12.98668,77.73073
+node,3477883868,Brocade,company,12.92395,77.67009
+way,52244628,Bruhat Bangalore Mahanagara Palike Offices,office building,12.96618,77.58852
+way,181695490,Building 1,office building,12.97937,77.71567
+way,1125371216,Building 1,office building,12.97383,77.71043
+way,1222386354,Building 1,office building,13.1102,77.60314
+way,343606157,Building 12,office building,12.92252,77.67945
+way,639378213,Building 14,office building,12.92077,77.68093
+way,124198279,Building 2,office building,12.97888,77.71489
+way,1082259056,Building 2,office building,12.97323,77.71012
+way,1245237769,Building 2,office building,12.93787,77.6807
+way,1188323403,Building 20,office building,12.93583,77.67856
+way,992731943,Building 3,office building,12.97281,77.71103
+way,452110456,Building 4,office building,12.98011,77.71542
+way,447285337,Building 5,office building,12.92345,77.68192
+way,447256109,Building 6,office building,12.92248,77.68185
+way,447530426,Buliding 8,office building,12.92378,77.68129
+node,13059169341,BuzzWorks,coworking,12.93399,77.74425
+node,9851123904,Byjus,company,12.97081,77.71796
+node,3785996107,Byte Consulting (P) Ltd,company,12.97341,77.6163
+node,14184176977,C8Y Solutions Private Limited,company,12.92747,77.69281
+node,3797621547,CA Technologies Pvt Ltd,it,12.95906,77.64813
+node,9369179902,CABC'S,it,12.97513,77.59768
+node,3808187588,CARE,financial,12.97362,77.61235
+node,14277394319,CDAC,company,12.97619,77.72642
+node,2647643916,CGI,company,12.84135,77.66702
+node,4446056637,CGI,company,12.94838,77.68925
+way,1262097989,CII Institute of Quality,research,12.97616,77.47631
+node,11178142853,CMS IT Services,it,12.95865,77.56637
+node,13646609961,CRED,company,12.98738,77.64739
+way,346526047,CRED aero,company,12.96994,77.64106
+node,10012574395,CRED aqua,company,12.96378,77.64134
+way,346526055,CRED terra,company,12.9687,77.64106
+node,10703325709,CSG,company,12.91883,77.60047
+node,4447088013,CSIR Fourth Paradigm Institute,research,12.94528,77.66611
+node,3798927552,Cachematrix Integrations Pvt Ltd,it,12.93225,77.68615
+node,4445385041,Cadence Design Systems (India) Private Limited,company,12.92438,77.68845
+way,181283409,Cafeteria and Canteen Area,office building,12.9744,77.72884
+node,12328201580,California Burrito,company,12.98197,77.64419
+node,9828605788,Calix India Development Center,company,12.99497,77.66117
+way,343690681,Campus 1,office building,12.92572,77.68673
+way,349545800,Campus 2,office building,12.92573,77.68784
+way,1243247627,Campus 30,office building,12.92166,77.68639
+way,1243247618,Campus 31,office building,12.92066,77.68632
+way,1212362525,Campus 32,office building,12.9209,77.68732
+way,1243247625,Campus 33,office building,12.9217,77.68716
+way,343690680,Campus 3A,office building,12.92498,77.68672
+way,347413436,Campus 3B,office building,12.9243,77.68748
+way,347415179,Campus 3C,office building,12.92437,77.68786
+way,447499607,Campus 4AB,office building,12.92449,77.68852
+way,1186655043,Campus 4C,office building,12.92562,77.68859
+way,1062502140,Campus 4D,office building,12.9271,77.6883
+way,639378215,Campus 5A,office building,12.92204,77.68502
+way,639378214,Campus 5B,office building,12.92206,77.68389
+way,536911311,Campus 7,office building,12.92087,77.68326
+way,447378705,Campus 8A,office building,12.91961,77.68466
+way,539500386,Campus 8B,office building,12.91988,77.68353
+way,536912129,Campus 9A,office building,12.9194,77.68615
+way,1178497013,Campus 9B,office building,12.91948,77.6867
+node,10036648020,CanApprove Immigration Consultancy Services,company,12.94227,77.62275
+way,181461602,Capgemini,company,12.96975,77.7247
+node,1097756160,Capgemini,company,12.99287,77.70346
+node,10678572924,Capgemini,company,12.97369,77.71754
+way,347066608,Capgemini Dartmoor Block,company,12.97101,77.71702
+node,4444471701,Capgemini India Private Limited,company,12.92269,77.6818
+node,6871418831,Capillary Technologies,company,12.91319,77.62571
+node,13945629497,Capital Cloud,company,12.98353,77.70412
+node,2987449040,CareerNet Technologies,company,12.93219,77.68609
+node,9880645605,Carelon Global Solutions,company,12.97056,77.70818
+node,10095905201,Carelon Global Solutions,company,13.04388,77.61842
+node,4443391067,Cargill Business Services,company,12.9205,77.6818
+node,7255929401,Cartoon Mango,company,12.99114,77.594
+node,6067924189,Cashfree Payments,company,12.92742,77.63294
+node,14183563781,Catamaran,company,12.90943,77.59938
+node,4307559702,Categies Solutions Pvt Ltd,company,12.97195,77.64731
+node,13781586354,Caterpillar,company,12.9873,77.74818
+way,109125573,Cedar,office building,13.04585,77.62018
+node,14170098124,Celebal Technologies,company,12.98491,77.75096
+node,11303711411,Cendrol,coworking,12.90609,77.591
+way,369295550,Centenary Building,office building,12.9736,77.61332
+way,1246298539,Central Ayurveda Research Institute,research,12.85777,77.52042
+way,37107313,Central Power Research Institute,research,13.02342,77.57402
+way,42407837,Central Research Laboratory,research,13.05615,77.55335
+way,1188254668,Central Tower,office building,12.92043,77.67207
+node,11870552328,Centre for Internet and Society,research,12.96282,77.61412
+node,3797616142,Century Link,it,12.93669,77.69055
+node,11205796367,Ceridian,company,13.05538,77.59462
+node,5756379552,"Cerner, Mountain Ash H2 Block",it,13.04638,77.6224
+node,11295836847,Chaitra Investments,financial,12.99855,77.56964
+node,12749935586,Champaka Feeds and Foods,company,12.98358,77.61127
+node,13289040191,Chamundeshwari Enterprises,company,12.95914,77.65742
+node,11178142878,Chandan Bulk Carriers,company,12.95245,77.56968
+node,11244942957,Chayamundo Designwear,company,12.98109,77.63904
+node,11994507397,Chemistry Lab APS,research,12.97734,77.61119
+node,3761286870,Chemm Finance Ltd,financial,12.95712,77.70086
+way,105322121,Cherry Hills,office building,12.95016,77.6416
+way,181464981,Chesa Dental Care,company,12.97993,77.7238
+node,12117975292,Chowriappa Group,company,12.975,77.59952
+way,1414808142,Cignus Tower 1,office building,12.97899,77.72946
+way,177929894,Cignus Tower 2,office building,12.97962,77.72836
+node,13829980637,Cinebazzar,company,12.91548,77.52099
+way,347059557,Cinnabar Hills,office building,12.95311,77.64283
+node,11303765271,Cipla Ltd,company,12.90668,77.57729
+way,1248882471,Cisco,company,12.93437,77.69602
+node,3385471885,Cisco,company,12.91099,77.59913
+node,5536129477,Cisco,company,12.93144,77.69131
+node,12459951923,Cisco,company,12.97403,77.61742
+node,3671350511,Cisco Video Technology India Pvt. Ltd.,company,12.9238,77.68049
+node,11280734328,Citi,company,13.05711,77.59494
+way,122483866,Citius,office building,12.98397,77.72954
+node,13694485091,Citrix Systems,company,12.9752,77.61701
+node,11559397481,Citrus Ventures,company,13.06058,77.59391
+node,12095154970,Clappia,company,12.91405,77.63219
+node,3024967812,Clayworks,coworking,12.90617,77.58476
+node,5661132609,ClearTax,it,12.90011,77.63118
+node,4798664023,Cleartrip India Pvt. Ltd.,company,12.91505,77.59885
+way,1130957355,Cloud,office building,12.95692,77.72892
+node,4084743885,CloudJet Labs,it,12.93255,77.61394
+node,11505695831,Cloudera,company,12.92754,77.63294
+node,7257189846,Cloudphysician,company,13.02091,77.5845
+way,346797243,Co-Start Hub Co working space,office building,13.0331,77.5758
+node,6075094415,Co-working Space,coworking,12.90102,77.586
+node,12676261325,CoStrategix,company,13.00693,77.55459
+node,11250768210,Codilar Technologies Pvt Ltd,company,12.91435,77.6322
+node,13355835365,Coforge,company,13.08383,77.64095
+node,9783586258,Cognizant,company,12.97235,77.70876
+way,201986090,Cognizant Technologies,office building,12.97957,77.66334
+node,11948821069,Coinswitch / Peepalco,company,12.94311,77.69235
+node,12107695369,Collab24,coworking,12.9785,77.71064
+node,9846046251,Collins Aerospace,company,12.97355,77.72121
+node,11572254990,Collins Aerospace,company,13.11604,77.60684
+node,12640113071,Collins Aerospace EDTC,company,13.11692,77.60684
+node,3788576658,ColoodOn,company,12.97028,77.61691
+node,3854006369,Comfort HVAC Systems Ltd,company,12.9592,77.65298
+node,12118862852,Comfort Work,coworking,12.9759,77.6018
+node,9811266166,Commonwealth Bank of Australia,company,13.04247,77.61951
+node,9783612896,Commvault Systems,company,12.97958,77.6646
+node,11817854567,Compass,company,13.0802,77.59239
+node,11187777137,Compile India,company,12.92998,77.6305
+way,1262098000,"Composite Technology Park, RV TIFAC",research,12.92006,77.47192
+node,12020031293,Computacenter,company,12.9373,77.60585
+node,11975333362,Computacenter India Pvt. Ltd.,company,12.966,77.59921
+node,2304498336,Concept2silicon Systems PVT Ltd,company,12.93292,77.61406
+node,9783665925,Concur Technologies,company,12.97889,77.66077
+node,9688194954,Condor Carbon,company,12.97174,77.60594
+node,12406027540,Condé Nast,company,12.97389,77.60196
+node,11472351345,Conergy,company,12.99529,77.69398
+node,3412420175,Conet Technologies,company,12.98955,77.55468
+node,3412653429,Confident Fincorp,financial,12.98914,77.55591
+node,9891898729,Confluent,company,12.94371,77.69107
+way,348134922,Connection Point,office building,12.95716,77.66271
+node,14170098129,Connectiv Supply Chain Solutions,company,12.98488,77.75105
+way,1271217728,Connectivity IT Solutions Private Limited,it,12.91968,77.56822
+node,3808148479,Consilient Technologies Pvt Ltd.,it,12.97404,77.60903
+way,141500477,Consulate 1,office building,12.96531,77.59844
+node,8784908950,Consultants Factory,company,12.91086,77.59678
+node,14170098132,Consuma Technologies,company,12.98507,77.7505
+node,3804505267,Convate Consuntancy Pvt Ltd,it,12.95956,77.65707
+node,3808148480,Convergeon,it,12.97398,77.60914
+node,10703325707,Convergys,company,12.91927,77.6007
+node,13108162627,Cooling Technologies,company,12.91421,77.60949
+node,4446245662,Copal Amba,company,12.93147,77.69134
+node,4308221257,Copyright,company,12.9819,77.60219
+way,1245759306,Core 1,office building,12.95086,77.7465
+way,1245759312,Core 2,office building,12.9507,77.74732
+way,1245759309,Core 3,office building,12.94993,77.74719
+way,1245759310,Core 4,office building,12.94994,77.74645
+node,12704428644,Cospaze,coworking,12.95736,77.73665
+node,12062749760,Counselect,company,12.98879,77.59408
+node,9777179093,Cove,coworking,12.96788,77.61143
+node,12678060786,Cowrks Residency Road,coworking,12.96611,77.59907
+node,9288431563,Craftizen Foundation,company,12.97173,77.63995
+way,130510409,Creator,office building,12.98536,77.73663
+way,1240356909,Creator,office building,12.94002,77.70005
+node,12706360454,CreditBee,company,12.90497,77.62957
+node,9963624917,Credvest,company,12.96069,77.63843
+node,9648977317,Crestaerospace,company,12.9123,77.63339
+node,3761477899,CrimsonLogic,it,12.9592,77.65456
+node,5061395361,Crown Ventures,company,12.96586,77.61449
+way,105322155,Crystal Downs,office building,12.95003,77.64414
+node,5227398201,Crystal Info Services,company,12.99934,77.54892
+node,4605313729,Cuepra Inc,company,12.97095,77.59733
+node,12073835669,Cureskin,company,12.916,77.65299
+node,5265602466,Curl Analytics,company,13.02789,77.57363
+node,4445088999,Cushman and Wakefield,company,12.94686,77.64636
+node,14184594541,Cvent,it,12.91001,77.59922
+node,9649527550,Cybrilla,company,12.91056,77.65169
+way,208960801,Cypress,office building,13.04965,77.62028
+way,119925825,Cypress Point,office building,12.95293,77.64385
+node,11178123509,DAA Capital Pvt Ltd,financial,12.95623,77.56867
+node,11527598207,DDB Mudra,company,12.95302,77.64926
+node,11554519757,DE Shaw India,company,12.92074,77.68606
+node,3477883872,DELL,company,12.92463,77.67045
+node,13013034413,DELL India Limited,company,12.95302,77.64186
+node,5234711113,DHFL Home Loans,financial,12.91703,77.57825
+node,9288431527,DHL,company,12.96822,77.63663
+node,9296258315,DHL,company,12.95893,77.59366
+node,12969573478,DHL Bkuedart courier,logistics,12.90634,77.57459
+node,12178412825,DIA-RCoE Office,company,13.02288,77.56496
+node,14184594540,DPDzero,financial,12.90994,77.59923
+node,7658290141,DTDC,company,12.95937,77.61467
+node,12063307569,DTDC,company,12.90934,77.65202
+node,14234234101,DTDC office / facility.,company,12.95469,77.64166
+node,13242482266,DXC,company,12.93562,77.67824
+node,3844308323,Dabur CGU Life Insurance Co. Pvt. Ltd,insurance,12.97297,77.61545
+node,3805505909,Daikin Airconditioning India Pvt Ltd,company,12.97223,77.61877
+node,9161008239,Daily Needs Exim Pvt. Ltd.,company,12.98246,77.53751
+node,4267988390,Daimler Truck Innovation Center India,company,12.98419,77.72823
+node,9214580849,Danlaw,company,12.97195,77.6127
+node,6433396485,Dassault Syatemes,company,12.93292,77.58107
+node,12308893237,Dassault Systems,company,12.92997,77.57409
+node,8141014998,Data Recovery Service Bangalore,it,13.02101,77.62907
+node,13783633601,DataGrokr Analytics Private Limited,company,13.0207,77.58446
+way,348560591,Datalife Cycle,it,13.0085,77.56395
+node,3973484296,Datalife Cycle Company Pvt Ltd,it,13.00782,77.56449
+node,9214185063,Dazzles and Drapes,company,12.99215,77.57521
+node,6901444618,Dbaux Technologies,company,12.96904,77.64793
+node,10066854614,DealShare,company,12.91239,77.64089
+node,10066902927,DealShare,company,12.91245,77.63967
+node,4308190000,Deem Software India Pvt Ltd,it,12.97583,77.59739
+node,9532890538,Deemandala Properties Pvt. Ltd.,company,13.00424,77.54877
+node,11395416553,Deeproot GNU Linux,company,13.00273,77.59635
+node,10012574397,Deepsource,company,12.9642,77.64183
+node,1473330334,Dell,it,12.93836,77.6295
+way,150582730,Dell EMC Tower A,office building,12.98245,77.69382
+way,150582724,Dell EMC Tower B,company,12.9818,77.69398
+node,5571447700,Dell R&D Center,company,12.9784,77.66595
+node,11572254989,Deloitte,company,12.94352,77.69862
+node,12287928347,Deloitte,company,12.92687,77.68823
+node,9828082757,Deloitte Vista,company,12.94946,77.69155
+node,4861726306,Delphi Automotive Systems Private Limited,company,12.97206,77.71854
+way,347236827,DeltaX,company,12.93373,77.62763
+node,3785996112,Dempo Group of Companies,company,12.97348,77.61642
+node,12127595678,Design Boulevard,company,12.96671,77.6364
+node,11313855102,Diatoz,company,12.96267,77.71676
+node,12511761782,Digantara,company,13.0471,77.58105
+node,13287494187,DigiKey,company,13.08471,77.6412
+node,13345699823,Digikey,company,13.08341,77.64071
+node,5061395365,Digilog Technologies,company,12.96578,77.61432
+node,11178143835,Digital India Solutions,it,12.9586,77.5649
+way,150212371,Discoverer,office building,12.98594,77.73682
+way,226983580,Ditto Insurance,office building,12.90661,77.59483
+node,9137022717,Donatebooks.org,office building,13.08299,77.61921
+node,3808603073,Dorma India Pvt Ltd.,company,12.97323,77.61367
+node,9296258289,Dotted i,company,12.95852,77.59292
+node,4446683403,Dr Ravi Labs & Research Center,company,12.92643,77.67994
+way,160194064,Dr. Raja Ramanna Complex,office building,12.98372,77.59229
+node,11736351930,Draper Startup House,coworking,12.93548,77.61331
+node,13045205430,Draup,company,12.93306,77.61491
+node,13045205431,Draup,company,12.93329,77.61484
+way,345927167,Drone Maps India,office building,12.9494,77.56131
+way,1214393457,Dukaan,company,12.91268,77.63279
+node,7291611549,Durga Bearing Co. Pvt. Ltd.,company,13.00678,77.54901
+node,3844324662,DynPro India Pvt Ltd,it,12.97442,77.61447
+way,347416226,EBC Office Space,office building,12.9169,77.6446
+way,346754239,ECOM Commodities,company,12.96932,77.74588
+node,3844336212,EDS Technologies Pvt Ltd,it,12.97434,77.61473
+node,14076117137,EPICMINDS INDIA,company,12.98627,77.54151
+way,1270623555,ERP Peers,it,12.89045,77.58157
+node,4446579412,ETAS Automotive  India Pvt. Ltd.,company,12.92519,77.68036
+node,4445089800,EXL Service,company,12.93042,77.69256
+node,1555898785,EY,consulting,12.99439,77.66084
+node,9214185059,EZ Lynx,company,12.98888,77.57543
+way,105322151,Eagle Ridge,office building,12.9486,77.64357
+way,491335682,Ebony,office building,13.04828,77.62193
+node,4445098781,Eco Smart International,company,12.94664,77.6467
+node,13345699824,Ecolab,company,13.08339,77.64076
+node,13355835368,Ecolab,company,13.08381,77.64094
+node,6646343723,Edcite,company,13.03185,77.55912
+node,3844334905,Edge Networks,it,12.97435,77.61493
+node,3846361460,Edwise,company,12.97518,77.61475
+node,3362756710,Egis Geoplan,it,12.98784,77.57242
+node,13207072479,Eightfold AI,company,12.9364,77.61085
+way,221933635,Electra,office building,12.94296,77.69208
+node,12022711151,Electronic Relays India Pvt. Ltd.,company,12.995,77.58942
+node,12788139573,Elevar Rquity,company,12.98598,77.61649
+node,3785884276,Eli Lilly Asia Inc,company,12.97345,77.61704
+node,4308225718,Elloid Animations,company,12.98249,77.60214
+way,109125571,Elm,office building,13.04682,77.62039
+way,466082614,Elnath,office building,12.94175,77.69077
+way,1274696767,Elysium,office building,12.93407,77.74431
+way,181699286,Embassy Crest Phase 1,office building,12.98558,77.72762
+way,544849413,Embassy Crest Phase 2,office building,12.98634,77.72707
+node,12706360449,Embdes,company,12.91205,77.62536
+node,3797601851,Emtec,it,12.93018,77.68419
+node,12459951922,Encora,company,12.97414,77.61742
+node,13945629499,Encora Innovations,company,12.98457,77.70377
+node,3808148481,Encore Software Ltd,it,12.97397,77.60905
+node,11178143834,Encube Marketing,advertising_agency,12.95861,77.5649
+node,13448196101,EnerMAN Technologies Pvt. Ltd.,company,13.05365,77.59859
+node,11205796370,Enercon,company,13.05547,77.59455
+node,4294930740,Enerpac,company,12.98176,77.60131
+node,11420703841,Enerpac,company,13.00618,77.58385
+node,13723584435,Enfireix Technologies Pvt Ltd.,company,13.01891,77.50982
+node,7257695666,Engagedly,company,13.01448,77.57446
+node,11533128586,Engoti Technologies,company,12.91767,77.64937
+node,9875763823,Enphase Solar Energy Pvt Ltd,company,12.9528,77.64972
+node,11297287758,EnqDB,it,12.96074,77.5089
+node,13004157194,"Ente Technologies, Inc.",it,12.95682,77.73106
+node,10715811641,Envision Technology Center,company,12.9775,77.72504
+node,11433878024,Enzyme,company,12.90845,77.65093
+node,13945642505,Epam System,company,12.98376,77.70386
+node,12059800807,Epsilon,company,13.04421,77.61665
+node,13428525776,Epson India Pvt Ltd,company,13.06045,77.59181
+node,6585785386,Equations,company,13.02588,77.60268
+node,4294930741,Equilift,company,12.98169,77.60129
+node,4294930742,Equipments & Spares Engineering (I) Pvt Ltd.,company,12.98172,77.60122
+node,12362143902,Ericsson Global,company,12.9844,77.69313
+node,14028303485,Ericsson Global,company,12.98289,77.6894
+node,9781379766,Ericsson India Global Services,company,12.98331,77.69317
+node,1839605989,Ernst & Young,company,12.9919,77.70365
+node,6219198743,Ernst & Young,company,12.97996,77.69591
+node,9781379722,Ernst & Young,company,12.98502,77.69533
+node,12845378964,Ernst and Young,company,12.97377,77.60174
+node,6515068341,Essae,company,12.92485,77.63147
+way,346473739,Etamin,office building,12.94359,77.69082
+node,11259899016,Etap,company,12.9131,77.63543
+node,14170125713,Eternal Limited,company,12.90269,77.6007
+node,14332434401,Ether Design,company,12.91658,77.65157
+way,109125560,Eucalyptus (ANZ),office building,13.04652,77.6215
+node,12190347821,Everest Engineering,company,12.97038,77.6374
+node,9954095419,Evive Software Analytics Private Limited,company,12.94004,77.62849
+node,10719546281,Evolve,coworking,12.97714,77.7108
+node,4315678615,Evora IT Solutions Private Limited,company,12.97046,77.64223
+way,307097128,Evry India,it,12.92054,77.5726
+way,347080675,Evry India,it,12.92101,77.57246
+node,11232366410,Exdera - UI UX Design Agency in Bangalore,company,12.91643,77.65148
+node,3785884273,Exeter Consulting,it,12.97333,77.61703
+node,3832812312,Exide Life Insurance,insurance,12.93708,77.58206
+node,3820249099,Exide Life Insurance Co Ltd.,insurance,12.97354,77.61342
+node,14028303484,Expedia,company,12.92908,77.68936
+way,130510408,Explorer,office building,12.98571,77.73466
+way,349797921,Exponent Energy,company,12.91461,77.64008
+node,3808608209,Export Credit Guarantee Corporation of India Limited,financial,12.97329,77.61384
+node,3808625896,Export Credit Guarantee Corporation of India Limited,financial,12.97288,77.61402
+node,6060466132,Expresscion Solutions LLP,company,12.88717,77.60025
+node,9781379721,Extreme Networks,company,12.98774,77.69404
+node,11817854566,Extron,company,13.08013,77.59237
+node,14028336557,ExxonMobil,company,12.98597,77.73592
+node,6534475885,ExxonMobil Services and Technology Private Limited,company,12.98929,77.73113
+node,6711246906,Eyecon,company,13.00049,77.55014
+node,7166168515,Eynos Business Solution,it,12.92185,77.59358
+node,11244942956,F2TH Communications Pvt. Ltd.,company,12.98083,77.63906
+node,13945629498,FAB Global Business Service,company,12.98359,77.70383
+node,9688194953,FEBA India,company,12.97242,77.61098
+node,3797621212,Fair Isaac India Software Pvt Ltd;FICO,it,12.95914,77.64816
+way,105322101,Fairwinds,office building,12.951,77.64212
+node,12119599766,Farah Builders Private Limited,company,12.97163,77.59712
+way,1214506644,Farmers service and support center,office building,13.14323,77.5889
+node,3737698475,Fashionara.com,it,12.96086,77.63651
+node,4315678616,Fast Logistics,company,12.97058,77.6471
+way,1300695633,Fenopix Technologies Pvt Ltd,it,12.9633,77.61365
+node,3541856179,Feria IT Solutions,it,12.95226,77.70024
+node,11933299451,Ferlion Labs LLP,company,12.95921,77.71788
+way,175640222,Ferns Icon,office building,12.97914,77.6938
+node,11527323944,Fidelity Investments,company,12.94938,77.64474
+node,13781586355,Fidelity Investments,company,13.04283,77.61967
+node,6491952747,Fields of View,research,12.91265,77.59021
+node,6201924570,Finastra,company,12.98243,77.69729
+node,4815124321,FireEye Cybersecurity,company,12.93192,77.60152
+node,4445449199,Firstsource Solutions Ltd.,company,12.92364,77.68248
+node,11542817280,Fiserv India,company,12.93707,77.60692
+node,1746447191,Flat World Solutions,company,12.98174,77.60095
+node,12307010797,Flavours of Delicacy Foods pvt ltd,company,12.91074,77.6295
+node,4294914715,Flex-I partners,company,12.982,77.60111
+way,347415826,Flexi Space,coworking,12.91813,77.64465
+way,146499016,Flextronics,office building,12.84132,77.66414
+node,459489322,Flextronics,company,12.84096,77.66365
+node,11232355796,Flipkart,company,12.92694,77.69264
+node,13747713838,Flipkart,company,12.99343,77.69914
+node,3394879073,Flipkart Internet Private Limited,company,12.933,77.6835
+node,11038803328,Floindex Ventures LLP,company,13.06432,77.57846
+node,11215576554,Fluence,company,12.97507,77.60632
+node,12981491767,Focus Medisales,company,12.97932,77.71207
+node,4313884779,Foradian Technologies,company,12.91598,77.65161
+node,3851937458,Formula Group,company,12.97013,77.64455
+way,122483864,Fortius,office building,12.98368,77.7301
+node,11458986889,Fossil Group,company,12.98266,77.59652
+node,3813718642,Foundation for Agrarian Studies,office building,12.97942,77.63513
+way,124079081,Foundtain Head,office building,12.94722,77.64573
+node,11229805738,Fractal Analytics,company,12.93175,77.69066
+node,13778927293,Fractal Analytics ETV-1,company,12.93216,77.69031
+node,4315678617,Fraser Techno Circuits Limited,company,12.97044,77.64221
+node,3808192426,Fraunhofer,company,12.9737,77.61239
+node,5455685639,Frauscher Sensor Technology,company,12.98264,77.59398
+node,14353617845,Frauscher Sensor Technology India Private Limited,company,12.99733,77.62626
+node,4446633800,Freescale Semiconductor India Private Limited,company,12.92608,77.68046
+node,12055268756,Freshworks,company,12.92122,77.68411
+way,332394790,Frontline Grandeur,office building,12.97259,77.59829
+way,1149959374,Futura 1,office building,12.89219,77.59925
+way,1149959376,Futura 2,office building,12.89163,77.60027
+node,6584009948,Future Focus Infotech Pvt. Ltd.,company,12.97386,77.60768
+node,12117972574,Future Generali Total Insurance Solutions,insurance,12.97578,77.60438
+node,1655556666,G4S security agency,company,12.96434,77.6381
+node,8390496217,G7CR Technologies Pvt Ltd,company,12.97605,77.59877
+way,1557622996,GBA Municipal Officers and Employees Welfare Association,office building,12.96466,77.58834
+node,11290231969,GCC AB InBev India,company,12.98574,77.69517
+node,459454509,GE,company,12.84382,77.66111
+node,9891898738,GE 5G Innovation Lab,company,12.97411,77.72503
+node,1557123926,GE India,company,12.97848,77.71262
+node,3784933470,GEO Semiconductors,it,12.93231,77.68606
+way,296153958,GGR Tower - I,office building,12.92012,77.6709
+way,296153959,GGR Tower - II,office building,12.91974,77.67075
+node,3797621210,GKN Aerospace,it,12.95939,77.64822
+node,11178186971,GMS Courier Cargo,logistics,12.95875,77.5635
+way,346453553,GR Cloister,office building,12.97461,77.64073
+node,3844308321,GVK Novopan Industries Ltd,company,12.973,77.61559
+node,11411767458,GYR IT Solutions,company,12.90436,77.59901
+node,11597433497,GalaxEye Space,company,12.91624,77.65187
+node,7178905235,Galaxy Digital Network Cable TV,telecommunication,12.97338,77.68012
+node,11280734329,Gallagher,company,13.05737,77.59427
+node,13428525782,Gallagher,company,13.06065,77.59217
+node,3329120765,Ganapathraj gas agency,company,12.92963,77.58816
+node,11178186985,Garuda Vega,logistics,12.95867,77.56137
+way,231353798,Gate 5 Security Office,office building,12.83904,77.65925
+way,231353799,Gate 6 Security Office,office building,12.83801,77.65863
+node,5001543918,Gatepass,office building,12.93247,77.63113
+way,1072674717,Gateway by UKn,office building,12.96251,77.7328
+node,13299061111,Geekonomy,company,12.97034,77.60874
+node,8442182843,Geetha Enterprises,company,12.99778,77.54084
+node,10293607175,Gemstoneuniverse,company,12.97647,77.64048
+node,3477878358,GenPact,company,12.9239,77.6711
+node,12438175330,Genius Infoway Bangalore,it,12.97566,77.53576
+node,9779677628,Genser Aerospace,company,12.99509,77.58918
+node,11533575084,GeoIQ,company,12.9103,77.64477
+node,5922023349,GeoSpark,company,12.91448,77.6355
+node,13326178067,Geojit Financial Services,company,12.95884,77.65972
+way,188433218,Geological Survey of India,office building,12.91004,77.56748
+node,13904007865,Geopage Consultants,consulting,12.98553,77.53871
+node,10276162829,Giga,company,13.00262,77.55003
+way,345861841,Girija Building (Namma Yatri),office building,12.94079,77.62332
+node,10820700294,Girimti Software,company,12.95682,77.71453
+node,9783611912,GlaxoSmithKline,company,12.98452,77.70419
+node,11303765164,Glen Loren Plantations Pvt Ltd,company,12.90664,77.57802
+way,348659043,Global Axis H Block,office building,12.98268,77.72477
+way,383645142,Global Technology Park Tower A,office building,12.92711,77.6827
+way,383645143,Global Technology Park Tower B,office building,12.92647,77.68279
+way,383645144,Global Technology Park Tower C,office building,12.92568,77.68289
+node,12630615229,GlobalFoundries,company,13.05292,77.61903
+node,3419568380,Globals,company,13.03424,77.56926
+node,1831845350,Glomantra eServices Pvt. Ltd.,it,12.93423,77.61838
+node,11640138815,Go Spaze,coworking,12.92007,77.66726
+node,6746625204,Gojek,company,12.96013,77.64415
+way,1215422856,Gokulam Finance,financial,13.00659,77.57098
+node,13289040189,Gold Office,company,12.95902,77.65703
+node,11205796368,Golde Bengaluru,company,13.05534,77.59417
+node,5623433273,Golden Jaguar Elevators & Escalators India Pvt. Ltd.,company,12.98527,77.55575
+node,11527323996,Goldman Sachs,company,12.95012,77.64177
+way,1124681966,GoodWorks CoWork,coworking,12.95677,77.73104
+node,10715811661,Goodworks,coworking,12.97963,77.72439
+node,850751644,Google,company,12.99363,77.66047
+node,6634617530,Google,company,12.98213,77.69932
+node,10738611868,Google,company,12.98519,77.70252
+node,11943832902,Google,company,12.98918,77.75825
+node,12231369969,Google,company,12.9853,77.70183
+way,1087930060,Google Ananta,company,12.98268,77.69172
+node,10761062068,Google Connect Services,company,12.98885,77.7327
+way,123613252,Gopalan Global Axis,company,12.98249,77.72434
+node,6360638296,Grab Greco LLP,it,12.93135,77.6912
+node,9783612904,Grant Thornton,company,12.97842,77.66313
+way,804883141,Grasshopper,office building,12.96369,77.71926
+node,2480865067,Grassroots,it,12.99295,77.66178
+node,4445351664,GrayMatter Software Services Pvt. Ltd.,company,12.92582,77.68663
+node,9983607329,Great Learning,company,12.91786,77.64508
+way,491335688,Green Heart,office building,13.04543,77.62146
+node,4386500109,GreenView Enterprises,telecommunication,13.02645,77.60402
+node,10047410319,Greenmania Modern Retails Pvt Ltd,company,12.94011,77.62541
+node,11250752333,Greet Technologies,company,12.91458,77.63218
+node,14279289084,GroCat - Digital Marketing Agency in Bangalore,company,12.95622,77.70734
+node,10066903004,GroupCyber ID Technology,company,12.90941,77.63865
+node,3100471899,Grow Square Technologies,company,12.88414,77.5655
+node,4849577741,Gulf Aluminium Fabrication,company,12.9419,77.59372
+way,1104358054,Gulmohar,office building,13.04622,77.61905
+node,10895986045,Gupshup,company,12.93182,77.61299
+node,1824147719,Guru Tour And Travel,office building,12.95971,77.60175
+node,4447011053,HAL flight Operations & Flight Test Centre,it,12.95425,77.6795
+node,10695073056,HCL,company,12.98391,77.73323
+node,13781586363,HCL Healthcare,company,12.98025,77.60341
+node,3844318457,HCL Infosystems Ltd,it,12.97284,77.61547
+node,12999157102,HCL Tech,company,12.98278,77.7383
+node,10792859848,HCL Technologies,company,12.93274,77.69375
+node,12112044996,HCL Technologies,company,12.9748,77.6175
+node,14184176972,HCL Technologies,company,12.98031,77.66824
+node,13945642506,HCL Techonlogies,company,12.98379,77.70367
+way,52060141,HDFC Bank,office building,12.97343,77.59551
+node,3785881930,HDFC Life,insurance,12.97334,77.61674
+node,3785888701,HDFC Mutual Fund,financial,12.97329,77.61699
+node,3785903458,HDFC Securities,financial,12.97341,77.61677
+node,13644641641,HEN Technologies,it,12.92591,77.67454
+way,346773054,HM Geneva,office building,12.98872,77.59398
+way,346698504,HM Strafford,office building,12.99149,77.59192
+way,243623620,HP,office building,12.89751,77.62112
+node,1564813961,HP,company,12.98634,77.74302
+node,13063663892,HP,company,12.98452,77.74356
+way,494412940,HP Enterprise,it,12.96977,77.718
+node,4861726299,HP Enterprises,it,12.97095,77.71828
+node,5988089935,HP PPS India Software Operations Pvt Ltd,company,12.92347,77.68205
+node,3477883870,HSBC,company,12.9239,77.67035
+node,10697707100,HSBC,company,12.89215,77.59947
+node,12050347665,HSBC,company,12.99479,77.6937
+node,12112045025,HSBC Bank,company,12.97358,77.61602
+node,11853708708,Habib Solved Pvt. Ltd.,company,12.99849,77.61794
+node,1950357103,HackerEarth,company,12.9338,77.61473
+node,11684016157,HackerEarth,company,12.93414,77.61295
+node,6140712415,Hackerrank,company,12.93183,77.61317
+node,3725721585,Hafele Solutions Private Limited,company,12.97243,77.64152
+node,5306746588,Haier,company,12.94942,77.57983
+node,4490328180,Hajiameen Group of Industries,company,12.94471,77.5968
+node,11078235537,Haleon Global Capability Center,company,12.92073,77.68631
+node,11303765272,Hanatech Solutions Pvt Ltd,company,12.90668,77.57732
+node,4447033294,Hansa Green,company,12.96407,77.63938
+node,10296978081,Harasol Concepts Pvt. Ltd.,company,12.96991,77.64082
+node,5963688137,Harman,company,12.94428,77.6984
+node,10702472536,Harman Corporate Headquarters,company,12.97446,77.71159
+node,3606919326,Harman India,it,12.95333,77.69781
+node,3546632356,Harman International (india) Pvt. Ltd.,company,12.94233,77.69491
+node,7252347986,Harshal Sanghvi & Associates,company,12.96132,77.57547
+node,3383897326,HasGeek,company,12.96153,77.6443
+node,11340917379,Hathway House,company,12.98193,77.59863
+node,3844330645,Havells India Ltd,company,12.97433,77.61483
+way,491335675,Hazel,office building,13.04503,77.61854
+node,4315678619,Healthify Me,company,12.97062,77.6471
+way,1134272301,Helium,office building,12.96949,77.70739
+node,3851879457,Hellmann Worldwide Logistics,company,12.97052,77.6454
+way,1328149081,Hengst,company,13.15278,77.69435
+node,5168571697,Herbalife International Office,company,12.97129,77.61074
+node,4301452566,Hettich,company,12.9805,77.60092
+way,264102939,Hewlett Packard,it,12.83852,77.66492
+node,4444318971,Hewlett Packard Inc,company,12.92214,77.68234
+node,6869474285,Hexagon Global,company,12.91153,77.63203
+way,691138811,High Performance Computing Lab,research,12.93395,77.5358
+node,12706360456,Highsource HR Solutions,company,12.89608,77.63519
+node,9253530906,Hinduja Global Solutions Ltd.,company,12.8999,77.63119
+node,6801839057,"Hinduja Global Solutions, (HGS)",company,12.92107,77.68074
+node,3806275946,Hindustan Infrastructure Projects & Engineering Pvt Ltd,company,12.97099,77.61819
+node,2052491864,Hindustan Unilever,company,12.98884,77.73101
+node,11215663853,Hitachi Energy,company,12.99353,77.70538
+node,13428525779,Hitachi Energy,company,13.06043,77.59196
+node,5061395363,HiveMinds,company,12.96584,77.61435
+node,13781586366,Holtek Semiconductor,company,13.03026,77.54262
+node,4308192382,Home interior designs e-commerce Pvt Ltd,company,12.97575,77.59739
+node,12301552846,Honda Motorcycle & Scooter India Pvt Ltd South Regional Office,company,12.98279,77.55951
+node,11250781934,HoneyKomb,coworking,12.91417,77.63223
+node,11232366369,Honeykomb,coworking,12.916,77.65219
+node,12460840952,Honeykomb Bhive,coworking,12.97133,77.61311
+node,11553915383,Honeywel,company,12.91945,77.68607
+node,11553915354,Honeywell Technology Solutions,company,12.92497,77.68686
+node,11853708710,House Of Play Education LLP,company,12.99799,77.61789
+node,12492736830,House of Aratt,company,12.97595,77.61537
+way,494678977,Huawei,company,12.96928,77.72679
+way,775230123,Hub 1,office building,13.04362,77.61641
+way,554239828,Hub 2,office building,13.04422,77.61655
+way,1186887009,Hub 4,office building,13.04642,77.61724
+way,1186887002,Hub 5,office building,13.04711,77.61731
+node,10840484305,Hubnxtdoor,company,12.88263,77.58326
+node,11250752263,Hudini,company,12.9123,77.63324
+node,12071642792,Humanetics,company,13.09483,77.59836
+node,12022180856,Hundredhands,company,12.97384,77.60227
+node,5305978521,Hussmann Services India LLP,company,12.9409,77.57299
+node,7085461657,Hustle Hub,coworking,12.9161,77.64499
+node,14130409651,HustleHub,coworking,12.91468,77.64459
+way,347515438,Hustlehub,coworking,12.91643,77.63672
+node,11475804470,Hustlehub,coworking,12.91538,77.64462
+node,12337064875,Hybrid Shifting Solutions India Private Limited,company,13.02251,77.71221
+node,3797621964,Hyder Consulting,it,12.95951,77.64831
+node,13511677808,Hyundai,company,13.01941,77.58449
+node,4294819438,IANT,company,12.9813,77.60191
+node,338524869,IBM,company,13.04242,77.62151
+way,491335678,IBM,office building,13.04265,77.62155
+node,1466508350,IBM,company,12.95199,77.64077
+node,1740206415,IBM,company,12.98376,77.73001
+node,4308351911,IBM,it,12.95214,77.64393
+node,4308351912,IBM,it,12.95297,77.64392
+node,4308351913,IBM,it,12.95322,77.64322
+node,5383668675,IBM,company,13.04772,77.62271
+node,9782061736,IBM,company,13.08484,77.64064
+node,10703306504,IBM,company,12.92442,77.60128
+node,10703325705,IBM,company,12.92499,77.60074
+node,10703325706,IBM,company,12.92503,77.60219
+node,11527324082,IBM,it,12.95147,77.64327
+node,11572254991,IBM,company,13.08411,77.64019
+node,13633679990,IBM,company,12.96837,77.70619
+node,13945629500,IBM India,company,12.98362,77.70363
+node,14170125705,IBM India,company,12.97837,77.6652
+node,11801955133,IBS Business Solutions,company,12.91699,77.63147
+node,3846365182,ICDS Securities Ltd,company,12.97506,77.61519
+node,3369909136,ICICI Direct,insurance,12.97581,77.63644
+node,3556072047,ICICI Lambaord,insurance,12.97806,77.63344
+node,3761071454,ICICI Pru Life,insurance,12.97299,77.60828
+node,1474819331,ICICI Prudential,insurance,12.93419,77.61286
+node,11897969532,ICICI Prudential,insurance,13.00713,77.5713
+node,12117971036,ICICI Securities,financial,12.97597,77.60363
+node,4308190001,ICICI Venture,company,12.97583,77.59747
+node,3808617597,IDFC Mutual Fund,financial,12.97297,77.61402
+node,12480291459,IESA,company,12.98218,77.62394
+node,12722667382,IIFL Home Loan,financial,12.98438,77.60111
+node,4444433724,INTUIT,company,12.92272,77.68238
+node,4446303444,INTUIT,company,12.924,77.68144
+node,11303766441,IP Digital,company,12.90667,77.57737
+node,1685656329,ISPG Technologies,office building,12.94112,77.58544
+node,13473280101,ISprout,company,12.93133,77.68519
+node,3785888700,Ibiden,company,12.97331,77.61697
+node,4368864094,Idea,telecommunication,12.96633,77.60657
+node,4619877790,Idea,telecommunication,12.98568,77.59577
+node,3257577969,Ignis Technology Solutions Pvt Ltd,company,12.9292,77.56248
+node,9828605789,Ignitarium,company,12.92515,77.63318
+node,10295539815,Ignitarium,company,12.91355,77.65162
+node,3844308320,Ilantus Technologies Pvt Ltd,it,12.97304,77.61548
+node,10047410917,Image Consulting Business Institute,company,12.94007,77.62499
+node,10036648019,Imarticus Learning,company,12.94233,77.6227
+node,3785998701,Impelsys India Pvt Ltd,company,12.97338,77.61644
+node,4444516315,Impetus Infotech India Pvt Ltd,company,12.92348,77.68193
+node,12139261531,InCred Wealth,company,12.98661,77.59551
+way,348080119,InMobi Technologies,company,12.93522,77.69444
+node,10049434080,Incubex,coworking,12.91703,77.64506
+way,347067990,Incubex Thrive,coworking,12.93285,77.63161
+node,14277394309,Incuspaze,coworking,12.97622,77.72589
+node,12459951925,Indecomm,company,12.97411,77.61756
+node,4308189999,Indeed,company,12.97579,77.59734
+node,11478653356,Indelec,company,12.91574,77.64526
+way,345967218,IndiQube Alpha Building,coworking,12.93948,77.69591
+way,346711953,IndiQube Brigade Square,coworking,12.97333,77.62621
+way,1125892149,IndiQube Celestia,coworking,12.92509,77.63314
+way,1066506701,IndiQube Edge,coworking,12.9222,77.66974
+way,1066506638,IndiQube Gamma,coworking,12.94196,77.69725
+node,12118752220,IndiQube Grandeur,coworking,12.9726,77.59837
+node,10138074572,IndiQube Logos,coworking,12.97238,77.61758
+way,122683284,IndiQube Omega,coworking,12.95964,77.71659
+way,754896970,IndiQube Orion,coworking,12.9041,77.64833
+way,1124838112,IndiQube Penta,coworking,12.966,77.60357
+way,328994155,IndiQube Sapphire,office building,12.96885,77.60062
+way,1070825915,IndiQube The Fore,coworking,12.90104,77.7108
+way,1066506642,IndiQube Treya,office building,12.94347,77.69877
+node,11655421632,IndiQube iNiche,coworking,12.93216,77.68603
+node,3400223538,India Bulls home loans,financial,13.00095,77.56925
+node,11220149712,Indiabulls Home Loans,financial,13.06391,77.58976
+node,3820249101,Indiabulls Securities Ltd,financial,12.97359,77.61316
+way,1071642349,Indiqube,office building,12.9143,77.63513
+node,11303761209,Indiqube,company,12.91202,77.5859
+node,11903117746,Indiqube,it,12.92229,77.66943
+node,13473281801,Indiqube,company,12.93145,77.68531
+node,13913726647,Indiqube,coworking,12.9609,77.63624
+way,331883052,Indiqube Opal,coworking,12.97713,77.63626
+node,3820249096,Indo Nissan Foods Pvt Ltd.,company,12.97357,77.61347
+node,11303767894,Indoasian,consulting,12.90671,77.57686
+node,12981491771,Infanion Software Solutions,company,12.97937,77.712
+node,11368650330,Infibeam Avenues,company,13.03553,77.57533
+node,12459951928,Infineon,company,12.97344,77.61741
+node,14127977746,Infineon,company,12.96799,77.70622
+node,9783612905,Infineon Technologies Semiconductor PVT LTD,company,12.97842,77.66449
+node,9796232688,Infinera,company,12.9715,77.61503
+way,181695501,Infinite Computer Solutions,company,12.97374,77.71598
+way,1268343122,Infomart Tech Park,company,12.93601,77.62125
+node,4308192385,Infor (Bangalore) Pvt Ltd,company,12.97576,77.59753
+node,10697707059,Infosys,company,12.91566,77.59946
+node,11303746095,Infosys,company,12.90668,77.57726
+node,11566442293,Infosys,company,13.11645,77.6055
+node,4672131192,Infosys Office,company,12.84618,77.67764
+node,10727992298,Infosys Science Foundation,company,12.93699,77.58084
+node,2377834239,Infycons Creative Software,it,12.98089,77.64588
+node,4294930739,Ingersoll Rand,company,12.98179,77.60133
+node,9953935717,Ingram Logistics,company,12.94086,77.62761
+node,2410666917,Inkoniq IT Solutions Pvt Ltd,company,12.91351,77.65166
+way,255778134,Innovator,office building,12.98603,77.73594
+node,3541856180,Insemi VLSI training & Solutions,it,12.95231,77.70025
+node,3869544569,Instakart Services Pvt Ltd,company,12.92591,77.67715
+node,6633235407,Instamojo Technologies Pvt. Ltd.,company,12.92938,77.63268
+way,1106402207,Institute of Wood Science and Technology,research,13.01209,77.57089
+node,9077225461,Institute of Wood Science and Technology,research,13.01111,77.57042
+node,5411437832,Integrated Enterprises,financial,12.93228,77.58366
+node,4446516267,Intel,company,12.92478,77.6808
+node,9851011197,Intel,company,12.92679,77.68174
+node,9851011198,Intel,company,12.92742,77.68169
+node,3496894402,Intel Technology India Pvt Ltd,it,12.95813,77.71651
+node,8370220335,Intelligence Two,company,12.99776,77.67926
+node,3797621209,Inter Call,it,12.95955,77.64828
+node,3760162266,Interface,company,12.97361,77.60331
+node,4447064801,International Aerospace Manufacting pvt.ltd,company,12.94406,77.67176
+node,4315678620,International Money Matter Private Limited,company,12.97049,77.64222
+node,11178135454,Intertec Technologies Limited,it,12.94869,77.57025
+node,3806502552,Intsol Consultants Private Limited,it,12.95811,77.70098
+node,11836724424,Intuit,it,12.92352,77.68058
+node,13850262197,Intuit,company,12.92993,77.68848
+node,4446543249,Intuit technology services,company,12.9249,77.68033
+node,11279857416,Invensis,company,12.91675,77.58956
+node,11949307019,Invent Sense,company,13.06066,77.58821
+way,1240356907,Inventor,office building,12.94044,77.70122
+node,11155621162,Inzinc Consulting India Pvt. Ltd.,consulting,12.91809,77.56185
+node,11527598192,Ipsos Research,company,12.95343,77.6493
+node,5503456948,Iron Mountain,company,12.98442,77.69291
+node,11042181457,Iss relocations,logistics,13.01867,77.6596
+node,9956124125,Ittiam,company,12.96524,77.59846
+node,13437519345,Ivanti India Development Center,company,12.97859,77.66295
+node,7043229689,Ivision Information Technologies Pvt. Ltd.,company,12.95543,77.58552
+way,348109150,Iwan Community Center,office building,12.94282,77.57789
+node,11897990845,J. V Travel Private Limited,company,13.00093,77.56949
+way,1083400623,JBR Tech Park,office building,12.97836,77.72783
+way,1230113171,JI Tech Square,office building,12.9719,77.71773
+node,13240199708,JN Rrseearch Labs LLP.,company,12.92766,77.5175
+node,6704989085,JN Tech Solutions,company,13.08138,77.5598
+way,148325529,JP Morgan,office building,12.94294,77.69604
+way,1212112583,JP Morgan Chase & Co.,company,12.93208,77.68914
+node,11102391437,JPMorgan Chase,company,12.92883,77.69163
+node,4308192474,JSA,company,12.97571,77.59734
+node,3808615269,JSW Steel Ltd,company,12.97285,77.61385
+node,6699734792,Jaaga DNA,coworking,13.00737,77.56592
+node,4542473044,"Jaaga Startup, Study and Labs",coworking,12.96569,77.60018
+node,11303758087,Jagdale Industries Pvt Ltd,company,12.90664,77.57797
+node,13318766556,Jaguar Land Rover,company,12.96288,77.72179
+node,11445715300,Jay Constructions And Consulting,company,13.09485,77.57892
+way,181699293,Jayem Logistic,company,12.98469,77.72726
+node,13063824525,Jfrog,it,12.92414,77.67115
+node,7425072952,Jiffy Cable and Datacom,company,12.83583,77.6844
+node,4844863381,Jio,telecommunication,13.01421,77.63626
+node,6497132156,Jio,company,12.92146,77.66425
+node,9573432810,Jio,company,12.99047,77.58809
+way,1423481864,Joby Joseph Interiors,office building,13.03764,77.64988
+way,180969776,John F. Welch Technology Centre,company,12.97376,77.72417
+node,663592956,Josco,company,12.97527,77.59787
+node,3844330641,Jsoft Solutions Ltd,it,12.97437,77.61463
+node,3808148477,Juki Singapore Pte Ltd,company,12.97408,77.60912
+node,2449248038,July Systems,office building,12.91434,77.62348
+way,466082619,Jupiter,office building,12.94218,77.6946
+node,3806275945,Jupiter Capital Pvt Ltd.,company,12.97114,77.61824
+node,5429445888,Juspay Technologies,it,12.94006,77.62291
+way,1168771886,Juspay Technologies Private Limited,it,12.94001,77.6229
+node,5428709397,Just Dial R&D,it,12.93559,77.61409
+node,4849618965,Justdial Limited,company,12.98484,77.59652
+node,14499734401,Justin  Elevators & Escalators,company,12.92949,77.6339
+node,4446985690,K And D Venkateswara Foods Private Limited,company,12.92156,77.66361
+way,143368254,K Block,office building,12.96435,77.58629
+node,11986964513,KBD Sugars and Distilleries Pvt. Ltd.,company,12.9983,77.58403
+node,4445348265,KPIT,company,12.92553,77.68705
+node,12367521720,KPIT Technologies,company,12.97134,77.65762
+node,4445290175,KPMG,company,12.91976,77.68455
+node,4445318819,KPMG,company,12.92572,77.68678
+node,4445089134,KPMG Global Services,company,12.93058,77.69268
+node,14482861702,Kaizen,coworking,13.03653,77.62815
+node,10253750010,KaleidEO,company,12.97066,77.61525
+node,12053283218,Kaleyra,company,12.90401,77.60129
+way,349489586,Kalyani Megnum,office building,12.89979,77.59704
+node,10719546282,Kamal Osman JamJoom Tech Services,company,12.97691,77.71087
+node,14396247101,Kaplan India Private Limited,company,12.97496,77.60444
+node,12740766401,Kapture CX,company,12.99202,77.70357
+way,164083862,Karle Premium,office building,12.9601,77.64951
+way,1217247621,Karnataka Renewable Energy Development Limited,research,12.96655,77.51161
+way,322701042,Karnataka Sports Club,office building,12.99333,77.71607
+way,322701045,Karnataka Sports Club,office building,12.99292,77.71562
+node,4005079984,Karnataka State Council for Science and Technology (KSCST),research,13.01369,77.56927
+way,1082360477,Karnataka State Sericulture Research & Development Institute,research,12.8531,77.52534
+node,2404633521,Karthavya Technologies Pvt Ltd,office building,13.0313,77.64165
+node,14004610891,Kash Kontent,company,12.89843,77.61073
+node,11309485538,Kaveri Home solutions,consulting,12.90797,77.57996
+node,6487644808,Kavin Corporation,it,12.99869,77.55036
+node,11801896515,Kavya Jain Constructions,company,12.9071,77.56105
+node,13207053073,KeenSemi,company,12.90994,77.65207
+node,12118347264,Kelachandra Group,company,12.97629,77.60154
+node,4315529534,Kelly,company,12.96974,77.63711
+node,12102162094,Kerala State Handicrafts Emporium,company,12.97428,77.60979
+node,12131844208,Kestone Marketing Services,company,12.99142,77.59153
+node,12115149774,Keya Homes Private Limited,company,12.93289,77.63148
+node,3844286519,Keystride Labs Pvt Ltd,it,12.9728,77.61655
+node,11061527379,Khatabook,company,12.91174,77.64427
+node,3357540334,Khosla Labs,company,12.91887,77.67027
+node,5304601853,Kidzmania,it,12.93642,77.54829
+node,11178116146,Kirti Integrated Solutions India Pvt. Ltd.,company,12.95152,77.56891
+node,3195448203,Klar Systems,company,12.95328,77.65292
+node,11250746988,Klay Child Development and Care,company,12.91445,77.63217
+node,6481999773,Knolskape,it,12.97555,77.63608
+way,347243838,Knowledge Square IT Park,company,12.97055,77.71695
+node,11310151435,Kosher Climate,company,12.90821,77.65167
+node,11459074351,Kotak General Insurance,insurance,12.97485,77.61516
+node,11949336787,Kotak Life,insurance,13.05969,77.59307
+node,11505724628,Kotak Securities,financial,12.94217,77.6228
+node,4101994937,Kotak Security,office building,12.9787,77.64145
+node,11007047446,KreditBee,company,12.99537,77.66699
+way,1061038567,Krishna Tech Park,office building,12.93621,77.69796
+node,11178091269,Krupa Integrated Solutions India Pvt Ltd,telecommunication,12.95864,77.56648
+node,11178079806,Kuber A1 Packaging Machinery Impex,company,12.95697,77.56723
+node,13401541094,Kwality Cable Tv Systems,telecommunication,12.95746,77.65937
+node,10212198217,LAPP India Pvt. Ltd.,company,12.93292,77.60359
+node,9920329663,LBB,company,12.96557,77.59492
+node,3851665170,LDRA Technologies Pvt Ltd,it,12.97022,77.64736
+way,232973309,LG Soft India,office building,12.93601,77.69452
+node,525288558,LIC,insurance,12.9926,77.57125
+node,3804507855,LIC,insurance,12.95955,77.656
+node,5983444942,LIC,insurance,12.96558,77.58643
+node,12525844620,LIC Housing Finance Ltd.,company,12.97092,77.60749
+way,182486682,LIC Oriental Building,office building,12.97622,77.60187
+node,11801895905,LIC Policy Holder Service Centre,insurance,12.90472,77.56083
+way,345892478,LIC of India,insurance,12.96713,77.58705
+node,14412996288,LMI Technologies,company,12.91007,77.59922
+node,11178123529,LN Marketing,advertising_agency,12.95901,77.56838
+way,1303614182,LPG Equipment Research Centre,research,13.00108,77.68066
+node,12047380769,LTIMindtree S2 Hebbal,company,13.0688,77.59201
+node,12629746502,LabCorp,company,12.98038,77.60141
+node,13781586364,LabCorp,company,13.03086,77.5416
+way,1071642357,Lakshmi Sharada Arcade,office building,12.91268,77.63334
+node,13018340595,Lam Research,company,12.98005,77.66801
+node,3788575294,Last Mile Consultants Technology Solutions Pvt Ltd,company,12.97033,77.61686
+node,4308218930,Le studio,company,12.98202,77.60178
+node,4308224069,LeGrand,company,12.98184,77.60212
+node,12052940101,LexAnalytico,company,12.93135,77.68543
+node,12459951927,Liberty General Insurance,insurance,12.97288,77.61654
+node,1732933375,Life Insurance Corporation,insurance,12.914,77.5855
+node,11178098079,Life Insurance Corporation,insurance,12.95973,77.56962
+node,12135035093,Life Insurance Corporation,insurance,12.96498,77.58589
+node,12676261310,Life Insurance Corporation,insurance,13.00695,77.5547
+node,3614535619,Life Insurance Corporation of India,insurance,12.97632,77.60195
+node,4499860910,Life Insurance Corporation of India,insurance,12.96774,77.60086
+node,2584588283,Liftoff LLC India,company,12.97347,77.60646
+node,13065585735,Lightspeed India Partners,financial,12.96797,77.6368
+way,346019713,Ligouri Bhavan - Redemptorists,office building,13.00637,77.61626
+node,9783642019,LinkedIn,company,12.92726,77.6828
+node,13945482073,LinkedIn,company,12.98679,77.70229
+node,4308192383,Livspace,company,12.97569,77.59746
+node,11385562468,Loadshare,company,12.9364,77.62736
+node,11906415921,London Stock Exchange Group LSEG,company,12.99369,77.66051
+node,12118054087,Longitude Constructions,company,12.97293,77.59894
+node,13277102835,Loungeon Ventures LLP,company,12.97112,77.60674
+node,10095905202,Lowes,company,13.04434,77.61852
+node,9835106868,Lumen,company,12.93629,77.69095
+way,264075741,M & C Building,company,12.84215,77.65991
+node,4490356400,M S Shelters Pvt Ltd,company,12.91556,77.63658
+node,4487908356,M/s Industrial Engineering Instruments,company,13.02093,77.52553
+way,169075110,M3,office building,12.92047,77.62121
+way,169075109,M4,office building,12.92031,77.62181
+node,12492736817,MAIA Estates,company,12.9756,77.61642
+node,3784933467,MDB Technologies Pvt Ltd,it,12.93211,77.68609
+node,12118752241,MFAR Developers Private Limited,company,12.96799,77.59618
+node,7214407985,MIMSYS Technologies Pvt. Ltd.,it,12.91029,77.61464
+node,3808575574,MN Dastur (P) Ltd,company,12.97332,77.61368
+node,9159664793,MOA Engineering,company,12.88018,77.56993
+way,250717631,MS Building,office building,12.97742,77.58845
+node,13355835366,MUFG,company,13.08384,77.64099
+node,3048451540,Ma Foi Analytics & Research -Discover,company,12.91813,77.65211
+node,3393485029,Madhura Developers,company,12.91042,77.58322
+node,3844332925,Madison Communications Pvt Ltd,company,12.97442,77.61483
+node,3844315070,Madura Coats Pvt Ltd,company,12.97281,77.61554
+node,9782061733,Maersk,company,13.08386,77.64096
+node,9851225179,Magenta,company,12.8936,77.60739
+node,13183594901,Magnum Networks Support Pvt. Ltd.,company,12.91403,77.6413
+node,11250794467,Magnum Technologies,company,12.91448,77.63283
+node,9910066822,Mahadwaara,company,12.96774,77.60019
+node,12651753836,Mahesh Marketing,advertising_agency,12.93662,77.74994
+node,2712115346,Mahindra Comviva Technologies Ltd.,telecommunication,13.05162,77.59541
+way,260996471,Mahogany,office building,13.05022,77.62325
+node,6489821532,Maintec Technologies Pvt Ltd,it,13.00476,77.66289
+node,12997655807,MakeMyTrip India Pvt. Ltd,company,12.93867,77.69022
+node,7235029658,Mallikarjuna Flourmills,office building,13.06627,77.55863
+node,11982389392,Malnadthota Pvt. Ltd.,company,12.99884,77.54977
+node,5304602009,Manappuram Finance,financial,12.93899,77.55232
+node,12714131195,Manappuram General Finance and Leasing,financial,12.95619,77.73248
+node,12729312342,Manappuram General Finance and Leasing,financial,12.95658,77.74575
+node,12730591140,Manappuram General Finance and Leasing,financial,12.94017,77.74683
+node,3803135741,Manappuram Gold,financial,12.95908,77.66132
+node,7124643399,Manappuram Gold,financial,12.94927,77.53668
+node,7139631473,Manappuram Gold,financial,12.95756,77.5338
+node,13172742712,Manappuram Gold Loan,financial,12.93728,77.74603
+node,12102932391,Manas IT,company,12.96076,77.60041
+node,9253530904,Mando Softtech India Pvt Ltd,company,12.90056,77.63118
+way,122668449,Manhattan Associates India Development Center,company,12.9727,77.71856
+node,12118013296,Manjushree Capital Advisors,financial,12.97428,77.59889
+node,5520248617,Mannapuram gold loan,financial,13.05545,77.6032
+node,12147783390,Mantle Solutions,company,12.97699,77.72527
+node,12072910347,Mantra Labs,company,12.98469,77.72698
+way,782063730,Manyata NXT Tower 1,office building,13.04254,77.61953
+way,782063729,Manyata NXT Tower 2,office building,13.04177,77.61944
+way,1308463762,Mapana Soudha,office building,12.98533,77.59382
+way,349698949,Maran Tower,office building,12.97001,77.61525
+node,11250811584,Margadarsi Chits,company,12.91521,77.63254
+node,12788139574,Marks and Spencer Pvt. Ltd.,company,12.98602,77.61639
+node,9781379831,Marlabs,company,12.98443,77.69335
+node,5623433274,Marudhar Infotech Services,company,12.98535,77.55573
+node,4286285519,Marudhar bankers,financial,12.97696,77.63203
+node,9783642018,Marvell Semiconductors,company,12.92652,77.6829
+node,11250844092,Marvils Consultancy,consulting,12.91775,77.63185
+node,5756379551,Mast Global Business Services India,it,13.04641,77.6227
+node,2689473337,Mastmobilemedia,company,12.91632,77.61109
+node,12047098814,MathCo,company,12.99744,77.68895
+node,11232355794,MathWorks,company,12.92861,77.69288
+node,12589624599,Mathew Digital,advertising_agency,12.90108,77.65097
+node,14361059801,Mattaparthi Nilayam Kithagnoor,company,13.03081,77.70409
+way,1372019649,Matts Corner India (P) Ltd,company,13.00374,77.66292
+node,11542415991,Maveric Systems,company,12.96484,77.59904
+node,6834046685,Max India Life Insurance,insurance,12.96881,77.64784
+node,10047410518,Max Life,insurance,12.93985,77.62561
+node,3760213020,Max Life Insurance,insurance,12.97507,77.6068
+node,11393299746,Max Life Insurance,insurance,12.9167,77.61503
+node,11178139426,Max Medico,company,12.9586,77.5649
+node,4445089987,McAfee Software India Pvt. Ltd,company,12.94674,77.64649
+node,6535103254,McKinsey & Company,company,13.0122,77.5564
+node,12845378944,McKinsey & Company,consulting,12.97532,77.60214
+node,6535088707,McKinsey & Company New Ventures,company,12.99954,77.71974
+node,6535096492,McKinsey & Company Service Center,company,12.99282,77.69964
+node,6029938785,Mech Pro Tech,company,12.97223,77.54855
+node,9851270808,Mecwin,company,12.97491,77.4468
+node,11250760185,Medha Analytics,company,12.91382,77.63252
+node,6158466326,Medi Assist,insurance,12.84817,77.66421
+node,3803145799,Medybiz Pharma,it,12.96082,77.637
+node,13345701701,Meesho,company,12.93851,77.69031
+way,1368779190,Memphis North (u/c),office building,12.98672,77.70231
+way,1368779189,Memphis South (u/c),office building,12.98612,77.70206
+node,6325151821,Mercedes-Benz Research and Development India,company,12.98576,77.72726
+node,11787241423,Mercedes-Benz Research and Development India,company,12.96368,77.7194
+node,13075411578,Merck,company,12.84238,77.65414
+way,466082618,Mercury,office building,12.94207,77.69397
+node,3785996110,Meridian Communications Pvt Ltd.,company,12.97342,77.61643
+node,5566955521,MetricStream Inc.,company,12.89811,77.63084
+way,122668437,Mfar Silverline Tech Park,office building,12.97402,77.72087
+node,10291144731,MiQ Digital,company,12.96545,77.59635
+node,7276500339,Micro Labs Limited,company,12.9843,77.57899
+node,4487939369,Microchem Services,company,12.98385,77.74855
+node,3440420564,Microchip Technology India Pvt Ltd,company,12.98185,77.72158
+node,8402628125,Microchip Technology India Pvt Ltd,company,12.97275,77.7189
+node,5950580271,Microfocus India,company,12.9786,77.66447
+way,348257481,Microgenesis,office building,12.90827,77.58732
+node,3551348536,Microland,it,12.92619,77.67996
+node,9781379832,Microland,company,12.98423,77.69289
+node,10792859847,Micron Technology Operations India,company,12.93264,77.69367
+node,4444526878,Microsemi,company,12.9234,77.68215
+node,4308351914,Microsoft,it,12.95307,77.64326
+node,4834590322,Microsoft,company,13.05108,77.62014
+node,5984858240,Microsoft,company,12.92162,77.66883
+node,11527324054,Microsoft India,company,12.95106,77.64416
+node,14170125703,Microsoft India R&D,company,12.96902,77.70718
+way,174496298,Microsoft Research and Development,company,12.96623,77.59629
+node,1851610347,Microsoft Research and Development,company,12.96613,77.59632
+node,4307563760,Microvillage Communications Pvt Ltd,company,12.97193,77.64731
+node,14184176974,Milestone Buildcon,company,13.08362,77.64003
+node,3785996113,Millward Brown Market Research Services India Pvt. Ltd,company,12.97345,77.61633
+node,4446521830,Minacs Ltd,company,12.92507,77.68035
+node,9253530907,Mindteck,company,12.89981,77.6312
+node,3485260898,"Mindtree Global Village, Phase 1",office building,12.91881,77.50252
+node,3485260900,"Mindtree Global Village, Phase 2",office building,12.91807,77.50257
+node,3485260899,"Mindtree Global Village, Phase 3",office building,12.91792,77.50339
+node,3485270356,"Mindtree Global Village, Phase 5",office building,12.9189,77.50055
+node,11873939561,Miniklub Retail Private Limited,company,12.91187,77.64306
+node,9214580854,Mirae Asset,company,12.97366,77.61273
+node,9779677627,Mission Aerospace Foundation of India,company,12.99504,77.58916
+node,958109470,Mistral Solutions Pvt Ltd,company,12.95937,77.64127
+node,3844330640,Mitsubishi Elevators and Escalators,company,12.97442,77.61466
+node,4294910400,Mittal Universal,company,12.98193,77.60109
+node,4681144789,Mobile World,telecommunication,13.03417,77.56872
+node,6056967095,Mobileiron Software India Pvt Ltd,company,12.92114,77.68329
+way,416694693,Mobilise,advertising_agency,12.96924,77.63652
+way,354223318,Mobius Tower,office building,12.98102,77.72606
+node,3851909920,Mobiveil Technologies India Pvt Ltd,it,12.97013,77.6446
+node,11303695821,Money Maze Wealth Advisors,financial,12.91049,77.58197
+node,4672149492,Moog Controls India Private Limited,company,12.84633,77.67933
+node,11372552469,Moonfrog Labs,company,12.97026,77.62819
+node,9917253717,Morfosis Architects and Structures,company,12.93723,77.57977
+node,13207072477,Morgan Stanley,company,12.93771,77.68062
+node,7293721310,Morph Design Company,company,12.97111,77.61414
+node,4488002868,Moti Sales Corporation,company,12.97185,77.59439
+node,12000326831,Motilal Oswal,company,12.98626,77.58054
+node,11458986880,Motilal Oswal Investment Services,financial,13.00887,77.56678
+node,414077705,Motorola,company,12.97923,77.65838
+node,11205796369,Mott MacDonald,company,13.05532,77.59452
+way,491335676,Mountain Ash,office building,13.04644,77.62244
+node,12459997151,Mouser Electronics,company,12.97362,77.61679
+node,12238349339,Moveinsync,it,12.91185,77.64094
+node,3477883873,Movik,company,12.92454,77.67019
+node,6420300885,Mr Registration,company,12.96141,77.6443
+node,3808605605,Mresult Services Pvt Ltd,company,12.97337,77.61369
+node,12999157103,Mu Sigma,company,12.98322,77.73833
+node,13511677807,MuSigma,company,13.0194,77.58441
+way,491335681,Mulberry,office building,13.04776,77.62281
+node,3379198118,Muniverse Traversing,it,12.92886,77.56471
+node,3370465318,Muthoot Finance,financial,12.97399,77.63573
+node,3453556784,Muthoot Finance,insurance,12.95915,77.6383
+node,3761357858,Muthoot Finance,financial,12.95638,77.70074
+node,4294806095,Muthoot Finance,financial,12.97407,77.63577
+node,4973416109,Muthoot Finance,financial,13.03123,77.63581
+node,5234807614,Muthoot Finance,financial,12.92851,77.60018
+node,5265634967,Muthoot Finance,financial,12.97514,77.55216
+node,5306751770,Muthoot Finance,financial,12.95249,77.57738
+node,9846373633,Muthoot Finance,financial,12.95639,77.69608
+node,10009275921,Muthoot Finance,financial,12.97958,77.60559
+node,10542358706,Muthoot Finance,financial,12.91972,77.62141
+node,11119061506,Muthoot Finance,financial,13.02193,77.60267
+node,11119061520,Muthoot Finance,financial,13.02427,77.59819
+node,11131430563,Muthoot Finance,financial,12.9729,77.62681
+node,11297473114,Muthoot Finance,financial,12.94346,77.59737
+node,11371245257,Muthoot Finance,financial,12.94846,77.59384
+node,11684157870,Muthoot Finance,financial,12.9614,77.63668
+node,11897985993,Muthoot Finance,financial,13.00207,77.57149
+node,11949313594,Muthoot Finance,financial,13.05885,77.59273
+node,12366562186,Muthoot Finance,financial,12.96836,77.65012
+node,12676261354,Muthoot Finance,financial,12.99796,77.55338
+node,13100714482,Muthoot Finance,financial,13.0056,77.65942
+node,13326178066,Muthoot Finance,company,12.95886,77.65972
+node,13330005337,Muthoot Finance,financial,12.91753,77.65193
+node,14094154353,Muthoot Finance,financial,13.12126,77.61963
+node,5234798713,Muthoot Fincorp,financial,12.91081,77.57318
+node,5304601944,Muthoot Fincorp,financial,12.93922,77.55169
+node,5520252722,Muthoot Fincorp,financial,13.0554,77.60314
+node,11687760728,Muthoot Fincorp,financial,12.97835,77.63151
+node,12366543366,Muthoot Fincorp,financial,12.97239,77.65206
+node,11259898960,MyGate,company,12.91219,77.63624
+node,13342712936,Myntra,company,12.94375,77.69876
+way,996044803,Mysore Fruit Products Pvt. Ltd.,company,13.01107,77.54899
+node,12118054085,Mysore Sales International Limited,company,12.97315,77.59904
+node,12134256036,Mysore Sugar,company,12.96294,77.58463
+way,97475721,NAB,office building,12.94612,77.60629
+node,9532858991,NASDAQ,company,12.96913,77.60069
+node,12117971035,NCL Group,company,12.97593,77.60383
+way,145430162,NICE Ltd,office building,12.88188,77.49426
+node,4308218516,NITCO,company,12.98202,77.60178
+way,1161960193,NMR GreenNest,office building,13.15902,77.71185
+node,13355835364,NSM,company,13.08386,77.64091
+way,330033112,NTPC Limited,company,12.97793,77.64064
+node,10276021137,NTT DATA Global Delivery Services Pvt. Ltd.,company,12.97468,77.72018
+way,197373894,NTT Data,office building,12.93644,77.5773
+node,13355835370,NTT Data Inc,company,13.08382,77.6409
+node,13781586365,NVidia,company,12.98618,77.70222
+node,338178217,NXP Semiconductors India,company,13.04488,77.62167
+node,9296258290,Naadia Mirza and Co.,company,12.95851,77.59291
+node,4294906119,Nabler,company,12.98169,77.60097
+node,13155115802,Naidu Complex,company,12.92462,77.49823
+way,346756373,Nakoda Dairy Pvt. Ltd.,company,12.94576,77.57515
+way,1182171973,Namish,office building,12.91204,77.63166
+node,14412324216,Namma Volt Energy Solutions Private Limited,company,13.07366,77.79069
+node,12528704603,Namma Yatri,company,12.94224,77.62206
+way,347074105,Narayan business Chambers,office building,12.9501,77.59249
+node,12287928394,NatWest,company,12.98012,77.69891
+node,4294907561,National Flavours and Fragrances Pvt Ltd,company,12.98194,77.60108
+node,3477883865,National Instruments,company,12.92371,77.67039
+node,3844308322,National Insurance Co Ltd,insurance,12.97291,77.61559
+node,10228570997,National Insurance Company,insurance,12.98822,77.57759
+node,9214166916,Navakarnataka Publications,company,12.98625,77.58098
+node,11237374568,Navi,company,12.92677,77.66603
+node,3761239274,Navigem Data,it,12.95974,77.64702
+node,4488800130,Navin associates,company,12.93599,77.6081
+node,4308222108,Navya Technologies Pvt Ltd,company,12.98187,77.60205
+node,3761487401,Neev Avantgarde,company,12.959,77.6545
+node,3844330644,Neev Information Technologies Pvt. Ltd,it,12.97442,77.61476
+node,11493704747,NestAway Technologies,company,12.9201,77.64521
+node,12901416853,Netradyne,company,12.98292,77.75122
+node,10978033374,Netskope India,company,12.97372,77.71181
+node,13204637950,Netsmart,company,13.0605,77.59239
+node,4294915868,Networks Infrastructure Pvt Ltd.,company,12.98205,77.60114
+node,11255385169,New India Assurance,insurance,13.00129,77.56951
+way,352714471,New Telecom Building BSNL Office,telecommunication,12.98322,77.5882
+node,13229917101,Next Coworks,coworking,12.90346,77.60511
+node,9523083610,Nexus Venture Partners,company,12.97288,77.60035
+way,181455074,Niel,office building,12.97817,77.72528
+node,12492736706,Nielsen,company,12.97453,77.61961
+node,14371900501,Nielsen Media India Pvt. Ltd,company,12.97935,77.72794
+node,14371900601,Nielsen Media India Pvt. Ltd,company,12.99113,77.7305
+node,9780918384,Nihon Communication Solutions Pvt. Ltd.,company,13.0015,77.54874
+node,4030163472,Nilenso Software,it,12.98162,77.63856
+node,9784639592,Nippon India Mutual Fund,company,12.99549,77.5713
+node,12190347823,Niqo Robotics,company,12.97061,77.63764
+node,11178124712,Nirmala Enterprises,company,12.95867,77.56689
+way,331382706,Nitesh Lexington Avenue,office building,12.9705,77.60705
+node,11303737304,Nivetti Systems,company,12.90667,77.58784
+node,10248454960,NoBroker,it,12.91445,77.67736
+way,346458058,Nobel Relators,company,12.97447,77.63559
+node,6118565489,Nokia,coworking,13.05124,77.6202
+node,928264977,Nokia Solutions and Networks,telecommunication,13.04733,77.61895
+way,863515480,North Tower,office building,12.99842,77.6266
+way,1363272825,North Tower,office building,12.92099,77.67212
+way,1307630889,North Wing,office building,12.85,77.67614
+node,4446629338,Northern Operating Services Pvt Ltd,company,12.92574,77.68047
+node,11532953848,Northern Trust,company,12.97084,77.70977
+node,14170125707,Nous Infosystems,company,12.91945,77.65016
+node,11986919829,Novel,company,12.99052,77.59909
+way,345840653,Novel Office Central,coworking,12.9751,77.61953
+node,13374150598,Novyukthi Solutions Private Limited,it,12.99607,77.57959
+way,182158569,Nuclear Power Research Corporation of India,company,12.98965,77.65301
+node,1915104214,Nucleon Technologies,office building,12.9761,77.50601
+node,12055268757,Nutanix,company,12.94395,77.69397
+node,13388013967,Nuvira Digital,company,12.9605,77.72156
+node,11533043951,Nuviso Networks Private Limited,it,12.91577,77.64464
+node,4834590323,Nvidia,company,13.05119,77.62053
+node,9796561541,ON Semiconductor,company,12.98023,77.6035
+node,8767767819,ONZE Technologies (India) Pvt Ltd,company,12.91143,77.5993
+node,2367428150,OPAL Solutions,office building,13.0696,77.55608
+node,13734016160,OSB India,company,12.99607,77.6692
+node,12462658901,Obbe Innovators,company,13.03127,77.60471
+node,11505695834,Obeya,company,12.93365,77.63012
+node,4446442141,Ocwen Financial Solutions Pvt ltd,company,12.92243,77.67989
+node,11173564854,Odessa Inc.,company,12.91981,77.67059
+way,181282748,Odyssey,office building,12.97263,77.72224
+node,3785996109,Ogilvy & Mather Pvt. Ltd.,company,12.97344,77.61639
+node,12083603352,Ola Electric,company,12.93162,77.63231
+node,12320010204,Ola Office,company,12.93133,77.61635
+node,14170098123,Olam Food Ingredients India,company,12.98498,77.75075
+node,11178186970,Olympic Parcel Service,logistics,12.95874,77.56356
+node,6681215528,Oman Air,company,12.96516,77.59788
+node,9950452453,Omega Healthcare,company,12.9535,77.64944
+node,11056202721,"Omega, Embassy Tech Square",it,12.93509,77.69351
+node,11895297475,Omnicom,company,12.96966,77.7075
+node,14170125704,One97 Communications,company,13.07083,77.58934
+node,12139261555,OneAston,company,12.98814,77.59376
+node,9828625307,Onething Design,company,12.93638,77.61075
+node,13781586362,Online Instruments,company,13.02603,77.54627
+node,11821504010,Onsemi,company,12.97892,77.72945
+way,589587840,OpenText,company,12.95319,77.64233
+node,3784933471,Operative,it,12.93227,77.68613
+way,347488190,Opteamix India Business Solutions Pvt Ltd,it,12.93649,77.57911
+node,11293201578,Optima Resources,company,12.90442,77.59404
+node,13447431101,Optimized Electrotech,company,12.97023,77.73086
+node,7104329289,Opus Desk,coworking,12.99979,77.54955
+way,134032583,Oracle,office building,12.93063,77.61021
+node,2279521055,Oracle India Pvt. Ltd.,company,12.89981,77.59725
+way,131609429,Oracle Technology Park,it,12.9343,77.60237
+node,12438161403,Oriental Insurance,insurance,12.97528,77.53665
+node,6508404389,Outsource Infotech,it,13.0255,77.653
+node,3784933472,Overture,it,12.93194,77.68608
+node,6819843990,Ovobel Foods Limited,company,12.97792,77.61803
+node,4294804051,Oyo Rooms Office,company,12.97376,77.6357
+node,12492736822,Ozone,company,12.97581,77.61586
+node,3785882542,PA Consulting Group,it,12.97335,77.61701
+node,7293719484,PC Mohan and Co.,company,12.96229,77.592
+way,520321682,PES Unit for Research,research,12.86161,77.66393
+node,11309805452,PNB Housing Finance Limited,financial,12.91629,77.61077
+node,9780918382,PRDC Infotech Pvt. Ltd.,company,13.00158,77.54821
+node,11477159658,PWC,company,13.05732,77.59458
+way,119925779,Pacific Dunes,office building,12.9521,77.6441
+node,11982693074,Padmini Productd Pvt. Ltd.,company,12.99492,77.6079
+way,491335677,Palm,office building,13.04975,77.62286
+node,9783612897,Palo Alto Networks,company,12.98001,77.66496
+node,13018340594,Palo Alto Networks,company,12.98013,77.6666
+node,11680844201,Param Innovation,company,12.92733,77.5873
+way,320711085,Parisara Bhavan,office building,12.97565,77.60362
+node,7252348085,Paxal Towe,company,12.96129,77.57539
+node,5582638021,PayPal Bengaluru,company,12.9223,77.68047
+node,11250760186,Pazcare,insurance,12.91392,77.63251
+way,348533141,Peachtree,office building,12.95154,77.64327
+node,11178186987,Peacock Advertising India Pvt ltd,advertising_agency,12.95865,77.56122
+node,11493951522,Peak XV,company,12.97471,77.64079
+node,7293719456,Pearson,company,12.96176,77.59949
+node,3463468413,Pearson Test Centre,company,12.92535,77.67465
+way,119925850,Pebble Beach,office building,12.95308,77.64321
+node,4446161417,Perdix Business Solutions,company,12.92965,77.68534
+node,9983607328,Phable,company,12.91854,77.64515
+node,11192905313,Phantom Ideas,advertising_agency,13.00263,77.62424
+node,338178218,Philips Innovation Campus,company,13.04403,77.62134
+way,491335687,Philips Innovation Campus,company,13.04379,77.62139
+node,11337001459,Philips Innovation Campus,company,13.11004,77.60317
+node,12872598871,PhonePe,company,12.92986,77.68679
+node,14185417156,PhonePe,company,12.92497,77.66993
+node,4315563375,Photoscape,company,12.96989,77.63935
+node,11994500993,Physics Lab APS,research,12.97714,77.61113
+node,12337109239,Pikkol,company,13.02249,77.71211
+way,79526870,Pine,office building,13.04728,77.6192
+way,105322136,Pine Hurst,office building,12.94959,77.6448
+way,124079084,Pine Valley,office building,12.94662,77.6462
+way,150212370,Pioneer,office building,12.98324,77.7368
+node,11282630695,Piramal Finance,company,12.99419,77.59417
+node,3370054595,Pixxel,company,12.97827,77.6452
+node,13469785380,Planvisage Software Solutions,it,12.98643,77.59526
+node,6136459711,Platify.co,company,12.97657,77.64041
+node,6485705387,Playlyfe,company,12.90991,77.64474
+node,3755324929,Plivo Communications,company,12.96818,77.65097
+node,5175698642,Ploud.io,company,13.00999,77.58316
+node,12941873235,Pneumatic Elevators And Lifts India Private Limited,company,13.02437,77.64444
+node,9735243546,Poclain Hydraulics (Puducherry) PVT LTD / Bengaluru office,company,12.93689,77.58263
+node,12686350440,Poliform,company,12.98235,77.59684
+node,10651190564,Polynex,company,12.97798,77.71038
+way,558306945,Poplar,office building,13.04971,77.62332
+way,347519945,Porter,it,12.92601,77.60012
+node,11303709291,Positive edge,company,12.90624,77.5787
+node,9689541269,Postman,company,12.97383,77.6444
+way,376371832,Practo Technologies Pvt Ltd,it,12.91538,77.5994
+node,4315678623,Pragati Galleria,company,12.97053,77.6422
+way,347127623,Prakash Jewellers,office building,13.00123,77.55055
+node,11566442300,Pratt & Whitney India,company,13.11614,77.6065
+node,12135983668,Premier Tarpaulins,company,12.96276,77.58456
+node,10279647096,Preqin,company,12.97544,77.59805
+node,11391159324,Prescinto,company,12.97133,77.61065
+node,7298370319,Prestige,company,12.92158,77.66971
+way,145259183,Prestige Alecto,company,12.84514,77.66211
+way,164210881,Prestige Atlanta,office building,12.92898,77.63276
+node,6201720093,Prestige Deloitte,company,12.98596,77.58763
+node,1351131658,Prestige Estates Limited,company,12.98019,77.60717
+way,524043737,Prestige Ferns Galaxy,office building,12.92153,77.66916
+way,348533610,Prestige Garnet,office building,12.97565,77.61597
+way,330931672,Prestige Kada,office building,12.96612,77.60505
+way,349698968,Prestige Loka,office building,12.97065,77.6151
+way,331538346,Prestige Poseidon,office building,12.9652,77.59748
+way,349545792,Prestige Trinity Center,company,12.92413,77.69541
+node,4445102215,PriceWaterhouseCoopers(US) Ltd,company,12.9464,77.64665
+node,10678401072,Prime Progression Global Commerce Private Limited,company,12.95803,77.7175
+way,610128861,Primeco The Hub,office building,12.92055,77.66854
+way,105322114,Princeville,office building,12.94965,77.64326
+node,2497768202,ProEmTech Infosytems Pvt. Ltd.,company,13.02965,77.67508
+node,8834772574,Proche Solutions,company,12.98064,77.62909
+node,10699991473,Productiva IT Solutions,company,12.95925,77.71695
+node,10009244951,Professional Couriers,company,12.98166,77.6056
+node,4307569898,Prompt Cloud,company,12.97207,77.647
+node,4446227998,Prowareness,company,12.93193,77.69081
+node,4668341913,Publicis Sapient,company,12.98246,77.69697
+node,14432597270,Puma India,company,12.99501,77.68805
+node,12492736827,Puravankara,company,12.97586,77.61567
+node,9828605793,Pure Storage India,company,12.97535,77.60191
+node,11102697099,PurpleBrick,company,12.93237,77.61485
+node,9783665926,PwC,company,12.97828,77.66097
+node,12097049981,PwC AC Bangalore,company,12.98006,77.66488
+way,346457281,QUA Nutrition Clinic,company,12.97476,77.63534
+node,13202798950,QnuLabs Pvt Ltd,company,12.9736,77.61326
+node,4444536257,QuEST Global  Engineering,company,12.92352,77.68238
+node,3743283303,Qualcomm,company,12.97278,77.71832
+node,6201853705,Qualcomm,company,12.98244,77.69853
+node,9851123907,Qualcomm,company,12.97612,77.71847
+node,9851123909,Qualcomm,company,12.97545,77.71844
+node,9851123910,Qualcomm,company,12.97448,77.71758
+node,11108008390,Qualcomm,company,12.97472,77.71879
+node,11472015243,Qualcomm,company,12.98746,77.70407
+node,13272544813,Qualcomm,company,12.9819,77.69684
+node,14170125709,Qualcomm India,company,12.9195,77.68428
+node,13747713839,Quantiphi,company,12.99361,77.69918
+node,9253530903,Quartesian Clinical Research Pvt Ltd.,company,12.9004,77.63119
+way,610124890,Quess House,office building,12.92065,77.66741
+node,4445086472,Quest Global,company,12.93063,77.69241
+node,11229805737,Quest Global,company,12.92927,77.69057
+node,3797601044,Quest Software,it,12.93027,77.68428
+node,10574674508,Quick Ride,company,12.96145,77.70127
+node,9253530916,Quinnox Inc,company,12.89768,77.63089
+node,9904108241,Quizizz,company,12.91693,77.64467
+node,13741675236,R Ramesh & Chartered Associates,consulting,12.98582,77.53802
+way,31853147,RBEI 901,office building,12.93653,77.61186
+way,133633850,RBEI Kor 903,office building,12.93652,77.61243
+node,10761165099,RCS Tech LLP,it,12.90477,77.69191
+node,11178186991,RJ Courier and Cargo Services,logistics,12.95867,77.56053
+node,14196156680,RL Polk,company,12.98727,77.64682
+way,346698593,RMJ Mandoth Towers,office building,12.99144,77.59153
+way,346527707,RMZ Latitude,office building,13.05656,77.59435
+node,11219784607,RR Homes,financial,13.06358,77.58758
+node,14349721918,RSM US Integrated Services India Private Limited,company,13.04795,77.62282
+node,12022180850,RSP Design Consultants india Pvt. Ltd.,company,12.97352,77.60282
+node,6349147379,RadCAM Technologies Pvt. Ltd,company,13.1558,77.62225
+node,12366545402,Radhakrishna Insurance Advisor,insurance,12.97068,77.6491
+way,1281342438,Radon,office building,12.96823,77.70604
+node,3956130951,Railtel,telecommunication,12.96926,77.73548
+node,9969767664,Raincode Labs India,it,12.90868,77.64866
+node,5191336429,Raja Gopal and Company,company,12.97251,77.64887
+node,12441539351,Rajneethi Political Consultants,consulting,13.00404,77.58385
+node,11180730460,Rakuten,company,12.94141,77.69913
+node,9633897020,Rakuten India,company,12.96757,77.59091
+way,331337664,Ramp Technologies,company,12.98031,77.63552
+node,11801895906,Ranganatha Swamy Enterprises,company,12.90496,77.56073
+way,346775940,Ranka Junction,office building,12.99778,77.66964
+way,181455080,Rao,office building,12.97784,77.72529
+node,13997547101,Rapido Office,company,12.93213,77.68369
+node,3808573609,Rashtriya Ispat Nigam Ltd.,company,12.97325,77.61385
+way,1347077884,Rathna Classic,office building,12.97132,77.6132
+node,11250754318,Raythink,company,12.9123,77.63319
+node,3844330643,Razorfish Technologies India,it,12.97442,77.61473
+node,4586511728,Razorpay Software Private Limited,company,12.93905,77.60951
+node,13428525777,ReSource Pro,company,13.06068,77.59199
+node,11533053967,Ready Assist,it,12.92037,77.65018
+node,3806518542,Real Time Signals,company,12.95804,77.70095
+node,3785998690,Reckitt Benckiser,company,12.9734,77.61643
+node,14177305707,Reckonsys Tech Labs Private Limited,it,12.91617,77.63102
+node,3453556792,Red Bus,it,12.95793,77.63814
+node,3198945390,"Red Hat India Pvt. Ltd, IBC Knowledge Park",office building,12.93279,77.60233
+node,5571222419,Red Hat India Pvt. Ltd.,company,12.98225,77.69905
+node,4518785999,Red Web Solutions,it,13.02094,77.67921
+way,208960417,Redwood (IBM),office building,13.0488,77.6202
+node,3808634621,Regali(x) India Pvt Ltd,company,12.97298,77.61392
+way,1088209021,Regional Sericultural Research Station,research,12.88059,77.7055
+node,3808585051,Regus,coworking,12.97329,77.6137
+node,3808614237,Regus,coworking,12.97297,77.61388
+node,4307624084,Rehav,company,12.96537,77.60217
+node,3820249098,Reliance General Insurance Co Ltd,insurance,12.97358,77.61343
+node,3820249097,Reliance Life Insurance Co Ltd,insurance,12.97355,77.61347
+node,3846361457,Reliance Mutual Fund,financial,12.97522,77.61471
+node,12050495980,Rentomojo,company,12.96713,77.71662
+node,11533108365,Reserve Bank Innovation Hub,research,12.92023,77.65103
+way,1184669162,Residents Welfare Association of Bangalore East,office building,13.00407,77.6267
+node,14170125710,Results IT India,company,12.93017,77.68686
+node,7255294911,Reva Elevators,company,13.00027,77.55211
+way,774947271,Rexroth,company,12.92832,77.50355
+node,12190347825,Rhymer Corp,company,12.97041,77.63825
+node,11533032808,RideNext Software solutions,it,12.91568,77.64457
+node,5623550271,Right Channel Advertising Agency Pvt. Ltd.,advertising_agency,12.98726,77.55584
+node,10286250896,Rigo India,company,12.99769,77.55117
+node,11232355793,Rippling,company,12.92878,77.69201
+node,9903335727,Riverbed,it,12.93641,77.69099
+node,1467921623,"Robert Bosch Engineering and Business Solutions India Pvt Ltd.,",company,12.90158,77.63288
+node,3551347251,Robert Bosch Engineering and Business Solutions Limited,it,12.92653,77.67981
+node,4308192384,Rockwell automation,company,12.97576,77.59746
+node,12072809111,Rohlig Logistics,company,12.98304,77.64046
+node,13991675703,Roku India Cherry Hills,company,12.95016,77.64167
+node,13991675704,Roku India Signature,company,12.95096,77.64408
+node,7301358108,Rollon Bearings Private Limited,company,12.98705,77.59466
+node,12125807046,Rosenberger Interconnect India Private Limited,company,12.99456,77.58985
+node,10154618309,Roshan Mansoor & Co,company,12.9801,77.60236
+way,181464984,Rossell Techsys,office building,12.98005,77.72434
+node,9828605798,Route Mobile,company,12.97354,77.61651
+node,5717097888,Routematic,company,12.97771,77.63675
+way,1240674147,Royal Oaks,office building,12.94919,77.64523
+node,10895759699,RubanBridge,company,12.91942,77.5784
+node,12484641133,Rubrik,company,12.92932,77.69071
+node,13850262198,Rubrik,company,12.92931,77.6886
+node,11178123508,Rupa Publications India Pvt Ltd,company,12.95491,77.56874
+way,122701316,S Block (Admin Building),office building,12.9744,77.72809
+way,154467998,SA1,office building,12.92494,77.60076
+way,154468218,SA2,office building,12.92451,77.60118
+way,154467767,SA3,office building,12.92508,77.60223
+way,1077021236,SABIC India Technology Center,research,12.84424,77.77073
+node,3844337732,SAGlobal India,it,12.97432,77.615
+node,6390812083,SAMAN Portable Office Solutions,company,12.87812,77.74511
+node,3477883866,SAP,company,12.92365,77.67033
+node,11553915382,SAP Ariba,company,12.91972,77.68487
+node,10093104868,SAP Fioneer,company,12.97122,77.70841
+node,1564814117,SAP Labs India,company,12.98592,77.74289
+node,4489121316,SAP Labs India Pvt. Ltd.,company,12.97885,77.71492
+node,3362756711,SBI General Insurance,insurance,12.98773,77.57242
+node,12918784602,SBI Life,insurance,12.95932,77.7463
+node,4186734977,SBI Mutual Fund Office,company,12.97197,77.60455
+node,9966238482,SBS Global Services,company,12.96467,77.71706
+node,9780918385,SICK India Pvt. Ltd.,company,13.0015,77.5487
+node,10792859846,SIXT Research & Development India Private Limited,company,12.93273,77.6939
+way,233330178,SJP1 Security Office,office building,12.91361,77.68513
+way,233255150,SJP2 Security Office,office building,12.91278,77.68437
+node,11178186992,SK Global Express and Narayana Transport,logistics,12.95864,77.56016
+node,12118802550,SKAV Developers Pvt. Ltd.,company,12.97299,77.59894
+way,243932087,SKR Towers,company,12.90595,77.59473
+node,3641313740,SLK Software,it,13.10694,77.57707
+node,11178186967,SLV Cargo Movers,logistics,12.95876,77.56397
+way,351308583,SNN Raj Pinnacle,office building,12.97706,77.71079
+node,7115975686,SOLIS,company,12.91638,77.61035
+way,122146925,SRIT House,office building,12.96299,77.71764
+node,11178186993,SRR Logistics,logistics,12.95864,77.56005
+way,816936622,SRR-K,office building,12.92624,77.68361
+way,539500389,SRR3,office building,12.92446,77.6847
+way,816914116,SRR4,office building,12.92315,77.68489
+node,3395243173,SVS Instruments and Control Systems,company,12.91025,77.5992
+node,4294897078,SW capitals Pvt Ltd,financial,12.9817,77.60115
+node,3368028795,Saartha Labs Private Labs,company,13.01012,77.64497
+node,6138976785,Saatvik Solutions LLP,company,12.92926,77.52084
+node,11180325239,Sabretooth Safety Shoes,company,13.00031,77.5501
+node,6840249301,Sacumen,company,12.93397,77.61342
+node,11801896509,Sadhana Traders,company,12.90709,77.56011
+node,11385511626,SafeSend,company,12.92779,77.63284
+node,6451583824,Safepro Video Security Research Labs,company,12.99445,77.53239
+node,7989324487,Safran Engineering Services,company,12.92025,77.66862
+node,5100578921,Safran Engineering Services India,company,12.89839,77.59442
+node,7164279510,Sahaj Software,it,12.92492,77.62786
+node,11178595158,Sai Nikethan Marketting,advertising_agency,12.95784,77.56947
+node,4445101575,Saif Partners,company,12.94663,77.64652
+node,14170098125,Saiharmony Solutions India,company,12.98472,77.75148
+node,3808585050,Saklaspur Organics Ltd.,company,12.9733,77.61382
+way,122146920,Sakti Aerospace,office building,12.96292,77.71788
+way,431537864,Salarpuria Block A,office building,12.93642,77.69098
+way,757666949,Salarpuria Block B,office building,12.93739,77.69099
+way,347188730,Salarpuria Business Center,office building,12.93389,77.61474
+way,182175820,Salarpuria Nova,office building,12.99127,77.65834
+way,431536369,Salarpuria Sattva Eminence,office building,12.9439,77.69826
+way,331512923,Salarpuria Softzone,office building,12.92452,77.67025
+way,318032598,Salco Centre,office building,12.96559,77.6011
+node,10792859853,Salesforce,it,12.93458,77.69436
+node,12287928396,Salesforce,it,12.98664,77.70409
+node,7201052041,Samartha and Suveechi,company,13.00461,77.54876
+node,6201853706,Samsung R&D Institute India - Bangalore,company,12.98021,77.6975
+node,11676386406,Samsung Semiconductor India,company,12.9875,77.70359
+node,9781379834,Samsung Semiconductor Research Institute - SSIR,company,12.985,77.69209
+node,11608263619,Sandisk,company,12.94223,77.69313
+node,10296444927,Sandur,company,13.0057,77.5838
+node,12459951924,Sandvik,company,12.97401,77.61755
+node,11250800535,Sanjeevani Farms,company,12.91449,77.6325
+node,13279112335,Sansee Technologies,company,13.00833,77.65563
+way,347565095,Santosh Complex,company,12.94013,77.57668
+node,5622287724,Sap Labs India Pvt Ltd,company,12.92449,77.67016
+node,1564814241,Sapient,company,12.98531,77.74285
+node,6681215524,Sara Futura,company,12.96595,77.59557
+way,1361893658,Sarathi International Inc.,company,12.90961,77.57542
+way,216228233,Sarathy Geotech And Engineering Services Pvt. Ltd.,office building,12.94602,77.57341
+way,105322106,Sasken,company,12.95409,77.63874
+node,12072897032,Sasmos Het Technologies Limited,company,12.98838,77.72734
+node,10238197186,SatSure Analytics India Pvt Ltd,company,12.97063,77.6151
+node,13734016159,Sattva,company,12.9962,77.66921
+node,10753151415,Satyukt Analytics Pvt Ltd,company,13.03458,77.57539
+node,11665637080,Saudia,company,12.9647,77.59718
+node,12118802546,Savills,company,12.97462,77.59711
+node,12788139575,Savills,company,12.98608,77.61631
+node,4447118958,Savvis,company,12.93711,77.69064
+way,316182462,Scalene Cybernetics Ltd,research,13.01587,77.71339
+node,14170098128,Scania Commercial Vehicles,company,12.98481,77.75123
+node,11303765886,Schindler India Pvt Ltd,company,12.90667,77.57735
+node,11975926129,Schneider Electric,company,12.9706,77.71005
+way,181284245,Schneider Electric India Pvt. Ltd.,company,12.97723,77.72935
+node,4308224071,Schoolcity Learning India Pvt Ltd,company,12.98191,77.60204
+node,12071642791,Schuco,company,13.09475,77.59859
+node,4005079987,Science Media Center,research,13.01391,77.57027
+node,11303698300,Scootsy Logistics,company,12.90602,77.58844
+node,4446233975,Seagate Technology,company,12.93184,77.69143
+node,8837020458,Searchlight Health,company,12.9558,77.64064
+node,4445078480,Sears India Bengaluru,company,12.93084,77.6917
+node,11476455951,Securiti Sciences Private Limited,company,12.96536,77.59854
+way,231342985,Security Office,office building,12.83947,77.65381
+way,231352898,Security Office,office building,12.83666,77.65755
+way,231570424,Security Office,office building,12.8502,77.66421
+node,11297435403,Seed2Sapling Education,company,13.05258,77.59825
+node,11178186996,Seenu Precision Tooling Systems,company,12.95847,77.55967
+way,1081553333,Senate 1,office building,13.04762,77.58052
+way,1081553334,Senate 2,office building,13.04705,77.58113
+node,3647023416,Sentient Infotech,company,12.9802,77.63547
+node,10293607176,Sequoia Capital,company,12.97465,77.64079
+node,494250553,Servelots,it,12.9323,77.57355
+node,9175932900,Seven Beans Coffee Company,company,12.96572,77.61295
+way,348110907,Shaale,office building,12.91916,77.57958
+node,13473280001,Shadowfax,company,12.93145,77.6852
+way,181455079,Shailendra Tech Park,office building,12.97847,77.72533
+node,13401541098,Shambhavi Auto Consultancy,consulting,12.95775,77.65948
+node,3788576657,Shankar Mahadevan Academy,company,12.97031,77.6169
+node,3761478583,Shapoorji Pallonji,company,12.95918,77.65449
+node,12052471390,Shapoorji Pallonji,company,12.97408,77.60988
+node,12118791708,Shardul Amarchand Mangaldas,company,12.97275,77.60035
+node,3806283877,Share Khan,company,12.95683,77.6984
+node,5306751769,Sharekhan,financial,12.95253,77.57743
+node,9103781543,Sharekhan,financial,12.9137,77.60838
+node,9980237103,Shell,company,12.97127,77.70787
+node,13372172801,Shell,company,12.9249,77.68869
+way,1411398443,Shilpa Emerald,office building,12.90041,77.63224
+way,349793890,Shilpa Vidya,office building,12.91,77.59933
+node,8834772572,Shipdesk,company,12.97501,77.63561
+node,13227328937,Shipsy,company,12.91154,77.6517
+node,5371976438,Shiva Shakthi Industries And Rolling Mill,company,13.05898,77.73129
+node,11897968148,Shree Hari Creations,advertising_agency,13.00541,77.56917
+node,5306746600,Shree Motors,financial,12.94955,77.58032
+node,13741675237,Shri Kalleshwara Techno Private Limited,company,12.98576,77.53809
+node,12143148723,Shri Krishna Enterprises,consulting,12.917,77.62981
+node,3392655600,Shriram Chit Funds,insurance,12.95747,77.59303
+node,3389095481,Shriram chits,company,12.98123,77.63636
+way,1099665413,Shyamnanda Centre,office building,12.91034,77.6448
+node,14184176973,Si Creva Capital Services,company,12.94368,77.69578
+node,12925434601,Si Time,company,12.92552,77.68711
+node,11178143836,Sidvin global solutions,company,12.95861,77.56491
+node,4315586581,Siematic,company,12.97012,77.64318
+node,12109492116,Siemens,company,12.84897,77.67674
+way,557926285,Siemens Healthineers,office building,12.84609,77.67845
+node,11303769041,Sierra Circuits,consulting,12.90623,77.57684
+node,7201078710,Sifang India Pvt. Ltd.,company,12.92984,77.50587
+node,11608263621,Signa Health Solutions,company,12.94415,77.69389
+way,1088209020,Silkworm Seed Technology Laboratory,research,12.88132,77.70962
+node,4672356440,Silkworm Seed Technology Laboratory,research,12.88125,77.71068
+way,79526867,Silver Fir,office building,13.0471,77.61867
+way,491335679,Silver Oak,office building,13.05111,77.62028
+node,10066854616,Simpli Contract,company,12.91244,77.64066
+node,4986598914,Sirius Embedded Software Private Limited,company,12.98066,77.63701
+node,13326122966,Sitas - NDT Engineers Pvt. Ltd,company,12.9233,77.58083
+way,1126993530,Skav Raha,office building,12.98502,77.74684
+node,4447146473,Skelta Software,company,12.93656,77.69064
+node,11862768873,Skylark Drones Private Limited,company,12.91183,77.64163
+way,147230026,Skyline Icon,office building,12.98067,77.75204
+way,347591696,Skyline Vista,office building,12.9068,77.57683
+way,1251689440,Slate House,office building,12.97871,77.63774
+node,5782886642,Sling Media,it,12.94422,77.69835
+node,14165547039,SmartFin Consulting,company,12.95633,77.69998
+node,3803142909,Smartplay Technologies,it,12.9593,77.65264
+node,9633893498,Smartworks,coworking,12.96607,77.5957
+node,13781586367,Smartworks,company,12.93734,77.69098
+node,7255929396,Smartworks - Sargod Imperial,coworking,12.97151,77.60564
+node,7255929399,Smartworks - Sirius Building,coworking,12.98919,77.59272
+node,3584675385,Snapdeal,it,12.95252,77.69944
+node,12059211990,Sobha Developers Corporate Office,company,12.93233,77.68441
+node,12999157104,Societe Generale,company,12.98267,77.73765
+node,11554519756,Sodexo India,company,12.92073,77.6866
+node,10775209484,Soft Designers,company,12.87053,77.53745
+node,12131844219,SoftInWay Turbomachinery Solutions Private Limited,company,12.99022,77.5915
+node,13295819196,Softtek,company,12.9005,77.63244
+node,8940878446,Soil and Soul (Bengaluru North),consulting,13.05408,77.59929
+way,338246704,Sonata Software,it,12.93972,77.58034
+node,4445083327,Sony,company,12.93063,77.69212
+node,4304331150,Sooktha Consulting,it,12.89909,77.60564
+node,14406346652,Sopra Steria,company,12.98512,77.75037
+node,14183563780,Soroco India,company,12.9091,77.5994
+way,343601791,Soulspace Paradigm,office building,12.95131,77.69839
+node,8402626539,Sourcebits (Ascendum Digital),it,12.93647,77.69097
+node,13106136871,South Park Commons,company,12.915,77.64499
+node,12000334356,South Point Law Offices,company,12.96864,77.60634
+way,863515481,South Tower,office building,12.9979,77.62698
+way,1363272826,South Tower,office building,12.92008,77.67184
+way,1307630888,South Wing,office building,12.84904,77.67664
+node,4489640342,South india steel industry,company,12.98679,77.73857
+node,7156536828,Space55,coworking,12.9994,77.54917
+node,9881537413,Spawn 3D,company,12.98775,77.57554
+node,4101454362,Spectranet,telecommunication,12.97875,77.64252
+node,14330648801,Spectro Cloud India,company,12.9161,77.62467
+node,8984910048,SpotOn Logistics,company,12.98122,77.60187
+node,8985700885,SpotOn logistics,logistics,12.98124,77.60179
+node,3851937459,Sree Gokulam Chit & Finance Co Pvt Ltd,financial,12.9701,77.64458
+node,12190347824,Sree Krishna Construction,company,12.97042,77.63765
+node,10651101675,Sri Chowdeswari Logistics LLP,company,12.95916,77.71873
+node,10036648021,Sri Lingootbhava Investment Consultancy,company,12.94162,77.62347
+node,7366048586,Sri Mookambika Trading Co,company,13.02166,77.54438
+way,1241308591,Sri Sai Arcade,office building,12.9185,77.64944
+node,11801895909,Sri Siddappaji Enterprises,company,12.90507,77.56009
+way,1236087661,Sri Varu Plaza,office building,12.91539,77.64498
+node,3785996108,Sridhar Homes Pvt Ltd.,company,12.97345,77.61637
+node,10715829318,SrijanTechnologies Bangalore,company,12.98151,77.72099
+node,4443464837,Srinivasa Enterprises,company,12.9483,77.6822
+way,119924857,St. Andrews,office building,12.95118,77.6443
+node,13601404526,Stag Elevators,company,13.10405,77.61647
+node,5179373222,Standard Chartered Bank,company,12.92115,77.68506
+node,12644777545,Startek,company,12.98309,77.61351
+way,1082307317,State Trading Corporatio Ltd.,office building,13.01218,77.537
+node,12019057842,Sterling,company,12.98216,77.59678
+way,350749954,Stirred Creative,advertising_agency,12.99932,77.62261
+node,3797616143,Stoke Networks Pvt Ltd,it,12.93636,77.69055
+node,5164913257,Stragure,company,12.98058,77.64609
+node,13473281901,Stronghold,company,12.93145,77.68542
+node,12127595679,Studio Interior,company,12.96644,77.63606
+node,9981919784,Stylumia,company,12.97526,77.63936
+node,3218337099,Stylusinc,company,13.01994,77.65226
+node,3805505911,Styrolution ABS (India) Pvt Ltd,company,12.97231,77.61853
+way,347111178,Sub Register Office,office building,12.95865,77.57069
+way,341776878,Subbramanya Arcade-D,company,12.92516,77.60161
+way,346128439,Subconscious Compute Pvt. Ltd.,it,13.06519,77.57985
+node,4445361533,Subex Limited,company,12.92562,77.68783
+node,7293721309,Sublime House of Tea,company,12.97145,77.61422
+way,122738030,Summit 1,office building,12.99281,77.70356
+way,122738028,Summit 2,office building,12.99188,77.70346
+node,11303711403,Sun Square Plug & Play Office Space,coworking,12.90651,77.59004
+node,6591904803,Sundaram Direct,financial,12.97855,77.63399
+way,345848121,Sunningdale,office building,12.94848,77.64444
+node,12101733051,Sunplus,it,12.96436,77.5965
+way,105322158,Sunriver,office building,12.95131,77.64062
+node,3208809160,Sunsoft Technologies,it,12.92217,77.57627
+node,7291611550,Supinco Automation Pvt. Ltd.,company,13.0069,77.54899
+node,5304601952,Surabhi Technologies,it,12.93911,77.55216
+way,202289063,Suvarna 24/7 News,office building,12.9848,77.58056
+node,2556893010,Suvidya Research Centre,research,12.83301,77.68338
+node,10651190546,Swagelok,company,12.98304,77.70873
+node,11232355795,Swiggy,company,12.98561,77.74897
+node,11178160546,Switchgear Solutions and Innovations,company,12.9586,77.56459
+node,13152414823,Switching Channels,company,12.92931,77.5763
+node,4849577742,Syed's Enterprises,company,12.94188,77.59371
+node,13945642503,Synapse Techno Design,company,12.9837,77.7043
+node,13345699820,Synechron,company,13.08339,77.64069
+node,12119599770,Synergia Foundation,company,12.97148,77.59743
+node,12047098818,Syngene,company,12.842,77.65419
+node,13112252452,Syngene,company,12.84706,77.65417
+node,7528043659,Synopsys,company,12.9379,77.60608
+node,12316542715,Synopsys,company,12.98741,77.70261
+node,1809858128,Synopsys India,company,12.9941,77.66161
+node,3453859186,Synup,company,12.93708,77.62478
+node,11303711287,T and H Indica Specialities Pvt Ltd,company,12.90664,77.57792
+node,11219782032,TATA Capital Housing Finance,financial,13.06299,77.59169
+way,159766775,TCS Dhara,office building,12.98602,77.74426
+way,159766766,TCS Jal,office building,12.98615,77.74309
+node,6761308587,TEKsystems Global Services,company,12.91988,77.68349
+node,11853518224,TF Air Systems Pvt. Ltd.,company,12.99943,77.61809
+node,3785883596,TIBCO,it,12.9734,77.61701
+node,4488717802,TMEIC Industrial Systems india Pvt. Ltd,company,12.98271,77.62517
+node,4488702704,TTP Technologies PVT. Ltd,company,13.01873,77.50522
+node,12119599769,TTS India,company,12.97133,77.59743
+way,326180336,TV9,company,12.96226,77.60165
+node,11303760910,TVM Signalling and Transportation Systems Pvt altd,company,12.90627,77.57635
+node,11303691038,TVS area office,company,12.90619,77.57809
+node,5569412921,TVS goods office,company,12.89055,77.64443
+node,3647035103,Taapari Project,company,12.97967,77.63649
+node,13816579184,Table Space,company,12.98964,77.7324
+node,9540035561,Takshashila Institution,research,12.97561,77.60273
+node,4307663669,Talent Capital,company,12.96599,77.60433
+node,9253551418,Tally Solutions Private Limited,company,12.89911,77.63107
+way,346822100,Tangent Test,company,12.95914,77.72094
+node,8940723161,Tantragna Corporation,consulting,13.09931,77.52398
+way,1178528358,Tarang,office building,12.91502,77.6852
+node,14203892897,Tarento Technologies Pvt Limited,company,12.93292,77.60334
+node,10574709771,Target,company,13.04194,77.61944
+node,14453868242,Target,company,13.04577,77.61903
+node,5008585321,Target Corporation India Ltd.,company,12.94746,77.6458
+node,5383668674,Target India,company,13.04556,77.62036
+node,10047410717,Tata AIA Life Insurance,insurance,12.94018,77.62495
+node,4307642590,Tata Capital Housing Finance,financial,12.96558,77.60382
+way,181331911,Tata Communications,company,12.98072,77.72499
+node,5931871104,Tata Consultancy Services,company,12.9872,77.73965
+node,12978349017,Tata Consultancy Services,company,13.02483,77.54501
+node,13102914273,Tata Consultancy Services,company,12.8472,77.65417
+way,145672507,Tata Consultancy Services - L Center,company,12.9776,77.7281
+node,12139160343,Tata Consulting Engineers Limited,company,12.99008,77.59099
+node,11215663854,Tata Elxsi,company,12.99354,77.70556
+node,9983607338,Tata Health,company,12.91744,77.64507
+node,3806272639,Tayana Software Solutions Pvt Ltd.,it,12.97103,77.6182
+way,491335691,Teak,office building,13.04852,77.62323
+way,313327096,Tech Mahindra,office building,12.93694,77.60622
+node,5165031520,Techclyde Services Private Limited,company,12.98232,77.6457
+node,1555901640,Technologia,company,12.9948,77.66115
+node,3760604212,Techshire Technologies Ltd,it,12.97581,77.60227
+node,11282629740,Tecnotree,company,12.98571,77.64622
+node,6857394469,Tecwink,company,13.06146,77.64187
+node,9611168902,Teepoi LLP,company,12.92372,77.57465
+way,230171945,Tejas Networks Ltd,company,12.84435,77.66598
+node,7114169185,Tejosma,company,12.92604,77.58482
+node,9811266165,Tekion,company,12.97194,77.70809
+node,13657941582,Tekion,company,12.96931,77.70727
+node,14184390544,Teradyne,company,12.9798,77.66667
+node,10015389084,Terra Economics and Analytics Lab,company,12.97014,77.6478
+node,12032606668,Terrapay,company,13.06053,77.59215
+way,94685714,Tesco,company,12.97433,77.72879
+node,14076267423,Tesla,company,12.98316,77.68947
+node,10236050010,Tesla India,company,12.96545,77.5964
+way,244577747,Tessolve,office building,12.84542,77.67583
+node,4368924807,Tessolve,company,12.84553,77.67587
+node,14170125708,Tessolve Semiconductor,company,12.92011,77.67082
+node,9783665920,Texas Instruments,company,12.97904,77.65982
+node,13018340593,Texas Instruments,company,12.97989,77.66724
+node,13055677870,Texas Instruments,company,12.98671,77.73015
+node,10673265873,Texiio Global Private Limited,it,12.91561,77.58736
+node,7195152669,Texport Garments,company,12.92841,77.50502
+node,3844332926,Thakral Services (India) Limited,company,12.97442,77.6149
+node,11542415992,Thales,company,12.96485,77.59888
+node,10291118230,The Executive Centre,coworking,13.04563,77.6212
+node,10291118231,The Executive Centre,coworking,12.98275,77.59401
+node,10291118232,The Executive Centre,coworking,12.98599,77.58743
+node,10291118233,The Executive Centre,coworking,12.93687,77.68881
+node,10291118234,The Executive Centre,coworking,12.98708,77.59097
+node,10291118235,The Executive Centre,coworking,12.95456,77.64224
+node,10291118239,The Executive Centre,coworking,12.97322,77.71018
+node,10291118243,The Executive Centre,coworking,12.97182,77.59569
+node,3393514748,The Gate Academy,company,12.91059,77.58046
+node,11215576566,The Museum by Suraj,company,12.97509,77.60292
+node,10297757291,The Mysore Tobacco Company Ltd.,company,12.96608,77.60313
+node,3785905787,The New India Assurance Co. Ltd.,insurance,12.9734,77.61628
+node,12022180857,The News Minute,company,12.97406,77.6022
+node,11303698301,The Organic World,company,12.90661,77.58869
+node,3808148475,The Oriental Insurance Co Ltd,insurance,12.97402,77.6092
+node,3805499876,The Peerless General Finance & Investment Co Ltd.,financial,12.97211,77.6184
+node,9935476938,The Professional Couriers,company,13.00666,77.56909
+node,13781586356,The Standard,company,12.93047,77.69415
+node,3406378728,The new India Assurance Co. Ltd.,insurance,12.96713,77.58921
+node,11488303738,Thermo Fischer Scientific,company,12.9714,77.7081
+node,5061395364,ThinkFounders Advisors,company,12.96588,77.61448
+node,4834767519,ThinkTac,company,13.00416,77.56235
+node,11609572818,Third Wave Coffee Roasters,company,12.97048,77.60702
+node,4294914716,Thomas Assessment Pvt Ltd,company,12.98207,77.60112
+node,1809858132,Thomson Reuters,company,12.99425,77.6613
+node,11507411611,Thomson Reuters,company,12.94764,77.68922
+node,3808206954,Thorogood Associates India Pvt. Ltd.,company,12.97301,77.60823
+node,1605300900,Thoughtworks Technologies (India) Pvt. Ltd.,company,12.92876,77.62871
+node,12190347815,Three One Coffee Engineering,company,12.9705,77.63917
+node,10651190565,Three Tech Engineers,company,12.978,77.71057
+node,11250799170,Thumbay Technologies,company,12.91477,77.63251
+node,7976322591,Tiara FBD infotech private limited,company,12.97763,77.64302
+node,12125802593,Tidalwave Solutions Private Limited,company,12.97625,77.64077
+node,6601884725,Tila,company,12.91181,77.64319
+node,5061395358,Tismo Technology Solutions,company,12.96578,77.61387
+way,1071434830,Titan,company,12.84114,77.67286
+way,1116586854,Titan,company,12.84093,77.67359
+node,9214580840,Tommy Hilfiger,company,12.97037,77.61387
+way,105322134,Torrey Pines,office building,12.95036,77.64276
+node,9795169374,Toshiba Software India Pvt Ltd,company,12.92501,77.6315
+node,11533128579,Total RCM Solutions,company,12.91858,77.64935
+node,11476455948,TotalEnergies,company,12.9652,77.59792
+way,46732338,Tower 1,office building,12.83881,77.66237
+way,1186901139,Tower 1,office building,13.06053,77.59202
+way,1220059065,Tower 1,office building,12.98283,77.68933
+way,1272039728,Tower 1,office building,12.98521,77.74968
+way,46732383,Tower 2,office building,12.83839,77.66235
+way,1134272291,Tower 2,office building,12.98483,77.75074
+way,1148876101,Tower 2,office building,13.04118,77.63998
+way,1244633656,Tower 2,office building,12.8422,77.65406
+way,46733300,Tower 21 Executive Briefing Centre (EBC),office building,12.83773,77.65731
+way,46733307,Tower 22 Learning Centre,office building,12.83805,77.65785
+way,46732594,Tower 3,office building,12.83839,77.66165
+way,1148876102,Tower 3A,office building,13.04148,77.63913
+way,46732600,Tower 4,office building,12.83832,77.66116
+way,1286010871,Tower 8A,office building,12.84727,77.65412
+way,182038135,Tower A,office building,12.98654,77.74017
+way,182651236,Tower A,office building,12.99422,77.66151
+way,1188328509,Tower A,office building,13.02491,77.54498
+way,1278772141,Tower A,office building,12.98909,77.75833
+way,182038134,Tower B,office building,12.98565,77.74007
+way,182651239,Tower B,office building,12.99498,77.66117
+way,1188328508,Tower B,office building,13.02385,77.54437
+way,182651235,Tower C,office building,12.99463,77.66064
+way,313854314,Tower C,office building,12.93276,77.6035
+way,182651237,Tower D,office building,12.99402,77.66002
+way,182651238,Tower E,office building,12.99354,77.66031
+way,346530044,Tower E,office building,12.9663,77.72575
+way,347439021,Tower F,office building,12.91948,77.49926
+way,231340475,Tower S1,office building,12.83793,77.65453
+way,1188310714,Tower S1,office building,13.0681,77.59182
+way,46714866,Tower S2,office building,12.83719,77.65441
+way,1188310715,Tower S2,office building,13.06923,77.59211
+node,14332441702,Toy It Yourself,company,12.92828,77.56344
+node,14332441701,Toy It Yourself (Workshoo),company,12.87596,77.67858
+node,4488744179,Toyota Tsusho India Pvt Ltd,company,13.01251,77.55609
+node,12139261556,Tradebulls,company,12.98817,77.59372
+node,3019860783,Transcend,company,12.88577,77.59638
+node,10295524785,Transit,company,12.92492,77.62816
+node,9858691346,Trelleborg,company,12.86715,77.65635
+node,13345699822,Tresvista,company,13.08338,77.64073
+node,13355835367,Tresvista,company,13.08384,77.6409
+node,12421899342,Tricon InfoTech Pvt. Ltd.,company,12.93039,77.61504
+node,5164983602,Trident Technologies,company,12.98114,77.64597
+node,1557198926,Trigent Software,it,12.98334,77.58548
+node,12022180855,Trilegal,company,12.97391,77.60175
+node,14170098131,Trinetra Venture India,company,12.98502,77.75064
+node,13816579182,Trintech Solutions,company,12.98912,77.73264
+node,2602625578,Trip38,it,12.92308,77.58535
+way,1037897709,TruEstate (IQOL Technologies),it,12.90508,77.6509
+node,10763268846,Truecaller,company,12.95127,77.64119
+way,1219313042,Tules Cad Cam Technologies Private Limited,company,12.97341,77.719
+node,14380442703,UD Trucks India,company,12.9801,77.66817
+node,12055268758,UHG,company,13.04284,77.61956
+node,3808148478,UNI Controls,company,12.974,77.60911
+node,14170125714,UST,company,12.99148,77.72944
+node,3820249095,UTI Mutual Fund,financial,12.9736,77.61348
+node,3862572028,UTI Mutual Fund,financial,12.96745,77.59977
+node,12808851955,UTI Mutual Fund,financial,13.0088,77.56315
+node,4447478342,Uber,company,12.91858,77.67079
+node,13049516164,Uber,company,12.90147,77.70565
+node,13701895385,Uber,company,12.93656,77.67848
+node,7085456425,Udaan,company,12.91189,77.64039
+node,12131844213,UltraTech Cement,company,12.99067,77.59148
+way,435256685,Umiya Suntech,office building,12.99201,77.73332
+node,11684157869,Unacademy,company,12.95185,77.64076
+way,348838962,Unbxd,company,12.91271,77.65258
+node,11250785226,Unbxd,company,12.91428,77.63254
+node,9648977217,Uncle Delivery Express,company,12.91232,77.6333
+node,12049261998,Unicornready,company,12.90388,77.6013
+node,11799208009,Unispace,company,12.97652,77.7184
+node,5239841928,Unisys,company,12.9007,77.70386
+node,3862100476,Unisys Global Services India Pvt Ltd,it,12.96611,77.59913
+node,2198227769,United India Insurance,office building,12.97875,77.64147
+node,2958334190,United India Insurance Co. Ltd.,insurance,12.88582,77.58212
+node,10276162830,United India Insurance Co. Ltd.,insurance,13.00286,77.55002
+node,11178098251,United India Insurance Co. Ltd.,insurance,12.95698,77.56906
+node,11219784615,United India Insurance Company,insurance,13.06358,77.58724
+node,4489837398,United India Insurance company,insurance,12.96507,77.57982
+node,4489832689,United Minerals,company,12.97175,77.59443
+node,7201052038,Uniwing Cargos Pvt. Ltd.,company,13.00712,77.54887
+way,347544364,Unizen Technologies,it,12.9174,77.62784
+node,11533128584,Unoteam Software Pvt. Ltd.,company,12.91795,77.64941
+node,13287526792,Urban Morph,company,13.03684,77.57574
+way,1089884352,Urban Vault,office building,12.91592,77.64502
+node,11982451440,Urban Vault,coworking,12.91185,77.639
+node,10878211108,Urban Vault 591,company,12.90915,77.6394
+node,10066902928,Urban Vault 97,company,12.91252,77.63963
+node,6855409794,UrbanDesk,coworking,13.00137,77.54933
+node,6855409795,UrbanDesk,coworking,12.99926,77.54967
+node,6213084552,UrbanPiper,company,12.97015,77.73107
+node,11533575083,UrbanVault,coworking,12.91035,77.64485
+node,12765777976,UrbanVault,coworking,12.91607,77.65297
+way,347437915,UrbanVault HSR Layout 1781,office building,12.91501,77.64494
+node,12238343316,Ushur,it,12.91185,77.64201
+node,13339231402,Utthunga - Product Engineering Services & Industrial Solutions Company,company,12.93649,77.57742
+node,10703325710,V2Soft,company,12.91896,77.60098
+node,3541784358,VAS technologies,it,12.95121,77.69937
+node,2901068760,VFS Global Services,company,12.98016,77.60237
+node,11676514110,VHBC,company,12.98778,77.59164
+node,12698776301,VI Mobile Store,telecommunication,12.90632,77.5736
+node,8427354830,VI mini store,telecommunication,13.02192,77.55902
+node,9532890537,VKS Shetty and Co.,company,12.99951,77.54915
+node,4378806596,VMware India,it,12.90209,77.59547
+node,2375720022,VMware Software India Pvt. Ltd.,company,12.89938,77.59688
+node,2651930666,VR e-Biz Solutions Private Limited,company,12.99625,77.5509
+way,181284240,VYMAK Group of Institutions,company,12.97661,77.72926
+node,12115251887,Vahak,company,12.92944,77.6325
+node,9858813024,Vahura,company,12.98885,77.59415
+node,12118752219,Vaishnavi,company,12.97217,77.598
+way,627979889,Vaishnavi Classic,office building,12.97343,77.59887
+way,1066396962,Vaishnavi Signature,office building,12.92586,77.67453
+way,1066915254,Vaishnavi Sovereign,office building,12.9278,77.66892
+way,1167872058,Vaishnavi Tech Square,office building,12.92665,77.66589
+way,1241545375,Vajram ONYX,office building,12.93099,77.68775
+way,493372406,Valence,office building,12.94012,77.68941
+node,7201052047,Valens Elvators,company,12.99973,77.54957
+node,4446224334,ValueLabs,company,12.93211,77.69092
+node,14184388772,Varolyn Healthcare,company,12.92897,77.63281
+node,11178116149,Vasudev & Co,company,12.95034,77.56903
+node,12022210998,Vaswani Group,company,12.96647,77.61321
+way,347475323,Vector,office building,12.94078,77.68915
+node,11303683837,Vedant Projects,company,12.91058,77.58802
+way,347475365,Velocity,office building,12.94014,77.6886
+way,466082617,Venus,office building,12.94218,77.69321
+node,3808206955,Verint Systems India,it,12.97313,77.60817
+node,12171197082,Vervent India,company,13.04367,77.61659
+node,4402458590,Vesper Pharmaceuticals,company,13.07941,77.53636
+way,1252220768,Vesta,office building,12.98016,77.66792
+way,490156675,Victor,office building,12.98385,77.73818
+node,13325832537,Vidal Health,company,12.98144,77.72388
+node,11953294206,VirtuBox Infotech Pvt Ltd,it,12.92928,77.63082
+node,4445354862,Virtusa Consulting Services Pvt. Ltd.,company,12.92581,77.68705
+node,4373627030,Visa,company,12.98388,77.69399
+node,4386506498,Vishwa Vision Cable Network,telecommunication,13.02568,77.60376
+node,5304601945,Vishwadeep Chits,financial,12.93922,77.55177
+way,52058542,Vishweshwariah Towers,office building,12.98224,77.59567
+node,12491497273,Vision Karnataka Secure Solutions,it,12.92627,77.58298
+node,9253530902,Visionet Systems,it,12.9,77.63119
+way,347413702,Visitor Centre,office building,12.92591,77.68601
+node,4502324511,Vitamap Software Solutions Pvt Ltd,company,12.92585,77.58822
+node,14170098126,Vitanetwork Technologies,company,12.98484,77.75115
+node,7201052048,Vivaan Foods,company,12.99918,77.5496
+node,4308224068,Vivo,company,12.98185,77.60206
+node,4303729586,Vmoksha Technologies,company,12.92344,77.65143
+node,4849618964,Vodafone,telecommunication,12.98478,77.59703
+node,4849577723,Vodafone / Tata Docomo / Aircell,telecommunication,12.94424,77.59448
+node,4547798856,Vodafone Store,telecommunication,12.9064,77.54405
+node,1839605386,Volvo,company,12.99191,77.70345
+node,5571447701,Volvo Group India Private Limited,company,12.97899,77.66588
+node,13166901397,Voya India,company,13.04444,77.61995
+way,354223326,Voyager,office building,12.98246,77.73763
+node,5356645122,Vulcan International Insurance Brokers,company,12.98674,77.58011
+node,11533128580,Vyusync Design Solutions,company,12.91857,77.64939
+node,10651297826,WESCO,company,12.97146,77.70838
+way,1066915248,WING E,office building,12.93892,77.69018
+node,10702472537,WNS,company,12.97535,77.7113
+node,11370005071,WRI India,company,12.93698,77.57866
+way,1153742763,WTC Annexe,office building,13.01486,77.55596
+node,6420285586,WWM&CS,company,12.9614,77.64424
+node,12287928395,Walmart,company,12.93779,77.69626
+node,3797616140,Walmart Labs,it,12.93771,77.69631
+node,3808195571,Walt Disney,company,12.97352,77.61269
+node,13597927717,Warner Bros Discovery,company,12.9296,77.69419
+way,181331914,Warp Tower,office building,12.9806,77.72666
+node,11554616384,Waters India,company,12.92072,77.68688
+node,11821456358,Wayfair Global,company,12.98735,77.70355
+way,1065216816,WeWork,coworking,12.96357,77.70242
+node,6569023741,WeWork,coworking,12.99604,77.66929
+node,6569023743,WeWork,coworking,12.93103,77.69115
+node,6569023745,WeWork,coworking,12.92587,77.67232
+node,6569023746,WeWork,coworking,12.92899,77.633
+node,6569023748,WeWork,coworking,12.97462,77.60717
+node,6569023749,WeWork,coworking,13.0566,77.59454
+node,6857730768,WeWork,coworking,12.98086,77.60326
+node,7293817023,WeWork,coworking,12.93645,77.6108
+node,9214580824,WeWork,coworking,12.96882,77.61372
+node,9811266168,WeWork,coworking,12.95129,77.64094
+node,9977355608,WeWork,coworking,13.1151,77.60575
+node,10697710306,WeWork,coworking,12.88709,77.59745
+node,10946873740,WeWork,coworking,12.9421,77.69452
+node,11527324109,WeWork,coworking,12.95322,77.64288
+node,11626785029,WeWork,coworking,13.0194,77.58457
+node,13566150054,WeWork,coworking,12.92568,77.67461
+node,12074809946,WeWork 37 Cunningham,coworking,12.98749,77.59355
+node,6569023747,WeWork Galaxy,coworking,12.97357,77.60876
+node,9811266167,WeWork Manyata,coworking,13.04266,77.61954
+node,12892359309,WeWork Manyata Mahogany,coworking,13.05035,77.62332
+node,3808614235,Webb's Sales & Services (P) Ltd.,company,12.97322,77.61371
+node,13428151433,Webbirth,it,12.95131,77.49258
+node,14340249166,Webshark Web Services,it,12.90426,77.57331
+node,2623223147,Webstream.io software pvt. ltd,company,13.00743,77.65909
+node,4299313795,Weidmüller,company,12.98245,77.60163
+way,1212112581,Wells Fargo,company,12.93343,77.69025
+node,13325832539,Wells Fargo,company,12.93061,77.69423
+node,3760160087,Wenger & Watson,company,12.97374,77.60266
+node,13428525783,Westermo,company,13.06061,77.5924
+node,11608263620,Western Digital,company,12.94376,77.69314
+node,3785910892,Western Union,financial,12.97339,77.61636
+node,4545284789,Western Union muthoot finance,financial,12.90729,77.54698
+node,9858668172,Whatfix,company,12.91186,77.64025
+node,12238336186,Whatfix,it,12.91185,77.64079
+node,12238340022,Whatfix,it,12.91184,77.64059
+node,12238341979,Whatfix,it,12.91244,77.64179
+node,4307632700,Wienerberger,company,12.96528,77.6014
+node,10295524776,Wifi Dabba,company,12.92531,77.63281
+node,3785996111,Wilkinson Sword India Ltd.,company,12.9735,77.61633
+way,491335680,Willow,office building,13.0444,77.61846
+node,9777179092,Willow TV,company,12.96778,77.61134
+node,10703325711,WinWire,company,12.91889,77.60105
+way,1079506850,Wing A,office building,13.11656,77.60538
+way,1112239210,Wing A,office building,12.93174,77.61474
+way,1186566347,Wing A,office building,13.11529,77.60507
+way,1079506851,Wing B,office building,13.11618,77.60641
+way,1112239211,Wing B,office building,12.93158,77.6156
+way,1186566348,Wing B,office building,13.11511,77.60603
+way,1112239212,Wing C,office building,12.93143,77.61634
+node,9795169375,Wipro,company,12.92839,77.63289
+node,10695073042,Wipro,company,12.9862,77.73329
+node,306588561,Wipro K1 office,company,12.93383,77.61788
+node,11897964090,Wisdomleaf Technologies,company,13.00752,77.5693
+node,14170125706,Wissen Digital Systems,company,12.974,77.71854
+node,4068276044,Wizcraft International Entertainment Private Limited,company,12.96411,77.64369
+node,6013826796,Wizely office,company,12.91558,77.62693
+way,1149442736,Workplace of Wonder,office building,12.96799,77.63675
+way,347515397,Workshaala,coworking,12.91641,77.63686
+node,7216699835,Workshaala,coworking,13.04126,77.61689
+node,10753340321,Workspring Prime One Corp,coworking,12.973,77.61241
+node,11297456547,Worktrees,coworking,12.98449,77.70852
+node,11982693069,WorldSource Infotech,company,13.00119,77.62923
+way,609989206,Wuerth India Pvt. Ltd.,company,12.90569,77.69079
+node,3844334904,XIndia Steel Ltd,company,12.9744,77.61495
+way,1077649648,Xenon North,office building,12.9713,77.7082
+way,1286471307,Xenon South,office building,12.97057,77.708
+node,13295877289,Ximpasse,company,12.99786,77.52825
+node,1902205307,Xora Software Systems Pvt Ltd,it,12.95757,77.64166
+node,9780918383,YS Brands Pvt. Ltd.,company,13.00161,77.54832
+node,1473330339,Yahoo!,it,12.93832,77.62934
+node,11527323995,Yahoo!,company,12.95035,77.64289
+node,13401545215,Yarkud International,consulting,12.95822,77.65963
+way,1383193995,Yelahanka Telephone Exchange,telecommunication,13.09626,77.59371
+node,8837020452,Yellamala Goods Carrier,company,12.96914,77.62444
+node,12071642790,ZAS,company,13.09467,77.5989
+node,9891937542,ZS Associates,company,12.9871,77.5912
+node,4315678643,Zapr Media Labs,company,12.9706,77.6471
+node,11159466325,Zebra Technologies,company,12.97088,77.71021
+node,10066854615,Zepto,company,12.91239,77.64065
+node,10111497265,Zepto,company,12.93603,77.62987
+way,159980947,Zepto HQ-Bharat IT Park,company,12.91649,77.67127
+way,348322866,Zerodha Broking Limited,office building,12.90404,77.59724
+node,13563559848,Zeta,company,12.96007,77.64337
+node,10066902926,Zetwerk,company,12.91243,77.64006
+node,11237402130,Zetwerk Manufacturing,company,12.92791,77.66917
+node,5168658568,Zia Semiconductor,company,12.95769,77.60583
+node,4445330574,Zieta Technologies,company,12.92558,77.6866
+node,13882537347,Zigma Technologies,it,12.87725,77.61354
+node,14170098127,Zillow India,company,12.98476,77.75138
+node,10068956813,Zomato,company,12.93519,77.61448
+node,4799061087,Zool Tech Solutions Pvt Ltd,company,12.90775,77.64459
+node,3783577935,ZoomCars,company,12.95252,77.69938
+node,6070145685,Zoomcar India,company,12.95994,77.64414
+way,717452722,Zoomtail,company,12.94496,77.57341
+node,11542817281,Zscaler,company,12.93734,77.60695
+node,4301452565,Zuari Cement Italcimenti Group,company,12.98081,77.60101
+node,13049405750,Zurich Pvt. Ltd.,company,12.96485,77.71435
+node,3844121788,[24]7 Inc,it,12.94395,77.69586
+node,11527225681,[24]7-Inc,company,12.94736,77.64577
+node,10095905203,ansr,company,13.04365,77.6186
+node,10574709770,ansr,company,13.04169,77.61942
+node,9950452454,ansrsource,company,12.95313,77.64987
+node,3797602678,applexus,it,12.9304,77.68424
+node,720566629,appnomics,company,12.95518,77.68021
+node,9667889280,carX,company,12.84018,77.6639
+node,5668887124,codemancers,it,12.90821,77.65162
+node,7276566907,"design,string",company,12.92416,77.65367
+node,11476455950,digit,company,12.96529,77.59867
+node,11185176521,discourse.work,coworking,12.88741,77.74004
+node,9891898737,e-con Systems,company,12.97316,77.61378
+node,9288049788,eAge technologies,company,12.97433,77.63986
+node,13102910763,eBay,company,12.92825,77.69148
+node,3797602677,eMudhra,it,12.93029,77.68417
+node,14435092002,eReleGo Technologies Pvt Ltd,company,12.99556,77.55424
+node,12872620688,ebay,company,12.92994,77.68686
+node,11262402666,egov Foundation,company,12.92877,77.628
+node,11395345929,emagine,company,12.91664,77.61436
+node,5496535525,emids Technologies Pvt Ltd,company,12.90531,77.63036
+node,9159687317,emids Technologies Pvt Ltd,company,12.9115,77.62564
+node,12872631311,iQuanti,company,12.92994,77.68671
+node,9253530905,iRunway,company,12.90048,77.63118
+node,4447209004,jda software pvt.limited,company,12.93238,77.68355
+node,4489725613,kintesa world express pvt ltd,company,12.9402,77.62534
+node,7218434663,kognitiv_,company,12.91446,77.63554
+node,7087593332,mipl,company,12.99659,77.56782
+node,9197178850,nference,company,12.95351,77.65011
+node,10750816339,o9 Solutions,it,12.97337,77.71011
+node,6834406249,obvious,company,12.96541,77.59773
+node,2647643992,onMobile,company,12.84116,77.66582
+node,4483655950,orgtree,company,12.91096,77.58012
+node,11662113629,pixelsbrew solutions,company,13.00287,77.55031
+node,3832920373,plumbkart.com,it,12.97124,77.61826
+node,7114141485,rejoana technologies,company,12.92581,77.58487
+node,4447228115,replicon,company,12.93332,77.68358
+node,10924790333,slice,company,12.93325,77.63057
+node,11134754760,slice,company,12.92872,77.63306
+node,10297757296,smallcase,company,12.96607,77.60347
+node,7255929400,smartworks - Golden Millenium,coworking,12.99081,77.5938
+node,9828082732,smartworks - Karle Town Centre,coworking,13.04393,77.61345
+node,10753151413,sure.ai,company,13.03454,77.57533
+node,11309805456,valtech,company,12.91644,77.59903
+node,6646343726,vtiger,company,12.99478,77.55128
+node,10228635180,way2wealth,financial,12.98768,77.57241
+node,2621354009,weRwired,company,12.97529,77.62829
+node,11215576555,wegoo,company,12.97513,77.60634
+node,3784933468,xactly,it,12.93204,77.68606
+node,6359513385,வித்யாசாகர் வீடு,company,12.90903,77.60611
