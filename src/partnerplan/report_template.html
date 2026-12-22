@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>City check-up: Bengaluru</title>
+<meta name="description" content="Bengaluru is the patient. Sign lab partners, watch the scan light up, then bargain over real list prices.">
+<style>
+:root{--film:#04151b;--film2:#0a2831;--dye:#3df0d2;--amber:#ffb547;--paper:#fbfaf4;--ink:#14262c;--soft:#54686f;--rule:#d9ddd5;--red:#b3202e;--teal:#0b7d73;--sheet:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#dfe5e1;color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #f08a24;outline-offset:2px}
+.mono{font-family:Consolas,"SF Mono",Menlo,monospace}
+.desk{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(400px,1fr);min-height:100vh}
+.box{background:linear-gradient(#0d1f25,#071318);padding:18px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column}
+.film{position:relative;flex:1;min-height:0;border-radius:14px;background:radial-gradient(ellipse at 50% 45%,var(--film2),var(--film) 75%);box-shadow:0 0 0 1px #1d4450,0 0 60px #0e4a5688 inset;overflow:hidden}
+.film canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tag{position:absolute;color:#9fd3da;font-size:13px;line-height:1.45;pointer-events:none}
+.tag.tl{top:16px;left:18px}.tag.bl{bottom:16px;left:18px}.tag.br{bottom:16px;right:18px;text-align:right}
+.tag b{color:#fff;font-weight:600}
+.key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 7px 0 1px}
+#tip{position:absolute;max-width:240px;background:#fff;color:var(--ink);padding:7px 10px;border-radius:8px;font-size:14px;line-height:1.35;pointer-events:none;box-shadow:0 6px 24px #0008;opacity:0;transition:opacity .12s}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-top:14px;color:#cfe7ea}
+.tools button{border:1px solid #2f6470;background:#0e2d36;color:#e6fbfa;border-radius:999px;padding:8px 16px}
+.tools button:hover{background:#154452}
+.tools .go{background:var(--dye);border-color:var(--dye);color:#04211d;font-weight:650}
+.tools .go:hover{background:#7ff7e2}
+.seg{display:inline-flex;border:1px solid #2f6470;border-radius:999px;overflow:hidden;margin-left:auto}
+.seg button{border:0;border-radius:0;padding:8px 13px;background:none}
+.seg button[aria-pressed=true]{background:#d9f7f3;color:#04211d;font-weight:650}
+.paper{background:var(--paper);padding:34px clamp(20px,3vw,46px) 60px;box-shadow:-10px 0 40px #0003}
+header h1{font-size:clamp(30px,3.1vw,44px);line-height:1.08;margin:0 0 12px;letter-spacing:-.02em;font-weight:700}
+header p{margin:0;color:var(--soft);max-width:56ch}
+.slip{display:grid;grid-template-columns:repeat(3,auto);gap:2px 26px;justify-content:start;margin:22px 0 6px;padding:12px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);font-size:14px}
+.slip span{color:var(--soft);display:block}
+h2{font-size:22px;line-height:1.2;margin:38px 0 8px;letter-spacing:-.01em}
+h2+p{margin:0 0 14px;color:var(--soft);max-width:62ch}
+table{border-collapse:collapse;width:100%}
+.lab th{font-size:14px;font-weight:600;text-align:left;color:var(--soft);padding:8px 8px 6px 0;border-bottom:1px solid var(--ink)}
+.lab td{padding:10px 8px 10px 0;border-bottom:1px solid var(--rule);vertical-align:middle}
+.lab .v{font-size:21px;font-weight:650;white-space:nowrap}
+.range{position:relative;height:10px;background:#e4e8e0;border-radius:5px;min-width:120px}
+.range b{position:absolute;inset:0 auto 0 0;background:var(--teal);border-radius:5px;transition:width .6s}
+.range i{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--red)}
+.flag{font-size:14px;white-space:nowrap}
+.flag.low{color:var(--red);font-weight:650}.flag.ok{color:var(--teal);font-weight:650}
+#say{min-height:3em;margin:16px 0 0;padding:12px 14px;border-left:4px solid var(--teal);background:#eef4ef;border-radius:0 8px 8px 0}
+.deals{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.deals li{border-bottom:1px solid var(--rule)}
+.deals button{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:10px 4px}
+.deals button:hover{background:#eef4ef}
+.deals .dot{width:16px;height:16px;border-radius:50%;border:2px solid #b87a17}
+.deals [aria-pressed=true] .dot{background:var(--teal);border-color:var(--teal);box-shadow:0 0 0 4px #0b7d7326}
+.deals small{color:var(--soft);display:block;font-size:14px}
+.deals .add{font-weight:650;white-space:nowrap}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.btn{border:1px solid var(--ink);background:none;border-radius:999px;padding:8px 16px}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.on{background:var(--ink);color:#fff}
+.bench{background:var(--sheet);padding:56px clamp(20px,5vw,80px) 64px;border-top:6px solid var(--ink)}
+.bench .in,.last .in{max-width:1240px;margin:0 auto}
+.bench h2,.last h2{font-size:clamp(26px,2.6vw,36px);margin-top:0}
+.knobs{display:grid;grid-template-columns:auto 1fr 1fr;gap:22px 40px;align-items:end;margin:22px 0 8px}
+.knobs label{display:block;font-size:15px}
+.knobs output{font-weight:700;font-size:20px}
+input[type=range]{width:100%;accent-color:var(--red);height:28px}
+select{padding:9px 12px;border:1px solid var(--ink);border-radius:8px;background:#fff}
+.rackwrap{overflow-x:auto;padding:8px 0 6px}
+.rack{position:relative;display:flex;gap:9px;align-items:flex-end;min-width:1080px;height:466px;padding:26px 0 0}
+.tube{position:relative;flex:1;height:440px;border:0;background:none;padding:0;display:flex;flex-direction:column;align-items:center}
+.glass{position:relative;width:26px;height:220px;border:2px solid #a9bbbe;border-top-width:5px;border-radius:4px 4px 14px 14px;background:linear-gradient(90deg,#fff,#eef4f4 40%,#fff);overflow:hidden;transition:transform .15s}
+.tube:hover .glass,.tube.on .glass{transform:translateY(-7px)}
+.tube.on .glass{border-color:var(--ink)}
+.fill{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(90deg,#8e1420,#c42b3a 45%,#97182a);transition:height .45s}
+.tube.fits .fill{background:linear-gradient(90deg,#07685f,#14a394 45%,#087369)}
+.tube .p{font-size:13px;margin-top:6px;font-weight:650}
+.tube .n{font-size:14px;line-height:1.1;color:var(--soft);margin-top:6px;height:176px;writing-mode:vertical-rl;transform:rotate(180deg);text-align:right;white-space:nowrap}
+.tube.on .n{color:var(--ink);font-weight:650}
+.limit{position:absolute;left:0;right:0;border-top:2px dashed var(--ink);pointer-events:none;transition:top .3s;z-index:2}
+.limit span{position:absolute;right:0;bottom:3px;background:#fff;padding:0 6px;font-size:14px;font-weight:650}
+.card{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;border:1px solid var(--ink);border-radius:12px;padding:18px 22px;margin-top:14px}
+.card b{display:block;font-size:26px;line-height:1.2}
+.card span{color:var(--soft);font-size:15px}
+.card p{grid-column:1/-1;margin:0;padding-top:12px;border-top:1px solid var(--rule)}
+.last{background:var(--paper);padding:56px clamp(20px,5vw,80px)}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:56px}
+.bars{display:grid;grid-template-columns:auto 1fr auto;gap:9px 14px;align-items:center}
+.bars div{height:14px;background:var(--red);border-radius:0 4px 4px 0;min-width:2px;transition:width .5s}
+.bars em{font-style:normal;color:var(--soft);font-size:15px}
+pre{white-space:pre-wrap;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:18px;margin:0;font-size:15px;line-height:1.55}
+footer{background:var(--ink);color:#c9dadd;padding:30px clamp(20px,5vw,80px);font-size:15px}
+footer p{max-width:1240px;margin:0 auto 8px}
+footer a{color:#8ff0e0}
+@media(max-width:980px){
+ .desk{display:block}
+ .box{height:78vh;min-height:520px;position:relative;padding:12px}
+ .seg{margin-left:0}
+ .knobs,.two{grid-template-columns:1fr;gap:22px}
+ .card{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+ .limit span{right:auto;left:0}
+ .slip{grid-template-columns:1fr 1fr}
+ .lab .hide{display:none}
+ .range{min-width:70px}
+ .tag{font-size:13px}
+ .tag.br{display:none}
+ .tools{gap:8px}.tools button{padding:7px 12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<div class="desk">
+ <section class="box" aria-label="City scan">
+  <div class="film" id="film">
+   <canvas id="scan" role="img" aria-label="Map of Bengaluru. Workplaces light up when a signed lab is close enough."></canvas>
+   <div class="tag tl"><b>BENGALURU</b><br><span id="exp"></span></div>
+   <div class="tag bl key"><i style="background:#ffb547"></i>lab, not signed<br><i style="background:#3df0d2"></i>partner lab<br><i style="background:#eafffb"></i>workplace in reach<br><i style="background:#5f93a1"></i>workplace out of reach</div>
+   <div class="tag br">Click an orange dot<br>to sign that lab</div>
+   <div id="tip" role="status"></div>
+  </div>
+  <div class="tools">
+   <button class="go" id="best">Show the best 8</button>
+   <button id="undo">Undo</button>
+   <button id="clear">Clear</button>
+   <div class="seg" role="group" aria-label="How far people will travel from work" id="reach"></div>
+  </div>
+ </section>
+
+ <section class="paper">
+  <header>
+   <h1>The patient is a city. You can prescribe eight contracts.</h1>
+   <p>You run partnerships at a health start-up. Companies will only buy check-ups if their staff have a lab nearby. Sign labs and watch the scan light up.</p>
+  </header>
+  <div class="slip"><div><span>Patient</span>Bengaluru</div><div><span>Sample</span><b id="nwork"></b> workplaces</div><div><span>Labs on the map</span><b id="nlabs"></b></div></div>
+
+  <table class="lab" aria-label="Results">
+   <thead><tr><th>Test</th><th>Result</th><th class="hide">Range</th><th></th></tr></thead>
+   <tbody>
+    <tr><td>Workplaces in reach</td><td class="v" id="rShare"></td><td class="hide"><div class="range"><b id="bShare"></b><i id="iShare"></i></div></td><td class="flag" id="fShare"></td></tr>
+    <tr><td>Contracts signed</td><td class="v" id="rDeals"></td><td class="hide"><div class="range"><b id="bDeals"></b></div></td><td class="flag" id="fDeals"></td></tr>
+    <tr><td>Branches you gain</td><td class="v" id="rBranch"></td><td class="hide"></td><td class="flag" id="fBranch"></td></tr>
+   </tbody>
+  </table>
+  <p id="say" aria-live="polite"></p>
+
+  <h2>Who to sign next</h2>
+  <p>Sorted by what each contract adds to the ones you already have. One contract with a chain covers all its branches.</p>
+  <ul class="deals" id="deals"></ul>
+  <div class="row"><button class="btn" id="more">Show more labs</button></div>
+ </section>
+</div>
+
+<section class="bench"><div class="in">
+ <h2>Now bargain: the same check-up, a very different bill</h2>
+ <p>Each tube is one lab's list price for the same named package. Set what the employer pays you and the margin you must keep. Green tubes already work. Red ones need a discount.</p>
+ <div class="knobs">
+  <label>Package<br><select id="pack"></select></label>
+  <label>Employer pays, for each person: <output id="oPay"></output><input type="range" id="pay" min="600" max="4000" step="1"></label>
+  <label>Margin you must keep: <output id="oMar"></output><input type="range" id="mar" min="0" max="60" step="1"></label>
+ </div>
+ <div class="rackwrap" tabindex="0" aria-label="Rack of tubes, scrolls sideways"><div class="rack" id="rack"></div></div>
+ <div class="card" id="card" aria-live="polite"></div>
+</div></section>
+
+<section class="last"><div class="in two">
+ <div>
+  <h2>Where the scan stays dark</h2>
+  <p>Workplaces in each area that none of your partners reach. A lab contract will not help everywhere: some have no lab nearby at all, so test people at the office instead.</p>
+  <div class="bars" id="dark"></div>
+ </div>
+ <div>
+  <h2>The founder's weekly note</h2>
+  <p>It writes itself from what you signed.</p>
+  <pre id="note"></pre>
+  <div class="row"><button class="btn" id="copy">Copy the note</button></div>
+ </div>
+</div></section>
+</main>
+<footer>
+ <p>Places, roads and area names © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, December 2026. The map misses many labs and offices, and does not say how many people work in each. Distances are straight lines.</p>
+ <p>List prices were read on Bajaj Finserv Health's Bengaluru page on 22 December 2026. Labs that work at an example price are not agreed partners. An independent project, not connected to any lab or company shown.</p>
+ <p><a href="https://github.com/harshpaswanpro/checkup-partner-planner">Code, data and workbook on GitHub</a></p>
+</footer>
+<script>
+const D=/*DATA*/null;
+const $=id=>document.getElementById(id),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pct=v=>Math.round(v*100)+'%',rs=v=>'₹'+Math.round(v).toLocaleString('en-IN');
+const cap=s=>s[0].toUpperCase()+s.slice(1),plural=(n,w)=>n+' '+w+(n===1?'':'s');
+const LABS=D.labs.map((l,i)=>({lat:l[0],lon:l[1],deal:l[2],name:l[3],i})),WORK=D.work.map(w=>({lat:w[0],lon:w[1],area:w[2],kind:w[3],name:w[4]}));
+const branches=D.deals.map((_,d)=>LABS.filter(l=>l.deal===d));
+const away=WORK.map(w=>LABS.map(l=>Math.hypot((w.lat-l.lat)*110.6,(w.lon-l.lon)*108.5)));
+let reach=D.reach,signed=[],near=[],shown=8,timer=0,hover=-1;
+const born=new Map();// deal -> time its dye was injected
+
+function setReach(km){reach=km;near=D.deals.map((_,d)=>{const own=branches[d].map(l=>l.i),s=new Uint8Array(WORK.length);for(let w=0;w<WORK.length;w++)for(const i of own)if(away[w][i]<=km){s[w]=1;break}return s})}
+const reachedBy=list=>{const s=new Uint8Array(WORK.length);for(const d of list)for(let w=0;w<s.length;w++)s[w]|=near[d][w];return s};
+const total=s=>{let n=0;for(const v of s)n+=v;return n};
+const plan=()=>D.plans[String(reach)],planIds=()=>plan().deals.map(n=>D.deals.indexOf(n));
+
+/* ---------- the film ---------- */
+const cv=$('scan'),g=cv.getContext('2d');let W=0,H=0,k=1,ox=0,oy=0,back=null,running=false,start=performance.now();
+const X=lon=>ox+(lon-77.61)*108.5*k,Y=lat=>oy-(lat-12.972)*110.6*k;
+function size(){
+ const r=$('film').getBoundingClientRect(),q=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*q;cv.height=H*q;g.setTransform(q,0,0,q,0,0);
+ k=Math.min(W/33,H/33);ox=W/2;oy=H/2;
+ back=document.createElement('canvas');back.width=cv.width;back.height=cv.height;const b=back.getContext('2d');b.setTransform(q,0,0,q,0,0);b.lineCap='round';
+ for(const [t,l] of D.roads){b.beginPath();for(let i=0;i<l.length;i+=2)i?b.lineTo(X(l[i]),Y(l[i+1])):b.moveTo(X(l[i]),Y(l[i+1]));
+  if(t==='w'){b.fillStyle='#0c3b4b';b.fill()}else{b.strokeStyle=t==='b'?'#7fb9c455':'#7fb9c42b';b.lineWidth=t==='b'?1.7:1;b.stroke()}}
+ paint()}
+function frame(now){
+ const age=still?9:(now-start)/1000,sweep=Math.min(1,age/1.8),line=sweep*H;
+ g.clearRect(0,0,W,H);g.drawImage(back,0,0,W,H);
+ let moving=sweep<1;const grown=new Map();
+ g.save();g.globalCompositeOperation='lighter';
+ for(const d of signed){const t=still?1:Math.min(1,(now-(born.get(d)||0))/900),e=1-(1-t)**3;grown.set(d,e);if(t<1)moving=true;
+  for(const l of branches[d]){const x=X(l.lon),y=Y(l.lat),r=Math.max(1,reach*110*k/110*e*1.0),f=g.createRadialGradient(x,y,0,x,y,r);
+   f.addColorStop(0,'#1fc7b04d');f.addColorStop(.8,'#1fc7b026');f.addColorStop(1,'#1fc7b000');g.fillStyle=f;g.beginPath();g.arc(x,y,r,0,7);g.fill();
+   if(t<1){g.strokeStyle='rgba(61,240,210,'+(1-t)+')';g.lineWidth=2;g.beginPath();g.arc(x,y,r,0,7);g.stroke()}}}
+ g.restore();
+ const sz=Math.max(1.5,k*.075);
+ for(let w=0;w<WORK.length;w++){const x=X(WORK[w].lon),y=Y(WORK[w].lat);if(y>line)continue;let lit=false;
+  for(const d of signed)if(near[d][w]){const e=grown.get(d);if(e>=1){lit=true;break}for(const l of branches[d])if(away[w][l.i]<=reach*e){lit=true;break}if(lit)break}
+  g.fillStyle=lit?'#eafffb':'#5f93a1';g.fillRect(x-sz/2,y-sz/2,sz*(lit?1.25:1),sz*(lit?1.25:1))}
+ for(const l of LABS){const x=X(l.lon),y=Y(l.lat);if(y>line)continue;const on=signed.includes(l.deal),hot=l.deal===hover;
+  g.beginPath();g.arc(x,y,(on?4.6:3.4)+(hot?2.4:0),0,7);g.fillStyle=on?'#3df0d2':'#ffb547';g.fill();g.lineWidth=1.5;g.strokeStyle=hot?'#fff':'#04151b';g.stroke()}
+ if(sweep<1){const f=g.createLinearGradient(0,line-70,0,line);f.addColorStop(0,'#3df0d200');f.addColorStop(1,'#3df0d255');g.fillStyle=f;g.fillRect(0,line-70,W,70);g.fillStyle='#c9fff6';g.fillRect(0,line-1,W,2)}
+ if(moving)requestAnimationFrame(frame);else running=false}
+function paint(){if(!running){running=true;requestAnimationFrame(frame)}}
+function labAt(e){const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let best=null,d=e.pointerType==='touch'?22:13;
+ for(const l of LABS){const q=Math.hypot(X(l.lon)-x,Y(l.lat)-y);if(q<d){d=q;best=l}}return best}
+cv.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const l=labAt(e);cv.style.cursor=l?'pointer':'default';tip(l)});
+cv.addEventListener('pointerleave',()=>tip(null));
+cv.addEventListener('click',e=>{const l=labAt(e);if(l){tip(l);toggle(l.deal)}});
+function tip(l){const h=l?l.deal:-1;if(h!==hover){hover=h;paint()}const t=$('tip');if(!l){t.style.opacity=0;return}
+ const n=branches[l.deal].length;t.textContent=l.name+(n>1?'. One contract with '+D.deals[l.deal]+' covers '+n+' branches.':'. A single lab.');
+ t.style.left=Math.min(W-250,Math.max(8,X(l.lon)+14))+'px';t.style.top=Math.min(H-84,Math.max(8,Y(l.lat)+12))+'px';t.style.opacity=1}
+
+/* ---------- signing ---------- */
+function toggle(d,quiet){stop();if(signed.includes(d))signed=signed.filter(x=>x!==d);
+ else if(signed.length>=D.n){say('You have used all eight contracts. Undo one, or see how close you are to the best eight.');return}
+ else{signed.push(d);born.set(d,performance.now())}
+ update(quiet)}
+function stop(){clearTimeout(timer);timer=0}
+function showBest(){stop();signed=[];update(true);const list=planIds();let i=0;
+ const next=()=>{const d=list[i++];signed.push(d);born.set(d,performance.now());update(true);
+  if(i<list.length)timer=setTimeout(next,still?0:950);else verdict()};next()}
+function say(t){$('say').textContent=t}
+function verdict(){const share=total(reachedBy(signed))/WORK.length,best=plan().steps.at(-1),one=signed.at(-1);
+ if(!signed.length)return say('No partners yet. Click an orange lab on the scan, or pick one from the list.');
+ const same=signed.length===D.n&&planIds().every(d=>signed.includes(d));
+ if(same&&reach===D.reach)return say('These eight contracts reach '+pct(share)+' of workplaces. The eight best single labs would reach only '+pct(D.summary.single_labs.steps.at(-1))+'. Chains win because one signature brings many branches.');
+ if(same)return say('These eight contracts reach '+pct(share)+' of workplaces when people will travel '+reach+' km.');
+ if(signed.length===D.n){const gap=Math.round((best-share)*100);return say(gap<=1?'Excellent. You are level with the best plan I found.':'You reach '+pct(share)+'. The best eight reach '+pct(best)+', which is '+gap+' points more.')}
+ const rest=reachedBy(signed.filter(d=>d!==one)),adds=(total(reachedBy(signed))-total(rest))/WORK.length;
+ say(D.deals[one]+' brings '+plural(branches[one].length,'branch').replace('branchs','branches')+' and '+(adds*100).toFixed(1)+' points of new reach.')}
+
+function update(quiet){
+ const got=reachedBy(signed),n=total(got),share=n/WORK.length,best=plan().steps.at(-1);
+ $('rShare').textContent=pct(share);$('bShare').style.width=share*100+'%';$('iShare').style.left=best*100+'%';
+ const f=$('fShare');f.className='flag '+(share>=best-.012?'ok':'low');f.textContent=share>=best-.012?'✓ at the best':'▼ best is '+pct(best);
+ $('rDeals').textContent=signed.length+' of '+D.n;$('bDeals').style.width=signed.length/D.n*100+'%';$('fDeals').textContent=signed.length<D.n?plural(D.n-signed.length,'left').replace('lefts','left'):'✓ all used';
+ const b=signed.reduce((s,d)=>s+branches[d].length,0);$('rBranch').textContent=b;$('fBranch').textContent=signed.length?(b/signed.length).toFixed(1)+' for each contract':'';
+ $('exp').textContent=reach+' km reach';
+ if(!quiet)verdict();else if(signed.length)say(D.deals[signed.at(-1)]+' signed. Reach is now '+pct(share)+'.');else say('');
+ list(got);dark(got);note(got,share);rack();paint()}
+function list(got){
+ const adds=D.deals.map((_,d)=>{let a=0;if(!signed.includes(d))for(let w=0;w<got.length;w++)a+=near[d][w]&(got[w]^1);return a});
+ const rest=D.deals.map((_,d)=>d).filter(d=>!signed.includes(d)).sort((a,b)=>adds[b]-adds[a]||D.deals[a].localeCompare(D.deals[b])).slice(0,shown);
+ const focus=document.activeElement?.dataset?.deal,ul=$('deals');ul.textContent='';
+ for(const d of [...signed,...rest]){const on=signed.includes(d),li=document.createElement('li'),bt=document.createElement('button');bt.dataset.deal=d;bt.setAttribute('aria-pressed',on);
+  const dot=document.createElement('span');dot.className='dot';const m=document.createElement('span');m.textContent=D.deals[d];
+  const sm=document.createElement('small'),c=branches[d].length;sm.textContent=(c===1?'1 branch':c+' branches')+priceOf(d);m.append(sm);
+  const a=document.createElement('span');a.className='add';a.textContent=on?'Signed':'+'+(adds[d]/WORK.length*100).toFixed(1)+' pts';
+  bt.append(dot,m,a);bt.onclick=()=>toggle(d);bt.onmouseenter=()=>{hover=d;paint()};bt.onmouseleave=()=>{hover=-1;paint()};li.append(bt);ul.append(li)}
+ if(focus!==undefined)ul.querySelector('[data-deal="'+focus+'"]')?.focus({preventScroll:true})}
+const priceOf=d=>{const p=D.prices.find(r=>r[1]===D.deals[d]&&r[2]==='walk-in'),v=p&&p[col()];return v?', lists '+pack+' at '+rs(v):''};
+
+/* ---------- the rack ---------- */
+const packs=Object.keys(D.packages);let pack=D.terms.package,pick=null;
+const col=()=>3+packs.indexOf(pack),limit=()=>+$('pay').value*(1-$('mar').value/100);
+for(const p of packs)$('pack').add(new Option(cap(p)+', '+D.packages[p]+' tests',p));
+$('pack').value=pack;$('pay').value=D.terms.employer_pays;$('mar').value=D.terms.margin*100;
+$('pack').onchange=()=>{const old=middle();pack=$('pack').value;$('pay').value=Math.round(+$('pay').value*middle()/old);update(true);verdict()};
+$('pay').oninput=$('mar').oninput=rack;
+function middle(){const v=D.prices.filter(r=>r[2]==='walk-in'&&r[col()]).map(r=>r[col()]).sort((a,b)=>a-b);return v[v.length>>1]}
+let drawn='';
+function rack(){
+ const rows=D.prices.filter(r=>r[2]==='walk-in'&&r[col()]).sort((a,b)=>a[col()]-b[col()]||a[0].localeCompare(b[0])),most=Math.max(...rows.map(r=>r[col()])),L=limit();
+ $('oPay').textContent=rs(+$('pay').value);$('oMar').textContent=$('mar').value+'%';
+ const el=$('rack');
+ if(drawn!==pack){drawn=pack;el.textContent='';const ln=document.createElement('div');ln.className='limit';ln.append(document.createElement('span'));el.append(ln);
+  for(const r of rows){const b=document.createElement('button');b.className='tube';b.innerHTML='<span class="glass"><span class="fill"></span></span><span class="p"></span><span class="n"></span>';
+   b.querySelector('.p').textContent=rs(r[col()]);b.querySelector('.n').textContent=r[0];b.onclick=()=>{pick=r[0];rack()};b.dataset.name=r[0];el.append(b)}}
+ if(!rows.some(r=>r[0]===pick))pick=(rows.find(r=>r[0]==='Neuberg Diagnostics')||rows[0])[0];
+ for(const b of el.querySelectorAll('.tube')){const v=rows.find(r=>r[0]===b.dataset.name)[col()],ok=v<=L;b.classList.toggle('fits',ok);b.classList.toggle('on',b.dataset.name===pick);b.setAttribute('aria-pressed',b.dataset.name===pick);
+  b.setAttribute('aria-label',b.dataset.name+', '+rs(v)+(ok?', works at list price':', needs a '+Math.ceil((1-L/v)*100)+'% discount'));requestAnimationFrame(()=>b.querySelector('.fill').style.height=v/most*96+'%')}
+ const ln=el.querySelector('.limit');ln.style.top=26+5+213*(1-Math.min(1.04,L/most*.96))+'px';ln.firstChild.textContent='most you can pay '+rs(L);
+ const v=rows.find(r=>r[0]===pick)[col()],need=Math.max(0,1-L/v),pay=+$('pay').value,fit=rows.filter(r=>r[col()]<=L).length,c=$('card');c.textContent='';
+ for(const [a,t] of [[pick,rs(v)+' list price'],[need?Math.ceil(need*100)+'% off':'No discount',need?'needed to keep your margin':'needed, the list price works'],[rs(pay-v),v>pay?'lost on each person at list price':'left for you at list price'],[fit+' of '+rows.length,'labs work at their list price']]){
+  const d=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');b.textContent=a;s.textContent=t;d.append(b,s);c.append(d)}
+ const cheap=rows[0],p=document.createElement('p');
+ p.textContent=need?'Opening line: “We can send you groups of staff instead of one walk-in at a time. '+(cheap[0]===pick?'':cheap[0]+' lists the same package at '+rs(cheap[col()])+'. ')+'What price can you offer us for groups?” Walk away above '+rs(L)+'.':'Do not spend your bargaining power on price here. Ask for faster reports, weekend slots or a team at the office.';
+ c.append(p)}
+
+/* ---------- dark areas and note ---------- */
+let darkest=[];
+function dark(got){
+ const any=reachedBy(D.deals.map((_,d)=>d)),t=D.areas.map((n,i)=>({n,i,all:0,dark:0,none:0}));
+ WORK.forEach((w,i)=>{const a=t[w.area];a.all++;if(!got[i]){a.dark++;if(!any[i])a.none++}});
+ darkest=t.filter(a=>a.dark).sort((a,b)=>b.dark-a.dark||b.all-a.all).slice(0,10);const el=$('dark'),mx=darkest[0]?.dark||1;el.textContent='';
+ for(const a of darkest){const n=document.createElement('span'),b=document.createElement('div'),e=document.createElement('em');n.textContent=a.n;b.style.width=a.dark/mx*100+'%';e.textContent=a.dark+' of '+a.all+(a.none?', '+a.none+' with no lab':'');el.append(n,b,e)}}
+function note(got,share){
+ const any=darkest[0],camp=[...darkest].sort((a,b)=>b.none-a.none)[0],next=[...$('deals').querySelectorAll('[aria-pressed=false]')].slice(0,3).map(b=>D.deals[b.dataset.deal]);
+ const lines=['WEEKLY NOTE TO THE FOUNDER','','Partners signed: '+signed.length+' of '+D.n+(signed.length?'\n  '+signed.map(d=>D.deals[d]).join('\n  '):''),'Workplaces in reach ('+reach+' km): '+pct(share)+', '+total(got).toLocaleString('en-IN')+' of '+WORK.length.toLocaleString('en-IN')];
+ if(signed.length<D.n)lines.push('','Meet next: '+next.join(', '));
+ if(any)lines.push('','Biggest gap: '+any.n+', '+any.dark+' workplaces out of reach');
+ if(camp&&camp.none)lines.push('Offer testing at the office in '+camp.n+': '+camp.none+' workplaces have no mapped lab within '+reach+' km');
+ $('note').textContent=lines.join('\n')}
+
+/* ---------- start ---------- */
+for(const km of Object.keys(D.plans).map(Number).sort((a,b)=>a-b)){const b=document.createElement('button');b.textContent=km+' km';b.setAttribute('aria-pressed',km===reach);
+ b.onclick=()=>{stop();setReach(km);for(const o of $('reach').children)o.setAttribute('aria-pressed',o===b);update()};$('reach').append(b)}
+$('best').onclick=showBest;$('undo').onclick=()=>{stop();signed.pop();update()};$('clear').onclick=()=>{stop();signed=[];update()};
+$('more').onclick=()=>{shown=shown===8?30:8;$('more').textContent=shown===8?'Show more labs':'Show fewer labs';update(true);verdict()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('note').textContent);$('copy').textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents($('note'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('copy').textContent='Selected, press Ctrl+C'}setTimeout(()=>$('copy').textContent='Copy the note',2500)};
+$('nwork').textContent=WORK.length.toLocaleString('en-IN');$('nlabs').textContent=LABS.length+', under '+D.deals.length+' contracts';
+setReach(reach);new ResizeObserver(size).observe($('film'));size();update();
+</script>
+</body>
+</html>
