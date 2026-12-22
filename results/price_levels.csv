@@ -1,0 +1,30 @@
+provider,chain,mode,bronze,classic,premium,silver,supreme,level,sells
+Thyrocare,Thyrocare,home,,748,1177,,1265.0,0.59,3
+Healthians,,home,647.0,676,869,,1956.0,0.602,4
+Novocura,,walk-in,704.0,704,1001,1166.0,1870.0,0.61,5
+Redcliffe Labs,,home,614.0,654,1241,1131.0,2198.0,0.628,5
+Orange Health,Orange Health,walk-in,687.0,687,1045,1155.0,2420.0,0.645,5
+Orange Health,Orange Health,home,687.0,687,1045,1155.0,2420.0,0.645,5
+Diagnostica Span,,walk-in,719.0,770,1320,1247.0,1650.0,0.652,5
+Apollo Diagnostics,Apollo Diagnostics,home,731.0,781,1122,1276.0,1969.0,0.659,5
+Dr Lal PathLabs,Dr Lal PathLabs,walk-in,855.0,856,1320,1221.0,,0.726,4
+Konnect Diagnostics,,walk-in,770.0,770,1320,1650.0,2420.0,0.75,5
+Pathcare Labs,,walk-in,825.0,825,1320,1540.0,2640.0,0.776,5
+Aster Labs,Aster Labs,walk-in,770.0,1045,1430,1430.0,2200.0,0.78,5
+Neuberg Diagnostics,Neuberg Anand,walk-in,990.0,979,1386,1925.0,2475.0,0.868,5
+Vaishnavi Lifecare,,walk-in,660.0,880,1320,2640.0,3850.0,0.934,5
+Agilus Diagnostics,Agilus (SRL),walk-in,1210.0,1100,1595,1760.0,2420.0,0.938,5
+Tenet Diagnostics,Tenet Diagnostics,walk-in,990.0,990,1584,2090.0,3080.0,0.947,5
+Vydehi Superspeciality,,walk-in,869.0,1045,1925,2255.0,2805.0,0.966,5
+Trustwell Hospitals,,walk-in,990.0,1155,1980,1815.0,,0.984,4
+Prima Diagnostics,Prima Diagnostics,walk-in,1045.0,1056,1815,2860.0,2695.0,1.037,5
+Aarthi Scans & Labs,Aarthi Scans & Labs,walk-in,1045.0,990,2145,,3245.0,1.055,4
+Kauvery Hospital E City,,walk-in,1100.0,1155,2200,3080.0,3300.0,1.169,5
+Sri Kauvery Medical Care,,walk-in,1100.0,1155,2200,3080.0,3300.0,1.169,5
+Metropolis,Metropolis,walk-in,1122.0,1485,2255,2893.0,2695.0,1.184,5
+Apollo Clinic,Apollo Diagnostics,walk-in,1155.0,1212,3465,2420.0,3465.0,1.279,5
+Narayana Health,,walk-in,1760.0,1815,2640,2640.0,3080.0,1.417,5
+Apollo Hospitals,,walk-in,1760.0,1870,2530,2970.0,3850.0,1.498,5
+RxDx Healthcare,,walk-in,1551.0,1650,2838,3399.0,4510.0,1.531,5
+Sakra World Hospital,,walk-in,1540.0,1632,2640,4290.0,4785.0,1.601,5
+Kshema Diagnostics,,walk-in,2124.0,2049,3015,4177.0,5638.0,1.884,5

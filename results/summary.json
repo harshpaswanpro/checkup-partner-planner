@@ -1,0 +1,206 @@
+{
+  "labs": 180,
+  "contracts": 126,
+  "chains": 16,
+  "workplaces": 2283,
+  "ceiling": 0.9282,
+  "plan": {
+    "deals": [
+      "Neuberg Anand",
+      "Medall Clumax",
+      "Lupin Diagnostics",
+      "Apollo Diagnostics",
+      "Dr. Pal's Path Lab",
+      "Image Diagnostics",
+      "Metropolis",
+      "Oncore Diagnostics"
+    ],
+    "steps": [
+      0.3815,
+      0.5169,
+      0.6167,
+      0.7039,
+      0.7604,
+      0.7902,
+      0.8182,
+      0.8353
+    ],
+    "branches": 39
+  },
+  "single_labs": {
+    "steps": [
+      0.1577,
+      0.2532,
+      0.3276,
+      0.3999,
+      0.4669,
+      0.5256,
+      0.5655,
+      0.5983
+    ]
+  },
+  "biggest_chains": {
+    "deals": [
+      "Neuberg Anand",
+      "Apollo Diagnostics",
+      "Dr Lal PathLabs",
+      "Medall Clumax",
+      "Aarthi Scans & Labs",
+      "Agilus (SRL)",
+      "Metropolis",
+      "Lupin Diagnostics"
+    ],
+    "share": 0.7516
+  },
+  "kept_in_checks": {
+    "Medall Clumax": 0.975,
+    "Neuberg Anand": 0.975,
+    "Apollo Diagnostics": 0.77,
+    "Dr. Pal's Path Lab": 0.69,
+    "Lupin Diagnostics": 0.535,
+    "Metropolis": 0.525,
+    "Image Diagnostics": 0.51,
+    "Dr. Ravi Lab And Research Center": 0.395,
+    "Agilus (SRL)": 0.33,
+    "Safe Hands": 0.23,
+    "Clarity Diagnostics": 0.215,
+    "Celera Diagnostics": 0.205,
+    "Aarthi Scans & Labs": 0.175,
+    "Safe Hands Diagnostics": 0.15,
+    "NURA": 0.14,
+    "Dr Lal PathLabs": 0.12,
+    "Central Lab": 0.11,
+    "AR Diagnostic Healthcare and Polyclinic": 0.1
+  },
+  "dark_areas": [
+    {
+      "area": "Pattanduru Agrahara",
+      "workplaces": 53,
+      "dark": 47,
+      "no_lab": 29
+    },
+    {
+      "area": "Bommasandra",
+      "workplaces": 34,
+      "dark": 34,
+      "no_lab": 34
+    },
+    {
+      "area": "Arkavathy Layout",
+      "workplaces": 28,
+      "dark": 26,
+      "no_lab": 26
+    },
+    {
+      "area": "Hoodi",
+      "workplaces": 40,
+      "dark": 20,
+      "no_lab": 1
+    },
+    {
+      "area": "Whitefield",
+      "workplaces": 23,
+      "dark": 20,
+      "no_lab": 0
+    },
+    {
+      "area": "C V Raman Nagar",
+      "workplaces": 38,
+      "dark": 16,
+      "no_lab": 0
+    },
+    {
+      "area": "Yelahanka",
+      "workplaces": 15,
+      "dark": 15,
+      "no_lab": 6
+    },
+    {
+      "area": "Gandhinagar",
+      "workplaces": 16,
+      "dark": 12,
+      "no_lab": 0
+    },
+    {
+      "area": "Kudlu",
+      "workplaces": 12,
+      "dark": 11,
+      "no_lab": 8
+    },
+    {
+      "area": "HSR Layout",
+      "workplaces": 153,
+      "dark": 9,
+      "no_lab": 0
+    },
+    {
+      "area": "RMV 2nd Stage",
+      "workplaces": 10,
+      "dark": 9,
+      "no_lab": 0
+    },
+    {
+      "area": "Rajarajeshwari Nagar",
+      "workplaces": 10,
+      "dark": 9,
+      "no_lab": 6
+    }
+  ],
+  "dark_workplaces": 376,
+  "no_lab_workplaces": 164,
+  "price_spread": [
+    {
+      "package": "bronze",
+      "labs": 24,
+      "lowest": 660.0,
+      "middle": 1017.5,
+      "highest": 2124.0,
+      "home_middle": 667.0,
+      "times": 3.22,
+      "home_saving": 0.344
+    },
+    {
+      "package": "classic",
+      "labs": 24,
+      "lowest": 687.0,
+      "middle": 1050.5,
+      "highest": 2049.0,
+      "home_middle": 687.0,
+      "times": 2.98,
+      "home_saving": 0.346
+    },
+    {
+      "package": "premium",
+      "labs": 24,
+      "lowest": 1001.0,
+      "middle": 1870.0,
+      "highest": 3465.0,
+      "home_middle": 1122.0,
+      "times": 3.46,
+      "home_saving": 0.4
+    },
+    {
+      "package": "silver",
+      "labs": 23,
+      "lowest": 1155.0,
+      "middle": 2255.0,
+      "highest": 4290.0,
+      "home_middle": 1155.0,
+      "times": 3.71,
+      "home_saving": 0.488
+    },
+    {
+      "package": "supreme",
+      "labs": 22,
+      "lowest": 1650.0,
+      "middle": 2942.5,
+      "highest": 5638.0,
+      "home_middle": 1969.0,
+      "times": 3.42,
+      "home_saving": 0.331
+    }
+  ],
+  "most_you_can_pay": 749.25,
+  "labs_that_work_at_list_price": 2,
+  "labs_priced": 24
+}
