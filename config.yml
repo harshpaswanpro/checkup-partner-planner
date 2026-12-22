@@ -1,0 +1,41 @@
+# Change anything here and run `partnerplan run` again.
+deals: 8                    # how many partner contracts to sign first
+reach_km: 2.0               # ASSUMPTION: an employee will go this far from work, straight line
+other_reach_km: [1.5, 3.0]  # also planned, and offered on the page
+
+terms:                      # the two numbers you bring to a price talk. ASSUMPTIONS, not anyone's real terms
+  package: classic
+  employer_pays: 999        # Rs per employee, what the company client pays you
+  margin: 0.25              # share of that you need to keep
+
+# How many tests each package lists, from the same page as the prices
+packages: {bronze: 64, classic: 63, premium: 67, silver: 80, supreme: 75}
+
+same_branch_km: 0.15        # two pins of one chain this close are one branch mapped twice
+
+# One contract covers every branch of a chain. Matched on the lower-case name, first match wins.
+chains:
+  Neuberg Anand: 'anand (diagnostic|lab)|neuberg'
+  Apollo Diagnostics: 'app?o?ll?o diagnos'
+  Medall Clumax: 'clumax'
+  Dr Lal PathLabs: '\blal path'
+  Agilus (SRL): 'agilus|\bsrl\b'
+  Metropolis: 'metropolis'
+  Aster Labs: 'aster lab'
+  Lupin Diagnostics: 'lupin'
+  Aarthi Scans & Labs: 'aarthi'
+  Prima Diagnostics: 'prima diag'
+  Orange Health: 'orange (health )?labs'
+  Tenet Diagnostics: 'tenet'
+  Thyrocare: 'thyrocare'
+  Kanva Diagnostics: 'kanva'
+  Ragavs Diagnostic: 'ragavs'
+  Lotus Diagnostic Centre: 'lotus diag'
+
+# Outlets that serve walk-in customers. They are not employers worth a sales call.
+not_employers: 'muthoot|manappuram|airtel store|vi store|jio store|gold loan|\batm\b|customer (care|service)|^(block|tower|building|wing) ?\w{1,2}$'
+
+checks:
+  runs: 200                 # plan again this many times on a damaged map
+  seed: 7
+  missing: 0.3              # each time, this share of labs and workplaces is taken off the map
