@@ -1,5 +1,7 @@
 # Check-up partner planner
 
+> **Which health labs should a start-up sign first?** Three chains reach 62% of workplaces. The eight best single labs reach 60%.
+
 **A health start-up in Bengaluru wants to sell check-ups to companies. Which labs should it sign first, and what price should it walk away from?**
 
 A planner built on 180 real labs, 2,283 real workplaces and 29 published price lists, with a page where you sign the labs yourself.
@@ -107,3 +109,5 @@ The 40 tests cover the data checks, chain matching, distances, planning, price s
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the Open Database Licence. Price source and details: [`data/README.md`](data/README.md). Code: [MIT](LICENSE).
 
 An independent project, not connected to any lab or company shown.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
