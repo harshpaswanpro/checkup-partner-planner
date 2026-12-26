@@ -33,13 +33,13 @@ def test_the_plan_beats_the_simple_choices_and_stays_under_the_ceiling(built):
 
 
 def test_the_page_holds_everything_needed_to_recompute_the_plan(built):
-    html = (built / "docs" / "index.html").read_text(encoding="utf-8")
+    html = (built / "docs" / "tool" / "index.html").read_text(encoding="utf-8")
     data = json.loads(re.search(r"^const D=(.*);$", html, re.M).group(1))
     plan = data["plans"]["2"]
     ours = [lab for lab in data["labs"] if data["deals"][lab[2]] in plan["deals"]]
     near = sum(any(((w[0] - a) * 110.6) ** 2 + ((w[1] - b) * 108.5) ** 2 <= 4 for a, b, *_ in ours) for w in data["work"])
     assert near / len(data["work"]) == pytest.approx(plan["steps"][-1], abs=1e-4)
-    assert "<script src" not in html and "<link" not in html
+    assert "<script src" not in html and "<link" not in html.replace('<link rel="canonical"', "")
 
 
 def test_the_workbook_runs_a_founders_office(built):

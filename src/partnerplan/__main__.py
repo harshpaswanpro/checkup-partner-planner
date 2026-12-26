@@ -1,4 +1,4 @@
-"""partnerplan run        rebuild results/, assets/ and docs/index.html from data/"""
+"""partnerplan run        rebuild results/, assets/ and docs/tool/index.html from data/"""
 
 import argparse
 import json
@@ -101,7 +101,7 @@ def run(root: Path) -> dict:
     (results / "summary.json").write_text(text + "\n", encoding="utf-8", newline="\n")
     charts.draw(root / "assets", summary, prices, cfg)
     page = {k: summary[k] for k in ("labs", "contracts", "workplaces", "ceiling", "single_labs", "biggest_chains", "kept_in_checks")}
-    site.write_page(root / "docs" / "index.html", site.page_data(labs, work, pd.read_csv(data / "roads.csv"), prices, plans, cfg, page))
+    site.write_page(root / "docs" / "tool" / "index.html", site.page_data(labs, work, pd.read_csv(data / "roads.csv"), prices, plans, cfg, page))
     log.info("%s contracts reach %.1f%% of workplaces, %s single labs reach %.1f%%", n, 100 * net.share(plan), n, 100 * singles.share(best_singles))
     return summary
 

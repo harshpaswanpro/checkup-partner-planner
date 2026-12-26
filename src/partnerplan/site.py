@@ -1,4 +1,4 @@
-"""Write docs/index.html: one self-contained page that reads the city like a medical report."""
+"""Write docs/tool/index.html: one self-contained page that reads the city like a medical report."""
 
 import json
 from pathlib import Path

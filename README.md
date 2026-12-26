@@ -6,11 +6,15 @@
 
 A planner built on 180 real labs, 2,283 real workplaces and 29 published price lists, with a page where you sign the labs yourself.
 
-### [▶ Try it live](https://harshpaswanpro.github.io/checkup-partner-planner/)
+### [▶ Sign three labs](https://harshpaswanpro.github.io/checkup-partner-planner/) · [Open the full planner](https://harshpaswanpro.github.io/checkup-partner-planner/tool/)
 
-[![Labs are signed, the city scan lights up, then list prices are compared as test tubes](assets/scan.gif)](https://harshpaswanpro.github.io/checkup-partner-planner/)
+[![A hospital scanner with the city of Bengaluru on its bed as a map of lights](assets/scanner.jpg)](https://harshpaswanpro.github.io/checkup-partner-planner/)
 
-The city is the patient. Click a lab on the scan to sign it and the workplaces it can serve light up. Then bargain over the list prices and read the weekly note it writes for the founder. The page is one file, [`docs/index.html`](docs/index.html), so it also works offline.
+The patient is the city. Sign three labs, and every real workplace near them lights up. The numbers come from the full tool behind it:
+
+[![Labs are signed, the city scan lights up, then list prices are compared as test tubes](assets/scan.gif)](https://harshpaswanpro.github.io/checkup-partner-planner/tool/)
+
+The city is the patient. Click a lab on the scan to sign it and the workplaces it can serve light up. Then bargain over the list prices and read the weekly note it writes for the founder. The full tool is one file, [`docs/tool/index.html`](docs/tool/index.html), so it also works offline.
 
 ## The answer
 
@@ -111,3 +115,7 @@ Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright
 An independent project, not connected to any lab or company shown.
 
 **[See all my projects](https://harshpaswanpro.github.io/)** in one room.
+
+## The 3D place
+
+The entrance page is written with three.js. Its code is in `web/`. Build it with `npm install && npm run build`.
